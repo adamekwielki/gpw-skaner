@@ -32,6 +32,7 @@ Ryzyko: ATR > 5% dziennie → pół pozycji (co 10. transakcja traci >10%). CHOP
 - Odbicia od SMA na 1H; ciasny stop na 10-dniowym dołku; wyjście na Stoch RSI 4H ≥ 80.
 - TP przy wybiciu (szkodzi), TP przy RSI2/5 spadkach (nic nie daje), TP zależny od ATR (nie lepszy od stałego %).
 - Wolumen: dotknięcie POC/VAL, VWAP 20d, AVWAP od wystrzału, udział fixingu, OBV/dywergencje – średnia ~0.
+- Dywidendy (29.11.2026): kupno „pod dywidendę” 3–10 sesji przed odcięciem (przewaga = placebo), gra na dzień odcięcia (po podatku ujemna).
 - Filtr wielkości spółki: małe spółki NIE są bardziej stratne w % strat >10%, a zarabiają najwięcej – nie wycinać.
 
 ## Słabe ślady (do obserwacji na żywo)
@@ -95,17 +96,25 @@ Skrypty: `badania/skrypty/2026-11-22_dogrywka*.py`. Dane: godzinowe yfinance (13
 - Cena między 16:00 a fixingiem średnio bez zmian (+0,02%) – decyzja o 16:00 nic nie traci.
 - **Ocena: działa, ale cienko.** Przewaga nad losowym wejściem stabilna (oba okresy, oba źródła danych), wynik netto +0,2–0,5% na noc przy ~45–50% zyskownych – opłaca się tylko przy niskim koszcie i wielu małych transakcjach. Pewność umiarkowana (2,9 roku danych godzinowych, lista spółek dzisiejsza). Do sprawdzenia przez Adama: czy XTB przyjmuje zlecenia na fazę zamknięcia (16:50–17:00) / dogrywki (17:00–17:05).
 
+## 💰 Dywidendy (hipoteza 5) – badanie 29.11.2026
+Skrypty: `badania/skrypty/2026-11-29_dywidendy*.py`. Dane: yfinance dzienne surowe (auto_adjust=False) + dywidendy z Yahoo dla TICKERY, 2013–2026: **588 odcięć w 96 spółkach** (trening 2013–21: 285, test 2022–26: 303), mediana stopy 3,4%. Daty Yahoo = pierwszy dzień bez dywidendy (mediana luki nocnej w tym dniu = −0,72× dywidenda, 69% zdarzeń z luką < −0,5×) – w większości poprawne, ale Yahoo nie ma wszystkich dywidend. Koszt 0,4%, podatek 19% od dywidendy. Przewaga = wynik − średnia wszystkich płynnych spółek w tym samym oknie.
+- **Wzrost przed odcięciem (otwarcie 10 sesji przed → zamknięcie ostatniego dnia z prawem):** cena +0,9% / +0,7%, przewaga **+1,0 / +1,0 pkt**, 11/14 lat, 24/33 kwartałów (14/20 / 10/13), ale tylko 45% / 53% zyskownych; bez 2020 +0,7 / +1,0; obcięte 5/95% +0,4 / +1,0. **Placebo zabija efekt:** te same spółki w oknie 30→21 sesji przed odcięciem: +0,8 / +1,5 pkt, 20→11: +0,6 / +0,8, 15→6: +0,7 / +0,6 → to w większości ogólna przewaga spółek dywidendowych z dzisiejszej listy (survivorship + wiosna), a nie efekt dywidendy (dodatkowo ~+0,3–0,6 pkt w treningu, ~0 w teście). Okna 5 i 3 sesje przed: +0,4 / +0,0 pkt – nic.
+- **Gra „na dywidendę” (kupno na zamknięciu ostatniego dnia z prawem, sprzedaż w dniu odcięcia) – NIE działa:** po podatku i koszcie −0,2% / −0,7% (do zamknięcia) i +0,1% / −0,3% (na otwarciu), 34–52% zyskownych. Kurs spada średnio o ~70–100% dywidendy.
+- **Po odcięciu dużej dywidendy (≥ 3%) – słabo (ostrzeżenie):** kupno na otwarciu w dniu odcięcia, 10 sesji: przewaga −0,8 / −1,5 pkt, 5 sesji: −1,0 / −1,0, z TP +3%/10 sesji: −0,5 / −0,7 pkt (5/14 lat); okno 0→9 sesji z przewagą tylko 1/14 lat. Przy małej dywidendzie (< 3%) bez efektu (±0,3, niestabilnie). Placebo 20→29 sesji po: −1,0 / +0,8 → słabość głównie w pierwszych 2 tygodniach.
+- Ocena: **brak nowej reguły**. Praktycznie: nie kupować „bo zaraz dywidenda” (zysk z wzrostu przed odcięciem to w większości efekt spółki, nie daty), nie grać na odcięcie (podatek), a sygnały odbicia w spółce tuż po odcięciu dużej dywidendy traktować ostrożniej (hipoteza 12). Skaner używa cen skorygowanych (auto_adjust=True), więc sam spadek o dywidendę nie generuje fałszywych sygnałów.
+
 ## Kolejka hipotez do zbadania (agent badawczy bierze pierwszą niezbadaną)
-4. Reakcja na raporty kwartalne: luka po raporcie i dryf w kolejnych 5–10 sesjach.
-5. Dywidendy: zachowanie kursu przed dniem odcięcia i po nim.
+4. Reakcja na raporty kwartalne: luka po raporcie i dryf w kolejnych 5–10 sesjach. **29.11.2026: brak danych** – historii dat raportów nie da się pobrać z tego środowiska (Yahoo earnings_dates, bankier.pl, gpw.pl zablokowane przez proxy; t.calendar daje tylko najbliższą datę). Potrzebne źródło dat (np. plik CSV z kalendarzem raportów od Adama albo zbieranie dat na żywo przez skaner od teraz).
 6. Wejście panika/CHOP na zamknięciu dnia sygnału (fixing) zamiast na otwarciu t+1 – dla wybić/RSI2/5 spadków zbadane 14.11.2026 (patrz sekcja „Psychologia”), zostaje panika i CHOP na danych godzinowych.
 7. Rotacja sektorowa: czy najsilniejszy sektor z 1–3 miesięcy dalej wygrywa przez kolejny miesiąc.
 8. Luka paniki na otwarciu (rynek ≤ −1,5%): potwierdzić na danych godzinowych, o której najlepiej kupować i kiedy wychodzić.
 9. Przełom roku: czy efekt 27.12→15.01 jest silniejszy dla małych spółek / przegranych roku po odjęciu rynku; jak wyglądał w latach 2005–2012.
 10. 🔥 Panika na 14 latach wypada dużo słabiej niż w pierwotnym teście 2-letnim (84–85% zyskownych, śr. +0,3% / +0,9%, 36/55 kwartałów na plus vs „~95%, +2,5%”) – sprawdzić na danych godzinowych i szukać filtra (głębsze RSI2 rynku < 5, spółka −15%, RSI2 spółki, odległość od szczytu 52 tyg.), zanim uznamy ją za najsilniejszą regułę.
 11. 🌙 Dogrywka – filtry nocy: czy wynik zależy od sesji w USA po 17:00 (S&P od 17:00 do zamknięcia), od siły całego rynku tego dnia i od ESPI/raportu w dniu skoku; oraz czy łączenie z 🚀 wystrzałem (sprzedaż rano, potem limit 38,2/61,8%) poprawia łączny wynik.
+12. Po odcięciu dużej dywidendy (≥ 3%): czy sygnały 📉 RSI2 / 📉 mocne cofnięcie / 5 spadków w ciągu 10 sesji od odcięcia są słabsze niż zwykle (badanie 29.11: sama spółka po odcięciu traci do rynku ~1 pkt w 10 sesji) – jeśli tak, ostrzeżenie w skanerze.
 
 ## Dziennik prac (najnowsze na górze)
+- 2026-11-29: badanie tygodniowe – hipoteza 4 (raporty) odłożona: brak danych o datach raportów; hipoteza 5 (💰 dywidendy, 588 odcięć 2013–26): wzrost przed odcięciem +1 pkt nad rynkiem, ale placebo (te same spółki 3–6 tyg. wcześniej) daje tyle samo → brak reguły; gra na odcięcie po podatku ujemna; po dużej dywidendzie (≥3%) spółka −1 pkt do rynku w 10 sesji (ostrzeżenie, hipoteza 12). Na żywo (stan 27.11): 57 zamkniętych, 88% zyskownych, śr. +2,05%; 📈 wybicia 3/8, śr. −0,6%.
 - 2026-11-26: debata agentów – DAT (TOP 5 #1, 🚀 wystrzał): poważne zastrzeżenia – aktywne ostrzeżenie dołka 52 tyg., niewyjaśniona przyczyna wystrzału 06.11, przychody 9M −53% r/r; unieważnia zamknięcie < 71,01 zł lub przesunięcie dużych umów na 2027.
 - 2026-11-26: po sesji – ręczny skan 18:16 OK; **20 zamkniętych** (14 zyskownych, śr. +0,66%): 11× TP +2,6% (🔥, 📉 cofnięcie, 🌀), pierwsze 7 📈 wybić z 12.11 po 10 sesjach: 2/7 na plus, śr. −2,15% (ACT +12,0%, MIL −8,4%, MBK −8,2%, ING −8,0%); 🔥 panika 20/20 zyskownych (≥ 15, lepiej niż testy – bez ostrzeżenia); 37 otwartych śr. −3,0%; odbicie: średnia równowagowa +2,5%, ETF WIG20TR +1,7%, RSI2 rynku 67 (z 9); brak nowych sygnałów w dzienniku; TOP 5 tylko DAT, TOA (stare limity 🚀); nowy wystrzał TXT +16,5%.
 - 2026-11-25: debata agentów – CRI (🔥 panika, TOP 3): **poważne zastrzeżenia** – raport za III kw. 26.11 w dniu wejścia, drugi epizod paniki z rzędu, spadek −11,4% bez komunikatu, NWZ 1.12. ASB i BDF z zastrzeżeniami (BDF: prawa poboru po 1,50 zł do 3.12, zajęcie akcji Bumechu).
