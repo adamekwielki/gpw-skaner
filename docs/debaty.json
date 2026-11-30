@@ -682,5 +682,110 @@
     "u": "https://datawalk.com/pl/investors/report/zawarcie-znaczacej-umowy-licencyjnej-z-wiodacym-operatorem-sektora-ubezpieczeniowego-w-usa/"
    }
   ]
+ },
+ "MDV": {
+  "data": "2026-11-30",
+  "regula": "wystrzał",
+  "werdykt": "z zastrzeżeniami",
+  "analityk": "Modivo (dawne CCC, WIG20) wystrzeliło 27.11 po raporcie za III kw. 2026/27: przychody 3,21 mld zł (+11% r/r), skor. EBITDA 450 mln zł (+48%), ale EBIT 120 mln zł wobec 139 mln zł i zysk netto tylko 5,1 mln zł; rynek docenił mocną sprzedaż listopadową (LFL CCC >+40% na początku miesiąca). Po 9M strata netto 314,9 mln zł, zapasy ok. 4,6 mld zł (+21%, dane niespójne), sprzedaż online −4%, różnice kursowe −124,5 mln zł. Parkiet (23.11): rośnie liczba funduszy z krótką pozycją. Do 05.01 brak raportu okresowego, dywidendy i WZA; D. Miłek ma 38,47% głosów.",
+  "byk": [
+   "Reguła przez 14 lat dawała ~90% zyskownych zagrań (śr. +1,5%); limity wypełniały się w 74% i 59% przypadków, z 84–87% zyskownych.",
+   "Wzrost ma realny powód: skor. EBITDA +48% r/r, przychody +11%, mocna sprzedaż listopadowa (LFL CCC >+40%), potwierdzony wolumenem 3,9×.",
+   "Limity 129,34 i 126,16 zł leżą 4,8–7,1% pod kursem, więc kupują korektę po wychłodzeniu Stoch RSI 97, przy rynku nad SMA200."
+  ],
+  "niedzwiedz": [
+   "Okno zlecenia (do ~18.12) pokrywa się ze słabym sezonem (śr. −1,2%, 4 z 12 lat na plus) przy wykupieniu: Stoch RSI 97, RSI2 rynku 82.",
+   "Asymetria: cel +2% wobec stopu 118,03 zł, czyli ok. −8,7% od 129,34 i −6,4% od 126,16; reguła notowała rzadkie straty do −30%.",
+   "Wystrzał oparty na sprzedaży, nie zyskach: EBIT 120 vs 139 mln r/r, strata 9M 314,9 mln, zapasy +21%, rośnie liczba krótkich pozycji."
+  ],
+  "ryzyko": "Największe ryzyko to zgaszenie wystrzału opartego na sprzedaży, nie zyskach, w słabym sezonie i przy wykupieniu (Stoch RSI 97, RSI2 rynku 82). Sygnał unieważnia zamknięcie poniżej 118,03 zł albo brak wypełnienia limitów do ~18.12. Tylko limity po pół pozycji, bez gonienia kursu, sztywny stop i limit 10 sesji.",
+  "zrodla": [
+   {
+    "t": "MODIVO (MDV) – wiadomości",
+    "u": "https://www.biznesradar.pl/wiadomosci/MDV"
+   },
+   {
+    "t": "Modivo (MDV) Q3 2026 earnings summary",
+    "u": "https://quartr.com/events/modivo-s-a-mdv-q3-2026_FgqMCFMf"
+   },
+   {
+    "t": "Grupa Modivo chce obniżyć zapasy, uważa początek kwartału za dobry sprzedażowo",
+    "u": "https://xyz.pl/dzieje-sie/grupa-modivo-chce-obnizyc-zapasy-uwaza-poczatek-kwartalu-za-dobry-sprzedazowo-2338"
+   },
+   {
+    "t": "MODIVO – akcjonariat",
+    "u": "https://www.biznesradar.pl/akcjonariat/MDV"
+   }
+  ]
+ },
+ "TXT": {
+  "data": "2026-11-30",
+  "regula": "wystrzał",
+  "werdykt": "z zastrzeżeniami",
+  "analityk": "Text wystrzelił 26.11 po raporcie za I półrocze 2026/27: w II kw. zysk netto 34,0 mln zł (+18,7% r/r) pobił konsensus 32,1 mln zł dzięki kontroli kosztów, przy przychodach 85,8 mln zł (+3,5%). Zarząd zaproponował zaliczkę na dywidendę 1,21 zł (dzień prawa 28.12, wypłata 04.01; zgoda RN niepotwierdzona); 27.11 BM PKO BP obniżył cel do 46 zł („trzymaj”). Gotówka netto ok. 130 mln zł, C/Z ok. 9 (źródła rozbieżne); raport za III kw. zwykle pod koniec lutego, poza oknem. Ryzyka: spadający MRR (7,46 → 7,29 mln USD VI–IX i dalej), słabe pozyskiwanie klientów, ekspozycja na USD.",
+  "byk": [
+   "Wystrzał +16,5% przy 8× wolumenu ma realny katalizator – zysk 34,0 vs konsensus 32,1 mln zł – i przekracza próg 15%, gdzie przewaga przetrwała nawet w USA.",
+   "Plan gra tylko o +2% od cofnięcia: limit 38,2% wypełniał się w 74% przypadków z 84–85% zyskownych, a 61,8% w 59% z 86–87%.",
+   "Gotówka netto ~130 mln zł (~12% kapitalizacji), C/Z ok. 9 i proponowana zaliczka 1,21 zł z prawem 28.12 mogą przyciągać kupujących na limitach."
+  ],
+  "niedzwiedz": [
+   "Na samej TXT sygnały dawały średnio −2,3% (7 przypadków, mała próba), a zysk +2% stoi wobec stopu ok. 11% pod 40,58 zł.",
+   "Pobicie oparte na kosztach, nie wzroście: przychody +3,5%, MRR spada, PKO BP tnie cel do 46 zł – cofnięcie może przebić 61,8%.",
+   "Tło niesprzyjające: RSI2 rynku 82, Stoch RSI spółki 93, a okno połowa listopada–połowa grudnia średnio −1,2%, na plus 4 z 12 lat."
+  ],
+  "ryzyko": "Największe ryzyko to dzień odcięcia zaliczki ok. 23–24.12 w oknie trzymania: kurs spadnie mechanicznie o ok. 1,21 zł (2,9%), oddalając cel +2%; do tego historia TXT śr. −2,3%. Sygnał unieważnia zamknięcie poniżej 36,13 zł albo brak zgody RN na zaliczkę. Tylko limity i stop, bez dokładania.",
+  "zrodla": [
+   {
+    "t": "Grupa Text bije konsensus analityków: 34 mln zł zysku netto w II kw. 2026",
+    "u": "https://strefainwestorow.pl/wiadomosci/20261126/grupa-text-bije-konsensus-analitykow-34-mln-zl-zysku-netto-w-ii-kw-2026"
+   },
+   {
+    "t": "Text zrobił miłą niespodziankę inwestorom, ale jest jeden cień",
+    "u": "https://www.parkiet.com/technologie/art45546401-text-zrobil-mila-niespodzianke-inwestorom-ale-jest-jeden-cien"
+   },
+   {
+    "t": "Text SA – dywidendy",
+    "u": "https://strefainwestorow.pl/notowania/spolki/PLLVTSF00010/dywidendy"
+   },
+   {
+    "t": "Text SA – akcjonariat",
+    "u": "https://strefainwestorow.pl/notowania/spolki/PLLVTSF00010/akcjonariat"
+   }
+  ]
+ },
+ "KGN": {
+  "data": "2026-11-30",
+  "regula": "wybicie",
+  "werdykt": "z zastrzeżeniami",
+  "analityk": "Wybicia Kogeneracji 30.11 (+6,7%, nowy roczny szczyt) nie wyjaśnia żaden znaleziony komunikat ESPI/EBI. III kw. przyniósł stratę netto ok. 34 mln zł (rezerwa CO2 +32%), ale 9M to ok. 173 mln zł zysku netto; raport III kw. wyszedł 24.11, więc w oknie nie ma raportu okresowego. W oknie trzymania jest NWZ 16.12, do którego PGE Energia Ciepła (~58% akcji) dopisała 25.11 uchwałę o nieznanej treści; trwa pozew Lemuria Partners o uchylenie uchwały NWZ z 22.05. Dywidendy za 2025 brak, free float poza OFE ok. 19%, płynność niska.",
+  "byk": [
+   "Reguła przez 14 lat była na plus w każdym roku (śr. +1,2–1,6% w 10 sesji, +2,3% w 20), choć zyskownych jest tylko ~52% transakcji.",
+   "Wybicie wyraźnie potwierdzone: wolumen 5× mediany (próg 1,5×), zamknięcie 103,00 zł blisko maksimum dnia 103,80 i 6,7% nad poprzednim szczytem.",
+   "Tło sprzyja: rynek nad SMA200, C/Z TTM ok. 4 (zysk 9M ~173 mln zł), raport III kw. już opublikowany – brak raportu w oknie."
+  ],
+  "niedzwiedz": [
+   "Przewaga jest cienka: śr. +1,2–1,6% przy ~52% trafień i 12% transakcji tracących >10%, a pierwsze 7 wybić na żywo dało śr. −2,15%.",
+   "Wejście po +6,7% przy RSI2 98, RSI2 rynku 82 i w słabym sezonie (śr. −1,2%, 4/12 lat na plus) grozi kupnem blisko lokalnego szczytu.",
+   "NWZ 16.12 z nieznaną uchwałą PGE, pozew Lemuria, brak komunikatu i free float ~19% grożą luką pod stop 95,83 zł (−7–9%)."
+  ],
+  "ryzyko": "Największe ryzyko to wybicie bez komunikatu przy free floacie ~19%, które może się cofnąć luką pod stop 95,83 zł (−7–9%). Sygnał unieważnia zamknięcie poniżej 96,50 zł albo ujawnienie przed NWZ 16.12 niekorzystnej uchwały PGE. W ramach reguły: wyjście 14.12, bez przedłużania do 20 sesji przez NWZ.",
+  "zrodla": [
+   {
+    "t": "Wiadomości KGN",
+    "u": "https://www.biznesradar.pl/wiadomosci/KGN"
+   },
+   {
+    "t": "Kogeneracja podaje wstępne wyniki: strata 34 mln zł w III kw.",
+    "u": "https://pl.investing.com/news/global-filings/zespol-elektrocieplowni-wroclawskich-kogeneracja-sa-podaje-wstepne-wyniki-strata-34-mln-zl-w-iii-kw-zysk-173-mln-zl-za-9-miesiecy-2026-r-93CH-1632842"
+   },
+   {
+    "t": "Kogeneracja nie wypłaci dywidendy z zysku za 2025",
+    "u": "https://strefainwestorow.pl/wiadomosci/20260611/kogeneracja-nie-wyplaci-dywidendy-z-zysku-za-25-popr"
+   },
+   {
+    "t": "Otrzymanie pozwu o uchylenie uchwały NWZ",
+    "u": "https://www.parkiet.com/komunikaty-espi/art45019751-zespol-elektrocieplowni-wroclawskich-kogeneracja-sa-otrzymanie-pozwu-o-uchylenie-uchwaly-nadzwyczajnego-walnego-zgromadzenia"
+   }
+  ]
  }
 }
