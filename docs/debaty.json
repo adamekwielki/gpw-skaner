@@ -104,76 +104,6 @@
    }
   ]
  },
- "WAS": {
-  "data": "2026-11-17",
-  "regula": "wystrzal",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Wystrzał 16.11 (+14,8%) po raporcie za III kw. z 13.11: przychody 213,6 mln zł (+83% r/r), zysk netto 27,5 mln zł wobec 8,6 mln rok wcześniej; po 9 mies. zysk 50,8 mln (13,0 mln). Na NWZ 02.11 wymieniono całą radę nadzorczą (3 członków powołał W. Wajda z osobistego uprawnienia). Raport już za nami, do 01.12 brak zaplanowanych zdarzeń; C/Z ok. 8,9. Ryzyka: kurs ok. +330% od początku roku, tuż pod kwietniowym szczytem 9,4 zł, rosnący udział niskomarżowego handlu.",
-  "byk": [
-   "Reguła Wystrzał ma 14 lat historii: limit 38,2% jest już wypełniony, a takie transakcje były zyskowne w 84–85% przypadków (+1,4%/+1,0% trening/test).",
-   "Wybicie ma podstawy fundamentalne: w III kw. przychody wzrosły o 83% r/r, zysk netto z 8,6 do 27,5 mln, a C/Z wynosi ok. 8,9.",
-   "Cel +2% (9,02 zł) leży poniżej zamknięcia z 16.11 (9,30 zł), WAS reagował na sygnały średnio +6,0% (15 przypadków), a RSI2 rynku 11 sugeruje odbicie."
-  ],
-  "niedzwiedz": [
-   "Asymetria jest niekorzystna: cel +2% (9,02 zł), a stop 7,75 zł to ok. −12% od 8,84 zł, przy zmienności dziennej 7,8% i co dziesiątej transakcji tracącej >10%.",
-   "Dzienny Stoch RSI 94 to strefa realizacji zysku, kurs urósł o ok. 330% od początku roku i stoi tuż pod kwietniowym szczytem 9,4 zł, a 17.11 już −3,4%.",
-   "Tło nie sprzyja: okres 15.11–15.12 dawał średnio −1,2% (na plus 4 z 12 lat), WIG dziś −1,5%, a spółki z największym skokiem przegrywają z rynkiem o 0,6–0,9 pkt."
-  ],
-  "ryzyko": "Największe ryzyko to odwrót po rajdzie (+330% od początku roku, Stoch RSI 94, opór 9,4 zł) w słabym sezonie. Sygnał słabnie poniżej ok. 8,10 zł (poziom sprzed wystrzału 16.11), unieważnia go stop 7,75 zł. Ograniczenie: pół pozycji, stop 7,75 zł, wyjście najpóźniej po 10 sesjach (ok. 01.12).",
-  "zrodla": [
-   {
-    "t": "Parkiet – Imponująca poprawa w Wasko, kurs rośnie",
-    "u": "https://www.parkiet.com/wyniki-spolek/art45493511-imponujaca-poprawa-w-wasko-kurs-rosnie"
-   },
-   {
-    "t": "ITReseller – WASKO zwiększyło przychody o 83% i ponad trzykrotnie zysk netto",
-    "u": "https://itreseller.pl/wasko-zwiekszylo-przychody-o-83-i-ponad-trzykrotnie-zysk-netto/"
-   },
-   {
-    "t": "BiznesRadar – WASKO 35/2026 Zmiany w składzie Rady Nadzorczej",
-    "u": "https://www.biznesradar.pl/a/165828,wasko-sa-35-2026-zmiany-w-skladzie-rady-nadzorczej-wasko-s-a"
-   },
-   {
-    "t": "BiznesRadar – wskaźniki wartości rynkowej WASKO",
-    "u": "https://www.biznesradar.pl/wskazniki-wartosci-rynkowej/WASKO"
-   }
-  ]
- },
- "KTY": {
-  "data": "2026-11-17",
-  "regula": "chop",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Raport za III kw. wyszedł 26.10: przychody 1 635 mln zł (+13% r/r), zysk netto 208 mln (+18,2%), nieco powyżej konsensusu; prognoza 2026 podtrzymana (EBITDA 1,11 mld zł). Przyczyny wybicia z 13.11 nie znaleziono, w listopadzie brak nowych ESPI i rekomendacji; II transza dywidendy wypłacona 04.11, do 01.12 brak zaplanowanych zdarzeń. C/Z ok. 18–20, akcjonariat zdominowany przez OFE. Ryzyka: przejęcie METRA (EV 645 mln EUR, dług netto/EBITDA do ok. 2,5–2,7x), słabszy sezonowo IV kw., ceny aluminium i mocny złoty.",
-  "byk": [
-   "Warunek reguły spełniony: CHOP spadł z 74 do 49 przy RSI2 rynku 11 (<30), a historycznie dawało to ~73% zyskownych, choć średnio tylko +0,5–1%.",
-   "KTY jest w trendzie (nad SMA200, −2,9% od rocznego szczytu) z RSI2 16, a cel +3% przy zmienności dziennej 2,2% to niespełna półtorej typowej sesji.",
-   "Fundamenty wspierają: III kw. nieco powyżej konsensusu (zysk netto +18,2% r/r), prognoza 2026 podtrzymana, dywidenda wypłacona i brak zaplanowanych zdarzeń do 01.12."
-  ],
-  "niedzwiedz": [
-   "Przewaga reguły jest znikoma: ~73% zyskownych wobec ~70% przy losowym wejściu z TP 2–3%, a sygnały na KTY dały średnio tylko +0,1% z 15.",
-   "Rynek jest o krok od paniki (RSI2 11, próg <10; WIG −1,5%), sezon 15.11–15.12 średnio −1,2% (plus 4/12 lat), a plan nie ma stopu.",
-   "Wybicie z 13.11 już zawiodło (−1,84%, przyczyny nie znaleziono), do 01.12 brak katalizatorów, a C/Z ok. 20 i dług po METRA do 2,7x EBITDA."
-  ],
-  "ryzyko": "Największe ryzyko to rynek o krok od paniki (RSI2 11) przy pozycji bez stopu i nieudanym wybiciu z 13.11. Sygnał unieważnia otwarcie 18.11 powyżej 1 310,98 zł lub nieoczekiwany komunikat (np. w sprawie METRA) przed 01.12. Ograniczenie: mała pozycja, bez dokładania, wyjście najpóźniej na zamknięciu 01.12.",
-  "zrodla": [
-   {
-    "t": "BiznesRadar – Grupa Kęty zwiększa zysk netto w III kw. 2026 o 18%",
-    "u": "https://www.biznesradar.pl/a/164089,grupa-kety-zwieksza-zysk-netto-w-iii-kw-2026-r-o-18-i-podtrzymuje-caloroczna-prognoze-my-spogladamy-dalej-br-premium"
-   },
-   {
-    "t": "BiznesRadar – wiadomości KETY",
-    "u": "https://www.biznesradar.pl/wiadomosci/KETY"
-   },
-   {
-    "t": "Strefa Inwestorów – akcjonariat KTY",
-    "u": "https://strefainwestorow.pl/notowania/spolki/PLKETY000011/akcjonariat"
-   },
-   {
-    "t": "Grupa Kęty – kalendarz zdarzeń korporacyjnych 2026",
-    "u": "https://grupakety.com/en/raporty_biezace/update-of-the-calendar-of-corporate-events-for-the-year-2026/"
-   }
-  ]
- },
  "KGH": {
   "data": "2026-11-18",
   "regula": "🔥 Panika",
@@ -785,6 +715,111 @@
    {
     "t": "Otrzymanie pozwu o uchylenie uchwały NWZ",
     "u": "https://www.parkiet.com/komunikaty-espi/art45019751-zespol-elektrocieplowni-wroclawskich-kogeneracja-sa-otrzymanie-pozwu-o-uchylenie-uchwaly-nadzwyczajnego-walnego-zgromadzenia"
+   }
+  ]
+ },
+ "TOR": {
+  "data": "2026-12-01",
+  "regula": "wystrzal",
+  "werdykt": "z zastrzeżeniami",
+  "analityk": "Skok 30.11 (+10,6%) bez ESPI – po konferencji wynikowej zarząd zapowiedział ok. 2 mld zł przychodów z portfela w 2027, w tym 700–800 mln zł z kontraktu Warszawa Wschodnia. Wcześniej kurs spadł do dołka 52 tyg. po słabym III kw.: przychody 546,9 mln zł (+8,4% r/r), EBIT −11,4%, najniższa marża brutto od 6 kwartałów, CFO 9M −146,6 mln zł, portfel 5,98 mld zł (6,34 mld w czerwcu). Raport okresowy przed 21.12 raczej nie wypada (roczny w marcu); C/Z ok. 17. Ryzyko właścicielskie: CPK (38%) – spekulacje o przekazaniu pakietu innej spółce państwowej, Mirbud wyszedł z akcjonariatu.",
+  "byk": [
+   "Reguła 🚀 przez 14 lat dała ok. 90% zyskownych zagrań (śr. +1,5%), a limity 38,2% i 61,8% utrzymały 84–87% skuteczności także na danych testowych.",
+   "Wystrzał 30.11 (+10,6% przy 2,6× wolumenie) poparła konferencja: ok. 2 mld zł przychodów w 2027 i kontrakt Warszawa Wschodnia za 700–800 mln zł.",
+   "Plan nie goni kursu (gonienie daje −1 do −3%): kupuje po 57,52/56,18 zł na korekcie, a TOR ma średnio +1,6% z 19 wcześniejszych sygnałów."
+  ],
+  "niedzwiedz": [
+   "Aktywne ostrzeżenie skanera: nowy dołek 52 tyg. w ostatnich 20 sesjach, a w testach takie spółki przegrywały z rynkiem o 1–2,7 pkt w 2–4 tygodnie.",
+   "RSI2 rynku 91, a połowa listopada–połowa grudnia dawała śr. −1,2% (na plus w 4 z 12 lat) – zlecenie obowiązuje akurat do 21.12.",
+   "Skok bez ESPI oparto na deklaracjach zarządu, a dane są słabe: EBIT −11,4%, najniższa marża od 6 kwartałów, CFO 9M −146,6 mln zł, malejący portfel."
+  ],
+  "ryzyko": "Największe ryzyko to aktywne ostrzeżenie dołka 52 tyg. przy słabych fundamentach (CFO 9M −146,6 mln zł), wykupionym rynku (RSI2 91) i słabym sezonie. Sygnał unieważnia spadek poniżej 52,54 zł albo komunikat o zmianie właściciela pakietu CPK przed 21.12. Ograniczenie: tylko limity 57,52/56,18 zł bez gonienia kursu, twardy stop 52,54 zł.",
+  "zrodla": [
+   {
+    "t": "Stockwatch – Przychody Torpolu wzrosły do 546,86 mln zł w III kw. 2026",
+    "u": "https://www.stockwatch.pl/wiadomosci/torpol-iii-kwartal-2026-przychody-rentownosc-portfel-zamowien,akcje,386521"
+   },
+   {
+    "t": "Strefa Inwestorów – Torpol: w '27 do 800 mln zł przychodów z kontraktu W-wa Wschodnia",
+    "u": "https://strefainwestorow.pl/wiadomosci/20261130/torpol-zaklada-stabilne-rdr-przychody-w-26-w-27-do-800-mln-zl-przychodow-z"
+   },
+   {
+    "t": "Stockwatch – Torpol: 50,1 mln zł zysku po trzech kwartałach 2026",
+    "u": "https://www.stockwatch.pl/wiadomosci/torpol-wstepne-wyniki-trzy-kwartaly-2026-zysk-netto,akcje,385050"
+   },
+   {
+    "t": "Parkiet – Torpol o wynikach, portfelu i współpracy z Mirbudem oraz Polimeksem",
+    "u": "https://www.parkiet.com/budownictwo/art45105341-torpol-o-wynikach-portfelu-i-wspolpracy-z-mirbudem-oraz-polimeksem"
+   }
+  ]
+ },
+ "WAS": {
+  "data": "2026-12-01",
+  "regula": "wybicie",
+  "werdykt": "poważne zastrzeżenia",
+  "analityk": "Wybicie 01.12 na nowy szczyt 52 tyg. (11,20 zł, poprzedni 10,50 zł) bez nowych istotnych informacji – od 17.11 tylko ESPI 37/2026 z 20.11 o umowie z nieujawnionym kontrahentem i bez wartości oraz rejestracja statutu (26.11); brak rekomendacji i transakcji insiderów. Tło: III kw. przychody 213,6 mln zł (+83% r/r), zysk netto 27,5 mln zł (8,6 mln); C/Z ok. 11 (szacunek). Raportu okresowego do końca grudnia nie ma. W. Wajda ok. 67%, free float ok. 32%, 02.11 wymieniono całą RN; ryzyka: zależność od zamówień publicznych/KPO, ujemne przepływy w I pół. (−28 mln zł), kurs ok. +330% od początku roku.",
+  "byk": [
+   "Reguła była na plus w każdym z 14 lat: średnio +1,6%/+1,2% w 10 sesji i +2,3% w 20 sesji, choć wynik ciągną nieliczne duże ruchy.",
+   "Wybicie ma oparcie w wynikach: w III kw. przychody wzrosły o 83% r/r do 213,6 mln zł, zysk netto 27,5 mln wobec 8,6 mln, C/Z ok. 11.",
+   "WAS ma ⭐ (śr. +6,6% z 15 sygnałów), a wybicie ponad szczyt 10,50 zł potwierdza wolumen 1,8× mediany, powyżej progu 1,5×."
+  ],
+  "niedzwiedz": [
+   "RSI2 rynku 91, a połowa listopada–połowa grudnia bywała słaba (śr. −1,2%, plus w 4 z 12 lat); planowane wyjście 15.12 wypada w tym oknie.",
+   "Na żywo w listopadzie wybicia dały tylko 3/8 zyskownych, śr. −0,6%, a 14-letnia statystyka to ~52% trafień.",
+   "Przy zmienności 7,1% dziennie stop wypada 14% niżej (9,61 zł), w testach co 5. transakcja traciła ponad 10%, a kurs wzrósł już o 330% od początku roku."
+  ],
+  "ryzyko": "Ryzyko to wybicie po rajdzie +330% przy zmienności 7,1% (aktywne ostrzeżenie skanera) w słabym sezonie i przy RSI2 rynku 91, plus niewyjaśniona umowa z ESPI 37/2026 (20.11). Sygnał unieważnia zamknięcie poniżej 10,50 zł albo stopu 9,61 zł. Ograniczenie: najwyżej pół pozycji, nie kupować powyżej 11,42 zł, stop kroczący.",
+  "zrodla": [
+   {
+    "t": "BiznesRadar – wiadomości WAS",
+    "u": "https://www.biznesradar.pl/wiadomosci/WAS"
+   },
+   {
+    "t": "BiznesRadar – WASKO 35/2026 Zmiany w składzie Rady Nadzorczej",
+    "u": "https://www.biznesradar.pl/a/165828,wasko-sa-35-2026-zmiany-w-skladzie-rady-nadzorczej-wasko-s-a"
+   },
+   {
+    "t": "Parkiet – Wasko królem sesji, rynek docenia poprawę wyników",
+    "u": "https://www.parkiet.com/technologie/art45135921-wasko-krolem-sesji-rynek-docenia-poprawe-wynikow"
+   },
+   {
+    "t": "Stockanalysis – Wasko S.A. (WSE:WAS)",
+    "u": "https://stockanalysis.com/quote/wse/WAS/"
+   }
+  ]
+ },
+ "MBR": {
+  "data": "2026-12-01",
+  "regula": "wybicie",
+  "werdykt": "z zastrzeżeniami",
+  "analityk": "Wybicie na szczyt 52 tyg. (455 zł) po raporcie za III kw. z 19.11: zysk netto 49,3 mln zł wobec straty 38,3 mln rok wcześniej; 9M przychody 331,7 mln zł (+57,8% r/r), zysk 91,5 mln zł, C/Z 12,9. Nowe kontrakty na likwidację nielegalnych składowisk (Parkiet, 04.11); 25.11 ESPI o zastawie pod kredyt i opcji put na 5% EL-KAJO. Do końca grudnia brak raportu, dywidendy i WZA; brak transakcji insiderów. Kurs blisko celu Noble (462 zł, „akumuluj”); zysk opiera się na jednorazowych „bombach ekologicznych” – Noble zakłada ich spadek ze 127 do 62 mln zł w 2027.",
+  "byk": [
+   "Regułę testowano 14 lat i każdy rok wyszedł na plus: średnio +1,6% w 10 sesji i +2,3% w 20, choć na żywo w XI zarobiły tylko 3/8 wybić.",
+   "Wybicie jest czyste: 455 zł wyraźnie nad starym szczytem 436 zł, wolumen 2,5× mediany (próg 1,5×), bez ostrzeżeń skanera.",
+   "Za ruchem stoją wyniki: zysk netto 9M 91,5 mln zł (rok wcześniej strata), przychody +57,8% r/r, C/Z 12,9; 12 sygnałów na spółce dało śr. +1,9%."
+  ],
+  "niedzwiedz": [
+   "Rynek jest krótkoterminowo wykupiony (RSI2 91), a okres połowa listopada–połowa grudnia był słaby: śr. −1,2%, na plus tylko w 4 z 12 lat.",
+   "Na żywo w listopadzie wybicia dały 3/8 zyskownych, śr. −0,6%, a historycznie reguła ma ~52% trafień i 12% transakcji traci ponad 10%.",
+   "Kurs 455 zł jest blisko celu Noble 462 zł, a zysk opiera się na jednorazowych „bombach ekologicznych”, których przychody mają spaść ze 127 do 62 mln zł."
+  ],
+  "ryzyko": "Największe ryzyko to nieudane wybicie przy wykupionym rynku (RSI2 91), słabym sezonie do połowy grudnia i słabych wybiciach na żywo (3/8). Sygnał unieważnia zamknięcie poniżej stopu 427,86 zł; powrót pod stary szczyt 436 zł to wczesne ostrzeżenie. Nie kupować powyżej 464,10 zł 02.12, stop kroczący, bez TP.",
+  "zrodla": [
+   {
+    "t": "BiznesRadar – MO-BRUK raport kwartalny skonsolidowany 3/2026",
+    "u": "https://www.biznesradar.pl/a/170760,mo-bruk-sa-raport-okresowy-kwartalny-skonsolidowany-3-2026-qsr"
+   },
+   {
+    "t": "Parkiet – Mo-Bruk",
+    "u": "https://www.parkiet.com/spolka/mo-bruk"
+   },
+   {
+    "t": "Noble Securities – rekomendacja MBR 31.08.2026",
+    "u": "https://www.gpw.pl/pub/pwpa/20260831_noble_securities_mbr_pl_ra.pdf"
+   },
+   {
+    "t": "BiznesRadar – wiadomości MBR",
+    "u": "https://www.biznesradar.pl/wiadomosci/MBR"
    }
   ]
  }
