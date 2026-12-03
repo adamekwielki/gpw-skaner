@@ -104,177 +104,6 @@
    }
   ]
  },
- "KGH": {
-  "data": "2026-11-18",
-  "regula": "🔥 Panika",
-  "werdykt": "bez zastrzeżeń",
-  "analityk": "Szósta spadkowa sesja z rzędu (18.11: −6,1% do 248,20 zł, najniższe zamknięcie 2026) – media łączą ją z miedzią na LME najniżej od 5 miesięcy (−10% w miesiąc). Wyniki za III kw. wyszły 18.11 po sesji: skoryg. EBITDA 3,996 mld zł (ok. 12% nad konsensusem), zysk netto 1,937 mld zł (rok temu 433 mln), przychody 12,04 mld zł (konsensus 12,37 mld). Dług netto/EBITDA 0,3, C/Z ok. 6; dywidenda wypłacona w lipcu, NWZ było 3.11 – w oknie do 02.12 nie znaleziono raportu ani WZA. Ryzyka: miedź i srebro, energia, podatek od kopalin, capex Sierra Gorda.",
-  "byk": [
-   "Wyniki III kw. wyszły po sesji 18.11, więc kurs ich nie uwzględnia: skoryg. EBITDA 3,996 mld zł (ok. 12% nad konsensusem), zysk 1,937 mld zł.",
-   "Warunki reguły Panika spełnione (RSI2 rynku 9, −13,8% w 5 sesji), a 15 wcześniejszych sygnałów na KGH dało średnio +3,6%.",
-   "W oknie do 02.12 nie ma raportu, WZA ani dywidendy; bilans mocny (dług netto/EBITDA 0,3, C/Z ok. 6)."
-  ],
-  "niedzwiedz": [
-   "Spadek ma przyczynę fundamentalną – miedź najniżej od 5 miesięcy – a kurs jest pod SMA200 po sześciu sesjach spadków z rzędu.",
-   "Wyniki zmienią otwarcie: luka powyżej 253,16 zł oznacza brak wejścia, a przychody poniżej konsensusu (12,04 vs 12,37 mld zł) mogą dać lukę w dół.",
-   "Kurs jest tylko ok. 4% nad minimum 2026 (ok. 238 zł), a sezon 15.11–15.12 historycznie średnio −1,2%."
-  ],
-  "ryzyko": "Największe ryzyko to dalszy spadek miedzi na LME i luka na otwarciu 19.11 po wynikach. Sygnał unieważnia otwarcie powyżej 253,16 zł (brak wejścia) albo zejście poniżej ok. 238 zł (nowy dołek roczny). W ramach reguły: pół pozycji i wejście tylko przy otwarciu w przedziale ok. 238–253 zł.",
-  "zrodla": [
-   {
-    "t": "Parkiet: kontynuacja wyprzedaży akcji KGHM",
-    "u": "https://www.parkiet.com/gielda/art45509191-podaz-nie-odpuszcza-krajowym-indeksom-fatalna-passa-akcji-kghm"
-   },
-   {
-    "t": "WNP: Giełdowe kłopoty KGHM-u",
-    "u": "https://www.wnp.pl/rynki/gieldowe-klopoty-kghm-u-kurs-giganta-zbliza-sie-do-tegorocznych-minimow,1120993.html"
-   },
-   {
-    "t": "StrefaInwestorów: EBITDA KGHM w III kw. vs konsensus",
-    "u": "https://strefainwestorow.pl/wiadomosci/20261118/skorygowana-ebitda-grupy-kghm-wyniosla-w-iii-kw-3996-mld-zl-wobec-3564-mld-zl"
-   },
-   {
-    "t": "Stockwatch: KGHM dywidendy",
-    "u": "https://www.stockwatch.pl/gpw/kghm,notowania,dywidendy.aspx"
-   }
-  ]
- },
- "BMC": {
-  "data": "2026-11-18",
-  "regula": "🔥 Panika",
-  "werdykt": "poważne zastrzeżenia",
-  "analityk": "Nie znaleziono jednego wyraźnego powodu spadku o 21% w 5 sesji. 17.11 spółka opublikowała trzy ESPI: zmianę rozliczenia sprzedaży udziałów Bumech Defense (do BDP za 12,56 mln zł), PRZESUNIĘCIE terminu raportu za III kw. (nowej daty nie ustalono; termin ustawowy ok. 29.11 – w oknie) i transakcję na akcjach spółki (kierunek nieznany). Przychody spadają (410 → 329 → 182 mln zł), zysk netto 12 mies. +364 mln zł jest jednorazowy przy stracie na sprzedaży −170 mln; zobowiązania 220 mln zł przewyższają aktywa 174 mln (kapitał ok. −45 mln). Toczy się sprawa układu PG Silesia; rekomendacji brak.",
-  "byk": [
-   "Reguła w panice dawała ~95% zyskownych transakcji (śr. +2,5% w ~3 dni), a 14 sygnałów na BMC średnio +1,5%.",
-   "Spadek o 21,1% w 5 sesji bez jednego wyraźnego negatywnego powodu wygląda na wyprzedanie, a do TP 8,78 zł trzeba tylko +3%.",
-   "Ryzyko ogranicza pół pozycji (zmienność 8,1%), a sprzedaż Bumech Defense za 12,56 mln zł (ok. 10% kapitalizacji) może dać impuls."
-  ],
-  "niedzwiedz": [
-   "Aktywne ostrzeżenie skanera o nowym dołku 52 tyg. – w testach takie spółki przegrywały z rynkiem o ok. 1,5 pkt w 10 sesji.",
-   "Raport za III kw. przesunięto bez znanej daty; termin ustawowy ok. 29.11 wypada w oknie, wbrew zasadzie 3 sesji przed raportem.",
-   "Kapitał własny ok. −45 mln zł, przychody spadają 410→329→182 mln zł, a trzy ESPI z 17.11 pozostają niewyjaśnione."
-  ],
-  "ryzyko": "Aktywne ostrzeżenie o dołku 52 tyg., ujemny kapitał i trzy niewyjaśnione ESPI z 17.11. Raport za III kw. przesunięto bez daty – termin ok. 29.11 wypada w oknie, co łamie zasadę 3 sesji przed raportem. W ramach reguły: rezygnacja z wejścia; najwyżej symboliczna pozycja, gdy nowa data raportu okaże się po 02.12.",
-  "zrodla": [
-   {
-    "t": "Biznesradar: wiadomości Bumech",
-    "u": "https://www.biznesradar.pl/wiadomosci/BUMECH"
-   },
-   {
-    "t": "Zbycie udziałów Bumech Defense (26.10.2026)",
-    "u": "https://www.money.pl/gielda/komunikaty/7344210930692673.html"
-   },
-   {
-    "t": "ESPI 68/2026 – zmiana terminu raportu",
-    "u": "https://www.money.pl/gielda/komunikaty/7352026072650305.html"
-   },
-   {
-    "t": "StrefaInwestorów: Bumech wyniki finansowe",
-    "u": "https://strefainwestorow.pl/notowania/spolki/PLBMECH00012/wyniki-finansowe"
-   }
-  ]
- },
- "CRQ": {
-  "data": "2026-11-18",
-  "regula": "🔥 Panika",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Creotech Quantum (spin-off kwantowy Creotech Instruments, na GPW od 17.04.2026) spadł z 196,90 zł (13.11) do 169,45 zł, blisko minimum 52 tyg. 166,25 zł. Jedyny ESPI z 3 tygodni (16.11) jest pozytywny – projekt UE QIA-Phase2 (ok. 240 tys. EUR); negatywnych komunikatów nie znaleziono, spadek wygląda na sentyment rynku. Raport za III kw. jeszcze nie wyszedł – termin ustawowy ok. 29.11, czyli prawdopodobnie w oknie. Brak przychodów ze sprzedaży (wynik z grantów), kapitalizacja ok. 543 mln zł, C/Z ok. 130; majowa emisja po 232 zł.",
-  "byk": [
-   "Jedyny ESPI z ostatnich 3 tygodni był pozytywny (projekt UE QIA-Phase2), negatywnych komunikatów brak – spadek wygląda na sentyment rynku.",
-   "Cztery spadkowe sesje z rzędu w czasie paniki (RSI2 rynku 9) to układ, w którym reguła dawała ~95% zyskownych transakcji.",
-   "Kurs jest ok. 27% pod ceną emisji serii D (232 zł) i wciąż nad minimum 52 tyg., a TP wymaga tylko +3%."
-  ],
-  "niedzwiedz": [
-   "Raport za III kw. jeszcze nie wyszedł i prawdopodobnie wypadnie w oknie (termin ok. 29.11), co koliduje z zasadą 3 sesji przed raportem.",
-   "Kurs jest niecałe 2% nad minimum 52 tyg. (166,25 zł), a spółka nie ma żadnej historii sygnałów w skanerze.",
-   "Zmienność 7% to profil „loterii”; brak przychodów, C/Z ok. 130, w czerwcu −40% i możliwe kolejne emisje."
-  ],
-  "ryzyko": "Raport za III kw. bez znanej daty – termin ok. 29.11 najpewniej w oknie, co grozi luką na spółce bez przychodów. Sygnał unieważnia zamknięcie poniżej 166,25 zł (nowy dołek 52 tyg.) albo raport ogłoszony na mniej niż 3 sesje od wejścia. W ramach reguły: pół pozycji, a bez TP wyjście na sesji przed raportem.",
-  "zrodla": [
-   {
-    "t": "Parkiet: Creotech Quantum",
-    "u": "https://www.parkiet.com/firmy/445361-creotech-quantum"
-   },
-   {
-    "t": "Bankier: Creotech Quantum wiadomości",
-    "u": "https://www.bankier.pl/gielda/notowania/akcje/CRQUANTUM/wiadomosci"
-   },
-   {
-    "t": "StrefaInwestorów: Creotech Quantum wyniki",
-    "u": "https://strefainwestorow.pl/notowania/spolki/PLCTHQM00018/wyniki-finansowe"
-   }
-  ]
- },
- "S2B": {
-  "data": "2026-11-19",
-  "regula": "🔥 Panika",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Syn2bio to biotech wydzielony z Synektika (GPW od 04.2026, kap. ok. 484 mln zł); konkretnego powodu spadku z 64,00 zł (13.11) nie znaleziono, a 05.11 osoba powiązana kupiła akcje. Raport roczny 2025/26 (rok obrotowy X–IX) wypada 03.12 – w dniu wyjścia czasowego; w IV kw. spółka zapowiada wyniki interim III fazy SYN2 w Europie, bez daty. Brak przychodów, R&D ok. 11 mln zł/kw., gotówka ok. 19 mln zł (30.06) na 10–11 miesięcy – prawdopodobna emisja; czeka na IND z FDA. Akcjonariatu nie ustalono, zakres 52 tyg. 26,20–96,60 zł.",
-  "byk": [
-   "Warunki reguły 🔥 Panika są spełnione z naddatkiem: RSI2 rynku 6 (<10), spółka −11,6% w 5 sesji, a rynek pozostaje nad SMA200.",
-   "Badanie 14-letnie daje 84–85% zyskownych transakcji i 36/55 kwartałów na plus; w tym epizodzie KGH, BMC i ASB już zamknięto z zyskiem +2,6%.",
-   "Zmienność dzienna 6,6% sprawia, że cel +3% to mniej niż jedna typowa sesja, a kupno insidera z 05.11 i brak katalizatora sugerują wyprzedaż techniczną."
-  ],
-  "niedzwiedz": [
-   "Bez stopu w spółce biotech czekającej na zdarzenia binarne: wyniki interim III fazy SYN2 mogą wypaść w oknie, a raport roczny przypada na dzień wyjścia 03.12.",
-   "Gotówka ok. 19 mln zł przy R&D ok. 11 mln zł/kwartał wskazuje na prawdopodobną emisję, więc spadek może wyceniać rozwodnienie, a nie samą panikę.",
-   "Badanie 14-letnie daje średnio tylko +0,29%/+0,86%, a 7% transakcji traci >10%; S2B ma zmienność 6,6% dziennie, brak historii, a sezon był na plus w 4/12 lat."
-  ],
-  "ryzyko": "Największe ryzyko to luka cenowa w biotechu bez stopu: interim III fazy SYN2 albo emisja przy gotówce na 10–11 mies. Sygnał unieważnia ogłoszenie emisji lub interimu przed wyjściem albo zamknięcie poniżej 50 zł. Raport roczny jest 03.12, więc wyjście czasowe warto przenieść na zamknięcie 02.12, a pozycję trzymać ≤½.",
-  "zrodla": [
-   {
-    "t": "Syn2bio – wiadomości i ESPI (BiznesRadar)",
-    "u": "https://www.biznesradar.pl/wiadomosci/S2B"
-   },
-   {
-    "t": "Prace nad SYN2 pochłonęły 11 mln zł, spółka czeka na ruch FDA",
-    "u": "https://www.biznesradar.pl/a/150030,prace-nad-syn2-pochlonely-11-mln-zl-spolka-czeka-na-ruch-fda"
-   },
-   {
-    "t": "Kalendarium publikacji raportów okresowych (StrefaInwestorów)",
-    "u": "https://strefainwestorow.pl/dane/raporty/lista-publikacji-raportow-okresowych/all"
-   },
-   {
-    "t": "Syn2bio – Parkiet",
-    "u": "https://www.parkiet.com/spolka/PLSNBIO00013"
-   }
-  ]
- },
- "VOT": {
-  "data": "2026-11-19",
-  "regula": "🔥 Panika",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Żaden ESPI nie tłumaczy spadku z 39,30 zł (12.11); część zniżki od 19.10 to odcięcie 2,50 zł zaliczki, a DM BOŚ 12.10 obniżył zalecenie do „trzymaj” (48,8 zł) z powodu wyczerpywania się spraw frankowych. 19.11 kurs spadł o 5,95% (min. 33,30 zł) przy dwóch ESPI: rezygnacji członka RN (bez powodu) i zapowiedzi drugiej zaliczki za 2026 (kwota nieznana, wymaga zgody RN). Raport za III kw. 24.11 – w oknie trzymania; prognoza zysku III kw. 28,0 mln zł (−5% r/r), za I–III kw. −22% r/r. C/Z ok. 3,6–3,8, C/WK 1,16, ujemny dług netto, Dadełło (DSA) 57,08%, niska płynność.",
-  "byk": [
-   "Warunki reguły są spełnione (RSI2 rynku 6, VOT −11,5% w 5 sesji), rynek jest nad SMA200, a przez 14 lat 84–85% transakcji było zyskownych.",
-   "Żaden ESPI nie tłumaczy spadku, a ESPI 42/2026 zapowiada drugą zaliczkę; przy C/Z 3,6–3,8, C/WK 1,16 i ujemnym długu netto to wygląda na panikę, nie fundamenty.",
-   "Cel +3% (35,84 zł) jest poniżej dzisiejszego otwarcia 36,90 zł i mniejszy niż dzienna zmienność 3,8%, a w tym epizodzie KGH, BMC i ASB zamknęły się po +2,6%."
-  ],
-  "niedzwiedz": [
-   "Na samym VOT sygnały dały średnio −0,1% z 14 prób, 14-letnie badanie tylko +0,29–0,86%, a 7% transakcji traci >10% – tu bez stopu i pełną pozycją.",
-   "Raport III kw. wypada 24.11 w oknie trzymania przy spadających zyskach (I–III kw. −22% r/r, TTM 117,6 vs 140,2 mln zł), a spadek bez ESPI może być fundamentalny.",
-   "Niska płynność (58 tys. akcji w dniu spadku) i niewyjaśniona rezygnacja członka RN 19.11, a sezon 15.11–15.12 był na plus tylko w 4 z 12 lat."
-  ],
-  "ryzyko": "Największe ryzyko to raport III kw. 24.11 w oknie trzymania przy zyskach I–III kw. −22% r/r i niewyjaśnionej rezygnacji członka RN, przy braku stopu, pełnej pozycji i niskiej płynności. Sygnał unieważnia zamknięcie poniżej 33,30 zł albo słaby raport 24.11. W ramach reguły: wejście tylko przy otwarciu ≤35,50 zł, cel +3% od faktycznej ceny zakupu.",
-  "zrodla": [
-   {
-    "t": "Votum – notowania i wskaźniki (Stockwatch)",
-    "u": "https://www.stockwatch.pl/gpw/votum,notowania,wskazniki.aspx"
-   },
-   {
-    "t": "Notowania VOTUM (BiznesRadar)",
-    "u": "https://www.biznesradar.pl/notowania/VOTUM"
-   },
-   {
-    "t": "DM BOŚ obniżył cenę docelową akcji Votum do 48,8 zł",
-    "u": "https://strefainwestorow.pl/wiadomosci/20261013/dm-bos-obnizyl-cene-docelowa-akcji-votum-do-488-zl"
-   },
-   {
-    "t": "9 spółek, które jeszcze wypłacą wysokie dywidendy i zaliczki w 2026",
-    "u": "https://strefainwestorow.pl/dywidendy/wysokie-dywidendy-jesien-zaliczki-2026"
-   }
-  ]
- },
  "ICE": {
   "data": "2026-11-20",
   "regula": "🔥 Panika",
@@ -820,6 +649,76 @@
    {
     "t": "BiznesRadar – wiadomości MBR",
     "u": "https://www.biznesradar.pl/wiadomosci/MBR"
+   }
+  ]
+ },
+ "NTT": {
+  "data": "2026-12-03",
+  "regula": "📉 Mocne cofnięcie",
+  "werdykt": "z zastrzeżeniami",
+  "analityk": "Spadek o ok. 40% wywołał raport za III kw. z 27.11: EBIT kwartału 7,04 mln zł (rok wcześniej ok. 10,5 mln), zysk netto 2,0 mln (ok. 7,3 mln); 30.11 kurs spadł o blisko 30%, zarząd wini drożejące komponenty i podtrzymuje plan roczny. Wcześniej rajd >160% od początku roku (koniunktura na pamięci), zakres 52 tyg. 8,59–43,50 zł. Po 9M przychody 961,5 mln zł (+19%), zysk netto 23,1 mln (+53%), C/Z ok. 7,3, kapitalizacja ok. 285 mln zł. Do 17.12 brak raportu, WZA i emisji; free float ok. 31,5%, mała płynność, brak rekomendacji.",
+  "byk": [
+   "Reguła w 14 latach dała 85%/82% zyskownych (trening/test), 13 z 14 lat na plus, wobec 64% i −0,4% przy losowym wejściu – przewaga realna, choć skromna (+1,1%/+0,5%).",
+   "Sygnał jest skrajny: −40,1% w 5 sesji, RSI2=5, kurs nad SMA200 i ok. 53% pod szczytem 52 tyg. – spełnia warunek, przy którym cofnięcia RSI2 działają lepiej.",
+   "Fundamenty nie uzasadniają paniki: 9M zysk netto +53% r/r, C/Z ok. 7,3, C/WK 1,1, zarząd podtrzymuje plan roczny, a do 17.12 brak raportów i emisji."
+  ],
+  "niedzwiedz": [
+   "Spadek o 40,1% to reakcja na słaby III kwartał (EBIT 7,04 wobec ok. 10,5 mln zł, zysk netto 2,0 wobec 7,3 mln), a nie panika bez przyczyny.",
+   "Plan nie ma stopu, a dzienna zmienność wynosi 16% przy małej płynności: 5% transakcji reguły traci ponad 10%, a na żywo BMC stracił 41% po 10 sesjach.",
+   "Okno 04–17.12 wypada w sezonowo słabym okresie (średnio −1,2%, na plus w 4 z 12 lat), a RSI2 rynku 91 oznacza wykupienie szerokiego rynku."
+  ],
+  "ryzyko": "Spadek ma konkretną przyczynę (słaby III kw., 27.11), a reguła nie ma stopu przy zmienności 16% dziennie i małej płynności. Sygnał słabnie, gdy kurs zejdzie pod dołek sesji 3.12 (20,00 zł) albo otworzy się z luką ponad 20,81 zł. Ograniczenie: ½ pozycji, kupno nie drożej niż 20,81 zł, bez dokupowania.",
+  "zrodla": [
+   {
+    "t": "NTT System zarobił w trzecim kwartale mniej niż przed rokiem. Notowania mocno w dół",
+    "u": "https://www.parkiet.com/technologie/art45564701-ntt-system-zarobil-mniej-niz-przed-rokiem-notowania-mocno-spadaja"
+   },
+   {
+    "t": "Rachunek zysków i strat NTT – BiznesRadar",
+    "u": "https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/NTT,C,3"
+   },
+   {
+    "t": "NTT System – notowania i wskaźniki – StockWatch",
+    "u": "https://www.stockwatch.pl/gpw/nttsystem,notowania,wskazniki.aspx"
+   },
+   {
+    "t": "NTT System SA – dywidendy – Strefa Inwestorów",
+    "u": "https://strefainwestorow.pl/notowania/spolki/PLNTSYS00013/dywidendy"
+   }
+  ]
+ },
+ "DNP": {
+  "data": "2026-12-03",
+  "regula": "📉 5 spadków",
+  "werdykt": "z zastrzeżeniami",
+  "analityk": "Brak ESPI/EBI z ostatnich 3 tygodni; wg Biznesradaru (za „Pulsem Biznesu”) kurs spadał po ostrzeżeniu analityka BNP, którego treści nie znaleziono. III kw. (5.11): przychody 9,71 mld zł (+10,8% r/r), zysk netto 483 mln (+0,2%, minimalnie pod konsensusem), LFL tylko +0,1%, marża EBITDA 9M 7,3% wobec 7,8% – zarząd wskazuje deflację żywności i promocje. C/Z ok. 22,4, Biernacki 51%, brak transakcji insiderów i ABB. Do 14.12 brak raportu, WZA i dywidendy; ostatnie komunikaty operacyjne (kasy samoobsługowe, umowa z Energą) neutralne.",
+  "byk": [
+   "Reguła ma solidną historię: na 14 latach 65% transakcji zyskownych, średnio +1,1% (trening) i +1,0% (test), a 13 z 14 lat na plus.",
+   "Sygnał spełnia warunki reguły: pięć spadkowych zamknięć z rzędu przy kursie 1,5% nad SMA100, rynek nad SMA200, a trzy wcześniejsze sygnały na DNP dały średnio +1,5%.",
+   "Spadek wywołała opinia analityka, nie twarde fakty: brak ESPI, ABB, sprzedaży Biernackiego i regulacji, a przychody w III kw. wzrosły o 10,8% r/r."
+  ],
+  "niedzwiedz": [
+   "Rynek jest wykupiony (RSI2 91), a okno do 14.12 przypada na sezonowo słaby okres: od połowy listopada do połowy grudnia średnio −1,2%, plus tylko 4 z 12 lat.",
+   "Spadki mogą mieć tło fundamentalne, a nie być szumem: ostrzeżenie BNP o nieznanej treści, LFL +0,1% i marża EBITDA 9M 7,3% wobec 7,8% rok wcześniej.",
+   "Przewaga jest cienka: średnio +1,1–1,5% na transakcję przy dziennej zmienności 2,9%, a historia DNP to tylko 3 sygnały, więc statystycznie niewiele znaczy."
+  ],
+  "ryzyko": "Największe ryzyko to nieznana treść ostrzeżenia BNP – spadek może mieć tło fundamentalne (LFL +0,1%, kurczące się marże) przy wykupionym rynku (RSI2 91) w słabym sezonie. Sygnał unieważnia zamknięcie poniżej 33,72 zł albo otwarcie 04.12 powyżej 36,16 zł. W ramach reguły: nie gonić kursu, trzymać stop awaryjny i wyjść najpóźniej 14.12.",
+  "zrodla": [
+   {
+    "t": "Dino pokazało wyniki za III kw.",
+    "u": "https://xyz.pl/dzieje-sie/dino-pokazalo-wyniki-za-iii-kw-symboliczne-zmiany-wzgledem-2025-roku-4672"
+   },
+   {
+    "t": "Wiadomości DNP – BiznesRadar",
+    "u": "https://www.biznesradar.pl/wiadomosci/DNP"
+   },
+   {
+    "t": "Dino Polska Q3 2026 earnings summary – Quartr",
+    "u": "https://quartr.com/events/dino-polska-sa-dnp-q3-2026_FkQ4BjYH"
+   },
+   {
+    "t": "Akcjonariat Dino – Strefa Inwestorów",
+    "u": "https://strefainwestorow.pl/notowania/spolki/PLDINPL00011/akcjonariat?page=1"
    }
   ]
  }
