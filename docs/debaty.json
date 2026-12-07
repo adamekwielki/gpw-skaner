@@ -34,107 +34,6 @@
    }
   ]
  },
- "TOA": {
-  "data": "2026-11-23",
-  "regula": "wystrzal",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Wystrzał 06.11 po raporcie za III kw.: przychody 274 mln zł (+22% r/r), zysk netto 28,4 mln zł (+52%); C/Z ok. 9,5, cel Noble 17 zł (16.10). Spadku ze szczytu 14,22 zł (12.11) do ok. 12 zł ani odbicia 23.11 (+2,5%) nic nie wyjaśnia – od 05.11 brak ESPI/EBI, transakcji insiderów i nowych rekomendacji. Do 8.12 brak raportów, dywidendy i WZA. Ryzyka: przepływy operacyjne H1 26 mln zł wobec 67 mln r/r, wyższe zobowiązania po zakupie magazynu (41,6 mln EUR), free float ok. 27%.",
-  "byk": [
-   "Płytszy limit 12,03 zł wypełnił się 20.11, a kurs 12,92 zł jest już ponad celem 12,27 zł – pierwsza transza na zysku lub zamknięta.",
-   "Rynek nad SMA200, RSI2 rynku 39 bez wykupienia, a reguła daje ok. 90% zyskownych transakcji, średnio +1,5%.",
-   "Wystrzał miał podstawy w wynikach: zysk +52% r/r, przychody +22%, C/Z ok. 9,5, cel Noble 17 zł ok. 32% nad kursem."
-  ],
-  "niedzwiedz": [
-   "Asymetria: cel +2% wobec stopu 10,96 zł (−8,9% od 12,03) – jedna strata kasuje ok. 4 wygrane, a reguła miewa straty do −30%.",
-   "Na Toi reguła dała średnio tylko +0,4% z 12 sygnałów, a okno trzymania trafia w słaby sezon (śr. −1,2%, plus w 4 z 12 lat).",
-   "Spadek z 14,22 do ok. 12 zł (−15%) bez znanej przyczyny, słabsze przepływy i mała płynność – realne ryzyko luki pod stop."
-  ],
-  "ryzyko": "Niewyjaśniona korekta z 14,22 do ok. 12 zł przy free floacie ok. 27% – kurs może otworzyć się luką pod stopem 10,96 zł. Sygnał unieważnia zamknięcie poniżej 11,54 zł (dołek z 06.11) lub negatywny ESPI. Zostać przy ½ pozycji i nie przedłużać limitu 11,75 zł po 30.11.",
-  "zrodla": [
-   {
-    "t": "Noble Securities podniósł cenę docelową akcji Toya do 17 zł",
-    "u": "https://strefainwestorow.pl/wiadomosci/20261019/noble-securities-podniosl-cene-docelowa-akcji-toya-do-17-zl"
-   },
-   {
-    "t": "Toya – komunikaty (money.pl)",
-    "u": "https://www.money.pl/gielda/spolki-gpw/pltoya000011,emitent,1.html"
-   },
-   {
-    "t": "Akcjonariat Toya SA",
-    "u": "https://strefainwestorow.pl/notowania/spolki/PLTOYA000011/akcjonariat"
-   },
-   {
-    "t": "Toya – wyniki finansowe",
-    "u": "https://strefainwestorow.pl/notowania/spolki/PLTOYA000011/wyniki-finansowe"
-   }
-  ]
- },
- "EUR": {
-  "data": "2026-11-23",
-  "regula": "wystrzal",
-  "werdykt": "poważne zastrzeżenia",
-  "analityk": "Raport za III kw. (19.11) potwierdził szacunki: przychody 7,28 mld zł (−8,3% r/r), EBITDA 216 mln zł wobec konsensusu 148 mln, zysk akcjonariuszy 16 mln zł zamiast oczekiwanej straty 41 mln; po 9 mies. wciąż strata 69 mln. Koszty −14,5% r/r, 279 z 400 mln zł oszczędności zabezpieczone; 20.11 ogłoszono przygotowania do IPO Frisco (≥2027) i restrukturyzację Dużego Bena (−60 mln zł EBIT 2026). Przyczyna spadku 29.10 o 13% do 4,36 zł (najniżej od 20 lat) nadal nieznana. NWZ 11.12 (siedziba, uprawnienia RN) – tuż po oknie; raportów do 8.12 brak.",
-  "byk": [
-   "Reguła wygrywała w ok. 90% przypadków (śr. +1,5%), a 03.11 dała czysty sygnał: +12% przy 4× wolumenie.",
-   "Wyniki III kw. pobiły konsensus: 16 mln zł zysku zamiast 41 mln straty, EBITDA 216 mln zamiast 148 mln, koszty −14,5% r/r.",
-   "Limity 4,58/4,46 zł są 3,6–6% pod kursem, cel to tylko +2%, a do 8.12 nie ma raportów ani NWZ."
-  ],
-  "niedzwiedz": [
-   "Cel +2% wobec stopu 4,17 zł, czyli ok. −9% od 4,58 i −6,5% od 4,46; rzadkie straty reguły sięgały −30%.",
-   "Skaner ostrzega przed nowym dołkiem 52 tyg. (29.10, 4,36 zł) – takie spółki przegrywały z rynkiem o 1–2,7 pkt w 2–4 tygodnie.",
-   "Słaby sezon (śr. −1,2%, plus w 4 z 12 lat) i brak katalizatora: raport 19.11 tylko potwierdził szacunki z 2.11."
-  ],
-  "ryzyko": "Aktywne ostrzeżenie o nowym dołku 52 tyg., a przyczyna spadku 29.10 (−13%, do 4,36 zł) wciąż nieznana. Sygnał unieważnia zamknięcie poniżej 4,36 zł lub nowy negatywny komunikat. Nie przedłużać limitów po 25.11 i bezwzględnie trzymać stop 4,17 zł.",
-  "zrodla": [
-   {
-    "t": "Eurocash tnie koszty o 14,5% r/r i porządkuje sieć Duży Ben",
-    "u": "https://www.biznesradar.pl/a/171360,eurocash-tnie-koszty-o-14-5-r-r-i-porzadkuje-siec-duzy-ben-spolka-zrealizowala-juz-ponad-90-celu-oszczednosciowego"
-   },
-   {
-    "t": "EUROCASH: wstępne szacunkowe wyniki 3 kw. 2026",
-    "u": "https://www.money.pl/gielda/komunikaty/7346791465542209.html"
-   },
-   {
-    "t": "Eurocash chce rozwijać Dużego Bena we franczyzie",
-    "u": "https://strefainwestorow.pl/wiadomosci/20261120/eurocash-chce-rozwijac-duzego-bena-we-franczyzie-zamknie-nieperspektywiczne"
-   },
-   {
-    "t": "Eurocash przenosi siedzibę spółki (porządek NWZ)",
-    "u": "https://www.wiadomoscihandlowe.pl/handel-i-dystrybucja/handel-detaliczny/eurocash-przenosi-siedzibe-spolki-przyjmuje-tez-polityke-rownowagi-plci-2539367"
-   }
-  ]
- },
- "GPP": {
-  "data": "2026-11-23",
-  "regula": "rsi2",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Raport za III kw. (17.11): przychody 222,6 mln zł (+9% r/r, przyspieszenie z +2% i +6%), skorygowana EBITDA 106,5 mln zł (+9%, konsensus 100,8 mln), zysk netto 69,1 mln zł (+5%); podtrzymany cel >400 mln zł EBITDA w 2027, ale zarząd zapowiada niższą marżę w IV kw. i rozmawia o przejęciach. Przyczyny spadku po wynikach nie znaleziono. 20.11 wieczorem RB 16/2026 o transakcji osoby zarządzającej – kierunku i wielkości nie ustalono. C/Z ok. 14 (TTM); do 8.12 brak raportów, dywidendy i WZA.",
-  "byk": [
-   "Kurs 13,2% pod rocznym szczytem – w 14 latach taki układ dawał średnio +0,9–1,5% przy ok. 65% zyskownych sygnałów.",
-   "RSI2 = 2,1 przy kursie i rynku nad SMA200 to skrajne wyprzedanie w trendzie; na tej spółce 12 sygnałów dało średnio +0,9%.",
-   "Spadek przyszedł po wynikach lepszych od konsensusu (EBITDA 106,5 vs 100,8 mln, przychody +9%) bez negatywnych newsów, przy C/Z forward ok. 12."
-  ],
-  "niedzwiedz": [
-   "Przewaga to średnio ok. +0,9%, a stop 46,90 zł leży 8,2% pod kursem przy zmienności 4,1% dziennie – pełna pozycja ryzykuje wielokrotność zysku.",
-   "Okno trzymania wypada w historycznie słabym sezonie: średnio −1,2%, wzrosty tylko w 4 z 12 lat.",
-   "Spadek po dobrych wynikach jest niewyjaśniony, a kierunek transakcji menedżera z RB 16/2026 nieznany – może to być sprzedaż."
-  ],
-  "ryzyko": "Największe ryzyko: niewyjaśniony spadek po wynikach i nieznany kierunek transakcji insidera z RB 16/2026 (20.11). Duża sprzedaż przez insidera albo zamknięcie poniżej 46,90 zł przed 02.12 unieważnia sygnał. Przed otwarciem 24.11 sprawdzić RB 16/2026, przy sprzedaży pominąć wejście; stop od razu, bez dokładania.",
-  "zrodla": [
-   {
-    "t": "Wiadomości GPP – BiznesRadar",
-    "u": "https://www.biznesradar.pl/wiadomosci/GPP"
-   },
-   {
-    "t": "Grupa Pracuj – notowania i wiadomości",
-    "u": "https://strefainwestorow.pl/notowania/spolki/PLGRPRC00015"
-   },
-   {
-    "t": "Grupa Pracuj rozgląda się za okazjami zakupowymi",
-    "u": "https://xyz.pl/?p=276933"
-   }
-  ]
- },
  "ASE": {
   "data": "2026-11-24",
   "regula": "📉 Mocne cofnięcie",
@@ -350,72 +249,72 @@
   ]
  },
  "MDV": {
-  "data": "2026-11-30",
+  "data": "2026-12-07",
   "regula": "wystrzał",
   "werdykt": "z zastrzeżeniami",
-  "analityk": "Modivo (dawne CCC, WIG20) wystrzeliło 27.11 po raporcie za III kw. 2026/27: przychody 3,21 mld zł (+11% r/r), skor. EBITDA 450 mln zł (+48%), ale EBIT 120 mln zł wobec 139 mln zł i zysk netto tylko 5,1 mln zł; rynek docenił mocną sprzedaż listopadową (LFL CCC >+40% na początku miesiąca). Po 9M strata netto 314,9 mln zł, zapasy ok. 4,6 mld zł (+21%, dane niespójne), sprzedaż online −4%, różnice kursowe −124,5 mln zł. Parkiet (23.11): rośnie liczba funduszy z krótką pozycją. Do 05.01 brak raportu okresowego, dywidendy i WZA; D. Miłek ma 38,47% głosów.",
+  "analityk": "Modivo (dawne CCC) wystrzeliło 27.11 po raporcie za III kw.: przychody 3,2 mld zł (+11% r/r), skor. EBITDA 450 mln zł (+48%), ale EBIT 120 mln zł (−14%) i zysk netto 5,1 mln zł (rok wcześniej 52,5 mln); rynek skupił się na LFL CCC +40% na początku listopada. 18.11 aneks do umowy kredytowej spółki zależnej z PKO BP (szczegółów nie odczytano), 23.11 MDV w rekordowym rejestrze krótkich pozycji KNF; po 30.11 brak ESPI i danych o listopadzie. Terminu kolejnego raportu nie znaleziono (prawdopodobnie poza oknem), dywidendy ani WZA brak. Strata netto 12M −648 mln zł, dług netto/EBITDA ok. 7, zapasy 4,6 mld zł (+21%); kurs nad celami Trigon 95 zł i BOŚ 136,90 zł z VI 2026.",
   "byk": [
-   "Reguła przez 14 lat dawała ~90% zyskownych zagrań (śr. +1,5%); limity wypełniały się w 74% i 59% przypadków, z 84–87% zyskownych.",
-   "Wzrost ma realny powód: skor. EBITDA +48% r/r, przychody +11%, mocna sprzedaż listopadowa (LFL CCC >+40%), potwierdzony wolumenem 3,9×.",
-   "Limity 129,34 i 126,16 zł leżą 4,8–7,1% pod kursem, więc kupują korektę po wychłodzeniu Stoch RSI 97, przy rynku nad SMA200."
+   "Przez 14 lat reguła dała ok. 90% zyskownych zagrań, średnio +1,5%, a wypełnione limity 38,2% i 61,8% kończyły się zyskiem w 84–87% przypadków.",
+   "Wystrzał przekroczył progi z zapasem (+11,2% przy 3,9× wolumenie wobec 8% i 2,5×), a po sześciu sesjach kurs wciąż jest nad dniem skoku i SMA200.",
+   "Wystrzał ma paliwo fundamentalne: LFL CCC +40% na początku listopada, skor. EBITDA III kw. +48%, tło sektorowe LPP +24%, raport prawdopodobnie poza oknem."
   ],
   "niedzwiedz": [
-   "Okno zlecenia (do ~18.12) pokrywa się ze słabym sezonem (śr. −1,2%, 4 z 12 lat na plus) przy wykupieniu: Stoch RSI 97, RSI2 rynku 82.",
-   "Asymetria: cel +2% wobec stopu 118,03 zł, czyli ok. −8,7% od 129,34 i −6,4% od 126,16; reguła notowała rzadkie straty do −30%.",
-   "Wystrzał oparty na sprzedaży, nie zyskach: EBIT 120 vs 139 mln r/r, strata 9M 314,9 mln, zapasy +21%, rośnie liczba krótkich pozycji."
+   "Asymetria: cel +2%, a stop 117,78 zł to ok. −9% od 129,34 zł; reguła ma rzadkie straty do −30%, a jedyny wcześniejszy sygnał na MDV dał −7,3%.",
+   "Dług netto/EBITDA ok. 7, strata netto 12M −648 mln zł, zapasy +21% r/r, a kurs jest już nad celem „kupuj” BOŚ (136,90 zł).",
+   "Zlecenie do 18.12 przypada na słaby sezon (śr. −1,2%, plus w 4 z 12 lat), a limit 129,34 zł wymaga spadku o 6,4% od 138,25 zł."
   ],
-  "ryzyko": "Największe ryzyko to zgaszenie wystrzału opartego na sprzedaży, nie zyskach, w słabym sezonie i przy wykupieniu (Stoch RSI 97, RSI2 rynku 82). Sygnał unieważnia zamknięcie poniżej 118,03 zł albo brak wypełnienia limitów do ~18.12. Tylko limity po pół pozycji, bez gonienia kursu, sztywny stop i limit 10 sesji.",
+  "ryzyko": "Największe ryzyko to dźwignia (dług netto/EBITDA ok. 7) przy niewyjaśnionym aneksie kredytowym z 18.11 i dużych krótkich pozycjach – zła wiadomość może otworzyć kurs luką pod stopem. Sygnał unieważnia zamknięcie poniżej 117,78 zł albo ESPI o finansowaniu przed 18.12. Tylko limity, bez gonienia kursu; niewypełnione anulować 18.12.",
   "zrodla": [
    {
-    "t": "MODIVO (MDV) – wiadomości",
-    "u": "https://www.biznesradar.pl/wiadomosci/MDV"
+    "t": "MODIVO (MDV) – wiadomości (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/wiadomosci/MDV,1"
    },
    {
-    "t": "Modivo (MDV) Q3 2026 earnings summary",
-    "u": "https://quartr.com/events/modivo-s-a-mdv-q3-2026_FgqMCFMf"
+    "t": "Modivo SA – raport kwartalny skonsolidowany 3/2026 (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/a/173346,modivo-sa-raport-okresowy-kwartalny-skonsolidowany-3-2026-qsr"
    },
    {
-    "t": "Grupa Modivo chce obniżyć zapasy, uważa początek kwartału za dobry sprzedażowo",
-    "u": "https://xyz.pl/dzieje-sie/grupa-modivo-chce-obnizyc-zapasy-uwaza-poczatek-kwartalu-za-dobry-sprzedazowo-2338"
+    "t": "Modivo – notowania i wskaźniki (StockWatch)",
+    "u": "https://www.stockwatch.pl/gpw/modivo,notowania,wskazniki.aspx"
    },
    {
-    "t": "MODIVO – akcjonariat",
-    "u": "https://www.biznesradar.pl/akcjonariat/MDV"
+    "t": "Modivo – profil i komunikaty (Parkiet)",
+    "u": "https://www.parkiet.com/firmy/95521-modivo"
    }
   ]
  },
  "TXT": {
-  "data": "2026-11-30",
+  "data": "2026-12-07",
   "regula": "wystrzał",
   "werdykt": "z zastrzeżeniami",
-  "analityk": "Text wystrzelił 26.11 po raporcie za I półrocze 2026/27: w II kw. zysk netto 34,0 mln zł (+18,7% r/r) pobił konsensus 32,1 mln zł dzięki kontroli kosztów, przy przychodach 85,8 mln zł (+3,5%). Zarząd zaproponował zaliczkę na dywidendę 1,21 zł (dzień prawa 28.12, wypłata 04.01; zgoda RN niepotwierdzona); 27.11 BM PKO BP obniżył cel do 46 zł („trzymaj”). Gotówka netto ok. 130 mln zł, C/Z ok. 9 (źródła rozbieżne); raport za III kw. zwykle pod koniec lutego, poza oknem. Ryzyka: spadający MRR (7,46 → 7,29 mln USD VI–IX i dalej), słabe pozyskiwanie klientów, ekspozycja na USD.",
+  "analityk": "Wystrzał 26.11 po wynikach za I półrocze 2026/27: w II kw. zysk netto 34,0 mln zł (+18,7% r/r) i EBIT 36,4 mln zł (+20,2%) powyżej konsensusu, przy przychodach 85,8 mln zł (+3,5%); 27.11 BM PKO BP obniżył zalecenie do „trzymaj”, cel 46 zł. Po 30.11 brak ESPI i wiadomości, przyczyny oddania części skoku nie znaleziono. Zarząd wnioskuje o zaliczkę 1,21 zł/akcję (wypłata w styczniu) – zgody RN i dnia dywidendy nie znaleziono (historycznie 20.12–05.02); raport za III kw. 26.02.2027, poza oknem. MRR spadł q/q (7,46 → 7,29 mln USD), C/Z ok. 9, brak transakcji insiderów.",
   "byk": [
-   "Wystrzał +16,5% przy 8× wolumenu ma realny katalizator – zysk 34,0 vs konsensus 32,1 mln zł – i przekracza próg 15%, gdzie przewaga przetrwała nawet w USA.",
-   "Plan gra tylko o +2% od cofnięcia: limit 38,2% wypełniał się w 74% przypadków z 84–85% zyskownych, a 61,8% w 59% z 86–87%.",
-   "Gotówka netto ~130 mln zł (~12% kapitalizacji), C/Z ok. 9 i proponowana zaliczka 1,21 zł z prawem 28.12 mogą przyciągać kupujących na limitach."
+   "Reguła działa od 14 lat: około 90% zagrań kończy się zyskiem, a limity 38,2% i 61,8% wypełniają się w 74% i 59% przypadków, z 84–87% zyskownych.",
+   "Skok miał podstawy: zysk netto II kw. +18,7%, EBIT +20,2% powyżej konsensusu; C/Z ok. 9, a cel PKO 46 zł jest ok. 10% nad kursem.",
+   "Tło sprzyja odbiciu: kurs nad SMA200, Stoch RSI 4H 5, RSI2 rynku 32, a wniosek o zaliczkę 1,21 zł (ok. 2,9%) może przyciągać kupujących."
   ],
   "niedzwiedz": [
-   "Na samej TXT sygnały dawały średnio −2,3% (7 przypadków, mała próba), a zysk +2% stoi wobec stopu ok. 11% pod 40,58 zł.",
-   "Pobicie oparte na kosztach, nie wzroście: przychody +3,5%, MRR spada, PKO BP tnie cel do 46 zł – cofnięcie może przebić 61,8%.",
-   "Tło niesprzyjające: RSI2 rynku 82, Stoch RSI spółki 93, a okno połowa listopada–połowa grudnia średnio −1,2%, na plus 4 z 12 lat."
+   "Na TXT ten wzorzec dotąd nie działał: 7 wcześniejszych sygnałów dało średnio −2,3%, wobec +1,5% dla całej reguły.",
+   "Zlecenie ważne do ok. 17.12 przypada na najsłabszy okres roku: od połowy listopada do połowy grudnia średnio −1,2%, na plus tylko 4 z 12 lat.",
+   "Cel +2% wobec stopu 36,13 zł, czyli −11% od 40,58 i −7,7% od 39,14 zł, przy pełnej pozycji i spadku MRR q/q (7,46 → 7,29 mln USD)."
   ],
-  "ryzyko": "Największe ryzyko to dzień odcięcia zaliczki ok. 23–24.12 w oknie trzymania: kurs spadnie mechanicznie o ok. 1,21 zł (2,9%), oddalając cel +2%; do tego historia TXT śr. −2,3%. Sygnał unieważnia zamknięcie poniżej 36,13 zł albo brak zgody RN na zaliczkę. Tylko limity i stop, bez dokładania.",
+  "ryzyko": "Największe ryzyko to nieustalony dzień dywidendy: zaliczka 1,21 zł (ok. 2,9%) odcięta przed końcem trzymania zje cel +2%; do tego historia TXT śr. −2,3%. Sygnał unieważnia uchwała RN z dniem dywidendy w oknie albo zamknięcie poniżej 36,13 zł. Sprawdzać ESPI przed sesją i wtedy anulować niewypełnione limity.",
   "zrodla": [
    {
-    "t": "Grupa Text bije konsensus analityków: 34 mln zł zysku netto w II kw. 2026",
-    "u": "https://strefainwestorow.pl/wiadomosci/20261126/grupa-text-bije-konsensus-analitykow-34-mln-zl-zysku-netto-w-ii-kw-2026"
+    "t": "Dywidendowe podsumowanie 47 i 48 tygodnia 2026 (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/a/173709,dywidendowe-podsumowanie-47-i-48-tygodnia-2026-r"
    },
    {
-    "t": "Text zrobił miłą niespodziankę inwestorom, ale jest jeden cień",
-    "u": "https://www.parkiet.com/technologie/art45546401-text-zrobil-mila-niespodzianke-inwestorom-ale-jest-jeden-cien"
-   },
-   {
-    "t": "Text SA – dywidendy",
-    "u": "https://strefainwestorow.pl/notowania/spolki/PLLVTSF00010/dywidendy"
-   },
-   {
-    "t": "Text SA – akcjonariat",
+    "t": "Text SA – akcjonariat (Strefa Inwestorów)",
     "u": "https://strefainwestorow.pl/notowania/spolki/PLLVTSF00010/akcjonariat"
+   },
+   {
+    "t": "Kalendarium publikacji raportów mWIG40 (Strefa Inwestorów)",
+    "u": "https://strefainwestorow.pl/dane/raporty/lista-publikacji-raportow-okresowych/mwig40"
+   },
+   {
+    "t": "MRR Grupy Text w II kw. 2026/27 wzrósł o 3,3% r/r (Strefa Inwestorów)",
+    "u": "https://strefainwestorow.pl/wiadomosci/20261002/mrr-grupy-text-w-ii-kw-202627-wzrosl-o-33-proc-rdr-do-729-mln-usd-szacunki"
    }
   ]
  },
