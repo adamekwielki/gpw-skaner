@@ -1,109 +1,4 @@
 {
- "ACT": {
-  "data": "2026-11-24",
-  "regula": "📈 Wybicie",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Wybicia 24.11 nie tłumaczy żaden komunikat; katalizatorem są wstępne wyniki III kw. z 17.11: przychody 926,1 mln zł (+24% r/r), marża brutto 11,52% (z 8,41%), zysk netto 35,8 mln zł (z 9,0 mln), a zysk 9M (65 mln) przekracza cały 2025. Pełny raport za III kw. 27.11 – w oknie trzymania; szacunek obrotów listopada zwykle na początku grudnia (niepotwierdzone). C/Z ok. 9,4 (wyliczenie), skup akcji z limitem 50 zł nie wspiera kursu, DM BOŚ (sierpień) cel 46,6 zł, a wzrost marży wynika z drożejących komponentów i może się odwrócić.",
-  "byk": [
-   "Wybicie o 4,1% ponad roczny szczyt 58,20 zł przy wolumenie 2,5× mediany, w dniu spadku rynku o ok. 2%, świadczy o silnym popycie niezależnym od rynku.",
-   "Świeży katalizator: wstępny zysk netto za III kw. 35,8 mln zł wobec 9,0 mln (ok. 4×), przychody +24% r/r, C/Z ok. 9,4 według wyliczenia analityka.",
-   "Reguła ma przewagę +1,9 pkt w 14/14 lat i daje śr. +2,3% w 20 sesji (zyskownych ok. 52%), a na ACT dała śr. +1,4% z 22 sygnałów."
-  ],
-  "niedzwiedz": [
-   "Rynek jest pod SMA200 i SMA50 i spada, skaner sam zaleca połowę stawki, a sezon listopad–grudzień dawał śr. −1,2% (plus w 4 z 12 lat).",
-   "Pełny raport 27.11 wypada w oknie trzymania i może zweryfikować wstępne dane, a skok marży do 11,52% wg BOŚ wynika z drożejących komponentów.",
-   "Średni zysk to +1,6% w 10 sesji przy zmienności 4,5% i stopie ok. −9%; ~48% transakcji nie zarabia, 12% traci ponad 10%, a skup (limit 50 zł) nie wspiera."
-  ],
-  "ryzyko": "Największe ryzyko to pełny raport za III kw. 27.11, trzecia sesja po wejściu – rozczarowanie marżą może dać lukę poniżej stopu (ok. −9%). Sygnał unieważnia zamknięcie poniżej 58,20 zł (powrót pod szczyt) albo stop 55,16 zł. Wejść połową stawki, nie dokładać przed 27.11, stopu nie luzować.",
-  "zrodla": [
-   {
-    "t": "ACTION SA (58/2026) Korekta raportu bieżącego – wstępne wyniki III kw. 2026",
-    "u": "https://www.biznesradar.pl/a/170049,action-sa-58-2026-korekta-raporty-biezacego-58-2026"
-   },
-   {
-    "t": "Zarząd Action upoważniony do nabycia do 1,3 mln akcji własnych",
-    "u": "https://strefainwestorow.pl/wiadomosci/20260618/zarzad-action-zostal-upowazniony-do-nabycia-do-13-mln-akcji-wlasnych"
-   },
-   {
-    "t": "ACTION – Shareholders",
-    "u": "https://www.action.pl/en/investor-relations/company/shareholders"
-   },
-   {
-    "t": "DM BOŚ – Action, raport 10.08.2026",
-    "u": "https://www.gpw.pl/pub/pwpa/20260810_dom_maklerski_banku_ochrony_środowiska_act_pl_pw.pdf"
-   }
-  ]
- },
- "ASE": {
-  "data": "2026-11-24",
-  "regula": "📉 Mocne cofnięcie",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Spadek z 75,00 zł (19.11) do 68,00 zł (24.11, −5,2% na ostatniej sesji) bez żadnego ESPI/EBI, rekomendacji ani newsa, przy niskiej płynności (23.11 tylko 4,7 tys. akcji). III kw. powyżej konsensusu: przychody 475,8 mln zł (+8,8% r/r), EBIT 82,4 mln (+78%), zysk netto 62,0 mln (+12%) – częściowo dzięki niskiej bazie po odpisach w 2025; C/Z ok. 17. 10.11 akcje kupiła fundacja powiązana z członkiem zarządu. W oknie do 08.12 brak raportów i WZA, dywidenda już wypłacona; ryzyka: segment płatności −5% w I pół., niższe pozyskane zamówienia w III kw., DM BOŚ „trzymaj”.",
-  "byk": [
-   "Przez 14 lat reguła dała 85%/82% zyskownych transakcji i zysk w 13 z 14 lat, wyraźnie więcej niż losowe wejście z tym samym wyjściem (64%, −0,4%).",
-   "Kurs spadł z 75,00 do 68,00 zł (RSI2=6) bez katalizatora, choć III kw. był powyżej konsensusu, a 10.11 akcje kupiła fundacja powiązana z członkiem zarządu.",
-   "Cel +3% jest mniejszy niż typowy dzienny ruch spółki (4,3%), kurs jest nad SMA200, a 8 wcześniejszych sygnałów na ASE dało średnio +2,0%."
-  ],
-  "niedzwiedz": [
-   "Rynek jest pod SMA200 i SMA50 i spada (24.11 średnia −2,0%), a sezon połowa listopada–połowa grudnia dawał śr. −1,2%, z plusem tylko w 4 z 12 lat.",
-   "Bez stopu przy zmienności 4,3% i obrocie zaledwie 4,7 tys. akcji (23.11) ryzyko poślizgu i ogona jest realne – 5% transakcji reguły traci ponad 10%.",
-   "Przewaga jest cienka: w teście śr. +0,5%, a losowe wejście z tym wyjściem daje 64% zyskownych, więc wysoki odsetek trafień to w dużej mierze mechanika limitu +3%."
-  ],
-  "ryzyko": "Spadek o 11% bez katalizatora przy małym obrocie może wyprzedzać złą informację (np. sprzedaż pakietu przez Asseco, słabsze zamówienia), a słaby rynek tego nie złagodzi. Sygnał unieważnia ESPI wyjaśniające spadek przed otwarciem 25.11 albo luka poniżej ok. 65,00 zł. Mała pozycja, kupno tylko z limitem 68,68 zł, wyjście najpóźniej 08.12.",
-  "zrodla": [
-   {
-    "t": "ISBnews: Asseco SEE miało 61,95 mln zł zysku netto w III kw. 2026",
-    "u": "https://pl.investing.com/news/stock-market-news/asseco-see-mialo-6195-mln-zl-zysku-netto-11002-mln-zl-zysku-ebitda-w-iii-kw-2026-r-1618049"
-   },
-   {
-    "t": "Wiadomości ASE – BiznesRadar",
-    "u": "https://www.biznesradar.pl/wiadomosci/ASSECO-SOUTH-EASTERN-EUROPE"
-   },
-   {
-    "t": "Akcjonariat i wycena – stockwatch.pl",
-    "u": "https://www.stockwatch.pl/gpw/assecosee,akcjonariat,wycena.aspx"
-   },
-   {
-    "t": "Komunikat ASE, art. 19 MAR (10.11.2026)",
-    "u": "https://www.money.pl/gielda/komunikaty/7349504531079745.html"
-   }
-  ]
- },
- "AGO": {
-  "data": "2026-11-24",
-  "regula": "📉 Mocne cofnięcie",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Brak ESPI/EBI, rekomendacji czy zmian w akcjonariacie tłumaczących spadek −10,8% w 5 sesji; kurs zjeżdża od wyników z 19.11 (ok. 12,70 zł). III kw.: przychody 392 mln zł (+6,4%), EBITDA 82,3 mln (+41%, powyżej konsensusu), wynik netto −0,4 mln zł (rok wcześniej −6 mln; Trigon oczekiwał +3,3 mln); Helios i outdoor mocne, radio słabe, internet −15,1%. C/Z 12,2, C/WK 0,75. W oknie do 08.12 brak raportów i NWZ, dywidenda 0,50 zł wypłacona; insiderzy kupowali w czerwcu, w listopadzie brak transakcji.",
-  "byk": [
-   "Reguła dała 85%/82% zyskownych transakcji i 13/14 lat na plus, lepiej niż losowe wejście (64%, −0,4%), a pierwsze 4 cofnięcia na żywo zamknięto z zyskiem ok. +2,6%.",
-   "Spółka jest skrajnie wyprzedana (RSI2=0, −10,8% w 5 sesji), ale nad SMA200, z dodatkowym sygnałem CHOP (~73% zyskownych), a cel +3% to mniej niż dzienny ruch (3,9%).",
-   "Fundamenty nie tłumaczą przeceny: EBITDA III kw. +41% powyżej konsensusu, strata netto zmniejszona do 0,4 mln zł, C/WK 0,75, a w oknie nie ma raportów."
-  ],
-  "niedzwiedz": [
-   "Rynek jest pod SMA200 i SMA50 i spada, a od połowy listopada do połowy grudnia dawał średnio −1,2%, z plusem tylko w 4 z 12 lat.",
-   "Plan nie ma stopu, zmienność to 3,9% dziennie, a 5% transakcji traci ponad 10% przy średnim zysku w teście tylko +0,5%; jedna wpadka kasuje kilka trafień.",
-   "Kurs spada mimo EBITDA powyżej konsensusu, bo rynek wycenia słabe radio, internet −15,1% i stratę −0,4 mln wobec +3,3 mln u Trigonu; w oknie brak katalizatora."
-  ],
-  "ryzyko": "Największe ryzyko to dalszy odpływ kapitału po rozczarowującym wyniku netto z 19.11 przy słabym rynku i sezonie. Sygnał słabnie przy zamknięciu poniżej 11,00 zł albo przy nowych informacjach o Heliosie (opcje menedżerskie) lub restrukturyzacji. Kupno tylko z limitem 11,67 zł, połowa zwykłej pozycji, wyjście najpóźniej 08.12.",
-  "zrodla": [
-   {
-    "t": "Agora z lepszym kwartałem. Magia kin i więcej reklam w prasie",
-    "u": "https://www.parkiet.com/firmy/art45512121-lepszy-kwartal-agory-magia-kin-i-wiecej-reklam-w-prasie"
-   },
-   {
-    "t": "Wiadomości AGORA – BiznesRadar",
-    "u": "https://www.biznesradar.pl/wiadomosci/AGORA"
-   },
-   {
-    "t": "Akcjonariat Agora SA – StrefaInwestorów",
-    "u": "https://strefainwestorow.pl/notowania/spolki/PLAGORA00067/akcjonariat"
-   },
-   {
-    "t": "AGORA: Terminy publikacji raportów okresowych w 2026 r.",
-    "u": "https://www.bankier.pl/wiadomosc/AGORA-Terminy-publikacji-raportow-okresowych-w-2026-r-9073406.html"
-   }
-  ]
- },
  "ASB": {
   "data": "2026-11-25",
   "regula": "🔥 Panika",
@@ -140,37 +35,37 @@
   ]
  },
  "BDF": {
-  "data": "2026-11-25",
+  "data": "2026-12-08",
   "regula": "🔥 Panika",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Bumech Defense Partners (dawniej Capital Partners) – spółka zbrojeniowa zależna od Bumech S.A., bez istotnych przychodów (strata 0,67 mln zł w 2025, 3 pracowników, kapitalizacja ok. 63 mln zł); po spekulacyjnym rajdzie do ~13 zł we wrześniu kurs spada. Trwa oferta do 18 mln akcji serii E z prawem poboru po 1,50 zł – prawa notowane 20.11–3.12, zapisy do 8.12, przydział 22.12. 16.11 (ESPI 27/2026) zajęto 9 mln akcji BDF należących do Bumech S.A. i jego wierzytelność 12,56 mln zł, przez co Bumech nie może objąć zadeklarowanych 9 mln akcji serii E. Raportu okresowego w oknie nie znaleziono.",
+  "werdykt": "poważne zastrzeżenia",
+  "analityk": "17.11 zajęto 9 mln akcji BDF należących do Bumech S.A. (50% kapitału) i jego wierzytelność 12,56 mln zł; Bumech wycofał deklarację objęcia 9 mln akcji serii E po 1,50 zł. Zapisy na serię E (do 18 mln akcji, możliwe podwojenie liczby akcji z 18 do 36 mln) skończyły się 8.12, przydział 22.12 – w oknie trzymania; wyniku subskrypcji jeszcze nie ma, a 4.12 podmiot powiązany zbył prawa poboru. Spółka nie ma przychodów (strata 12 mies. −1,52 mln zł, kapitalizacja ok. 65 mln zł); 30.11 kurs spadł o 18,5%. Raportu okresowego, WZA ani dywidendy w oknie nie znaleziono.",
   "byk": [
-   "Sygnały na BDF dawały średnio +21,4% w 19 przypadkach, a przy dziennej zmienności 14,5% cel +3% (3,60 zł) to ułamek typowego ruchu jednej sesji.",
-   "Na 14 latach reguła miała 84–85% zyskownych transakcji, a w listopadzie 2026 wszystkie 14 zamkniętych paniki skończyło się zyskiem, choć średni zysk to tylko +0,29%/+0,86%.",
-   "BDF spadł o 24,9% w 5 sesji do 3,50 zł, RSI2 rynku wynosi 9 przy trzeciej sesji przeceny, a karta spółki nie ma ostrzeżeń skanera."
+   "Na BDF sygnały skanera dały średnio +21,4% z 19 przypadków, a plan wymaga tylko +3% (3,73 zł) przy dziennej zmienności 13,2%.",
+   "RSI2 rynku wynosi 10 przy rynku nad SMA200; w teście z 14 lat reguła paniki dała 83% zyskownych transakcji (n≈526–568), a na żywo 86% z 37 zamkniętych.",
+   "W oknie nie znaleziono raportu okresowego, WZA ani dywidendy; zajęcie akcji (17.11) i podaż praw poboru są znane od tygodni, a kurs spadł z 3,96 do 3,62 zł."
   ],
   "niedzwiedz": [
-   "Prawo poboru serii E po 1,50 zł (poniżej połowy kursu) jest notowane 20.11–3.12, a zapisy kończą się 8.12, więc przez całe okno ciąży arbitraż i podaż.",
-   "16.11 zajęto 9 mln akcji BDF należących do Bumechu (ok. 50%) i Bumech nie obejmie serii E, więc spadek o 24,9% ma konkretny powód, a nie jest ślepą paniką.",
-   "Bez stopu, przy zmienności dziennej 14,5%, rynku pod SMA200 i słabym sezonie (plus w 4 z 12 lat), a otwarte paniki tracą dziś średnio 8,7% (CRQ −21,2%)."
+   "Na żywo panika wypada dużo słabiej niż w tabeli (86% zyskownych, śr. +0,63% zamiast ~95% i +2,5%), a 03.12 paniki zamknięto ze stratami, m.in. BMC −41,4%.",
+   "Przydział akcji serii E po 1,50 zł wypada 22.12, w ostatnim dniu okna trzymania, i może podwoić liczbę akcji z 18 do 36 mln (kurs 3,62 zł).",
+   "Bumech ma zajęte 9 mln akcji BDF (50% kapitału), podmiot powiązany zbywa prawa poboru, a spółka nie ma przychodów i jest 71,7% pod rocznym szczytem."
   ],
-  "ryzyko": "Spadek ma konkretną przyczynę, więc to nie ślepa panika: zajęcie 9 mln akcji Bumechu (16.11) i prawa poboru po 1,50 zł notowane do 3.12, zapisy do 8.12. Sygnał unieważnia kolejny ESPI o zmianie harmonogramu oferty lub o zabezpieczeniu. Tylko ½ pozycji, kupno najwyżej po 3,57 zł, nie gonić luki, wyjście najpóźniej 09.12.",
+  "ryzyko": "Największe ryzyko to rozwodnienie: przydział do 18 mln akcji serii E po 1,50 zł 22.12, w oknie trzymania, plus możliwa podaż 9 mln zajętych akcji Bumechu. Sygnał unieważnia ESPI o wyniku subskrypcji przed wejściem albo otwarcie 09.12 powyżej 3,69 zł. Tylko ½ pozycji, limit 3,73 zł od razu, zamknięcie najpóźniej 22.12 bez przedłużania.",
   "zrodla": [
    {
-    "t": "Zajęcie akcji i wierzytelności uniemożliwia rozliczenie transakcji za 12,56 mln zł (Investing.com)",
-    "u": "https://pl.investing.com/news/global-filings/pilne-bumech-defense-partners-sa-zajecie-akcji-i-wierzytelnosci-uniemozliwia-rozliczenie-transakcji-za-1256-mln-zl-93CH-1654921"
+    "t": "Bumech – komunikat 17.11.2026: zajęcie akcji BDF, wycofanie deklaracji zapisu (money.pl)",
+    "u": "https://www.money.pl/gielda/komunikaty/7352011335046209.html"
    },
    {
-    "t": "Przesunięcie harmonogramu oferty akcji serii E – zapisy od 17 listopada (Investing.com)",
-    "u": "https://pl.investing.com/news/global-filings/bumech-defense-partners-sa-przesuniecie-harmonogramu-oferty-akcji-serii-e--zapisy-od-17-listopada-93CH-1645876"
+    "t": "Bumech Defense Partners – komunikaty ESPI (Parkiet)",
+    "u": "https://www.parkiet.com/firmy/231151-bumech-defense-partners"
    },
    {
-    "t": "Nowa umowa, a akcje w dół. Bumech Defense Partners przerywa serię wzrostów (Parkiet)",
-    "u": "https://www.parkiet.com/firmy/art45107311-nowa-umowa-a-akcje-w-dol-bumech-defense-partners-przerywa-serie-wzrostow"
+    "t": "Nabycie udziałów Bumech Defense, oferta serii E (Parkiet, ESPI)",
+    "u": "https://www.parkiet.com/komunikaty-espi/art45397991-bumech-defense-partners-spolka-akcyjna-nabycie-udzialow-bumech-defense-sp-z-o-o-od-bumech-s-a"
    },
    {
-    "t": "Bumech Defense Partners SA – notowania (Strefa Inwestorów)",
-    "u": "https://strefainwestorow.pl/notowania/spolki/PLCPTLP00015"
+    "t": "Bumech Defense Partners – wyniki finansowe (Strefa Inwestorów)",
+    "u": "https://strefainwestorow.pl/notowania/spolki/PLCPTLP00015/wyniki-finansowe"
    }
   ]
  },
@@ -354,37 +249,37 @@
   ]
  },
  "TOR": {
-  "data": "2026-12-01",
-  "regula": "wystrzal",
+  "data": "2026-12-08",
+  "regula": "🚀 Wejście na korekcie po wystrzale",
   "werdykt": "z zastrzeżeniami",
-  "analityk": "Skok 30.11 (+10,6%) bez ESPI – po konferencji wynikowej zarząd zapowiedział ok. 2 mld zł przychodów z portfela w 2027, w tym 700–800 mln zł z kontraktu Warszawa Wschodnia. Wcześniej kurs spadł do dołka 52 tyg. po słabym III kw.: przychody 546,9 mln zł (+8,4% r/r), EBIT −11,4%, najniższa marża brutto od 6 kwartałów, CFO 9M −146,6 mln zł, portfel 5,98 mld zł (6,34 mld w czerwcu). Raport okresowy przed 21.12 raczej nie wypada (roczny w marcu); C/Z ok. 17. Ryzyko właścicielskie: CPK (38%) – spekulacje o przekazaniu pakietu innej spółce państwowej, Mirbud wyszedł z akcjonariatu.",
+  "analityk": "Od 01.12 brak nowych ESPI, umów, rekomendacji i zmian w akcjonariacie; kurs ok. 59,90 zł. Wystrzał 30.11 po konferencji: zarząd zapowiada ok. 2 mld zł sprzedaży w 2027, portfel 5,98 mld zł (+34% r/r); wcześniej wyniki 9M pod konsensusem (zysk netto 50,1 vs 59,7 mln zł), w III kw. EBIT 19,9 mln zł (22,4 rok wcześniej) i najniższa marża brutto od 6 kwartałów. Gotówka netto 306,4 mln zł (spada), prezes p.o., niepewny los 38% pakietu Port Polska (dawniej CPK). Raportu, WZA ani dywidendy do 10.01.2027 nie znaleziono.",
   "byk": [
-   "Reguła 🚀 przez 14 lat dała ok. 90% zyskownych zagrań (śr. +1,5%), a limity 38,2% i 61,8% utrzymały 84–87% skuteczności także na danych testowych.",
-   "Wystrzał 30.11 (+10,6% przy 2,6× wolumenie) poparła konferencja: ok. 2 mld zł przychodów w 2027 i kontrakt Warszawa Wschodnia za 700–800 mln zł.",
-   "Plan nie goni kursu (gonienie daje −1 do −3%): kupuje po 57,52/56,18 zł na korekcie, a TOR ma średnio +1,6% z 19 wcześniejszych sygnałów."
+   "Przez 14 lat limit 38,2% wypełniał się w 74% przypadków (84–85% zyskownych), a limit 61,8% w 59% (86–87% zyskownych).",
+   "Wystrzał +10,6% przy 2,6× wolumenie ma oparcie w faktach: portfel 5,98 mld zł (+34% r/r) i zapowiedź zarządu ok. 2 mld zł sprzedaży w 2027.",
+   "Do 10.01.2027 nie ma raportu, WZA ani dywidendy, od 01.12 brak negatywnych komunikatów, a gotówka netto 306,4 mln zł zmniejsza ryzyko bilansowe."
   ],
   "niedzwiedz": [
-   "Aktywne ostrzeżenie skanera: nowy dołek 52 tyg. w ostatnich 20 sesjach, a w testach takie spółki przegrywały z rynkiem o 1–2,7 pkt w 2–4 tygodnie.",
-   "RSI2 rynku 91, a połowa listopada–połowa grudnia dawała śr. −1,2% (na plus w 4 z 12 lat) – zlecenie obowiązuje akurat do 21.12.",
-   "Skok bez ESPI oparto na deklaracjach zarządu, a dane są słabe: EBIT −11,4%, najniższa marża od 6 kwartałów, CFO 9M −146,6 mln zł, malejący portfel."
+   "Aktywne ostrzeżenie skanera: nowy dołek 52 tyg. w ostatnich 20 sesjach, a takie spółki w testach przegrywały z rynkiem o 1–2,7 pkt w 2–4 tygodnie.",
+   "Skok oparto na deklaracjach z konferencji, bez ESPI i nowych umów od 01.12, a wyniki 9M były ok. 16% pod konsensusem przy najniższej marży od 6 kwartałów.",
+   "Okno wypada w słabym sezonie (śr. −1,2%, plus w 4 z 12 lat) przy RSI2 rynku 10, a przy zmienności 4,5% kurs łatwo zjedzie w stronę stopu 52,66 zł."
   ],
-  "ryzyko": "Największe ryzyko to aktywne ostrzeżenie dołka 52 tyg. przy słabych fundamentach (CFO 9M −146,6 mln zł), wykupionym rynku (RSI2 91) i słabym sezonie. Sygnał unieważnia spadek poniżej 52,54 zł albo komunikat o zmianie właściciela pakietu CPK przed 21.12. Ograniczenie: tylko limity 57,52/56,18 zł bez gonienia kursu, twardy stop 52,54 zł.",
+  "ryzyko": "Największe ryzyko to aktywne ostrzeżenie o nowym dołku 52 tyg., do tego wyniki 9M ok. 16% pod konsensusem oraz słaby sezon i rynek (RSI2 10). Sygnał unieważnia zamknięcie poniżej 52,66 zł albo brak wypełnienia do 21.12. Tylko zlecenia z limitem (bez kupna po rynku), pół pozycji na poziom, stop 52,66 zł i wyjście po 10 sesjach.",
   "zrodla": [
    {
-    "t": "Stockwatch – Przychody Torpolu wzrosły do 546,86 mln zł w III kw. 2026",
+    "t": "Przychody Torpolu wzrosły do 546,86 mln zł w III kw. 2026 (Stockwatch)",
     "u": "https://www.stockwatch.pl/wiadomosci/torpol-iii-kwartal-2026-przychody-rentownosc-portfel-zamowien,akcje,386521"
    },
    {
-    "t": "Strefa Inwestorów – Torpol: w '27 do 800 mln zł przychodów z kontraktu W-wa Wschodnia",
-    "u": "https://strefainwestorow.pl/wiadomosci/20261130/torpol-zaklada-stabilne-rdr-przychody-w-26-w-27-do-800-mln-zl-przychodow-z"
+    "t": "Grupa Torpol po III kwartałach ma 50,1 mln zł zysku netto, rynek liczył na więcej (Strefa Inwestorów)",
+    "u": "https://strefainwestorow.pl/wiadomosci/20261112/grupa-torpol-po-iii-kwartalach-ma-501-mln-zl-zysku-netto-rynek-liczyl-na-wiecej"
    },
    {
-    "t": "Stockwatch – Torpol: 50,1 mln zł zysku po trzech kwartałach 2026",
-    "u": "https://www.stockwatch.pl/wiadomosci/torpol-wstepne-wyniki-trzy-kwartaly-2026-zysk-netto,akcje,385050"
-   },
-   {
-    "t": "Parkiet – Torpol o wynikach, portfelu i współpracy z Mirbudem oraz Polimeksem",
+    "t": "Torpol o wynikach, portfelu i współpracy z Mirbudem oraz Polimeksem (Parkiet)",
     "u": "https://www.parkiet.com/budownictwo/art45105341-torpol-o-wynikach-portfelu-i-wspolpracy-z-mirbudem-oraz-polimeksem"
+   },
+   {
+    "t": "Wiadomości TORPOL (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/wiadomosci/TORPOL"
    }
   ]
  },
@@ -560,6 +455,37 @@
    {
     "t": "Creotech Quantum – wiadomości (Bankier)",
     "u": "https://www.bankier.pl/gielda/notowania/akcje/CRQUANTUM/wiadomosci"
+   }
+  ]
+ },
+ "BDX": {
+  "data": "2026-12-08",
+  "regula": "📉 Mocne cofnięcie",
+  "werdykt": "z zastrzeżeniami",
+  "analityk": "Nie znaleziono ESPI ani newsa tłumaczącego spadek o ok. 9% w 5 sesjach; 03.12 (−2,6%) członek RN Angel Luis Sanchez Gil złożył rezygnację z dniem 31.12 bez podania powodu. III kw. 2026: przychody 2,83 mld zł (+3,4%), zysk netto 182,4 mln zł (+7%, powyżej konsensusu), ale 9M zysk −2% z odpisem 58,5 mln zł (PGE), a kurs po wynikach spadł o 5,5%. Portfel 17,3 mld zł + 4 mld do podpisania, C/Z ok. 24 (szacunek). W oknie 09–22.12 nie znaleziono raportu, WZA ani dywidendy.",
+  "byk": [
+   "Reguła na 14 latach dała 85% / 82% zyskownych transakcji (śr. +1,1% / +0,5%) i 13 z 14 lat na plus, a losowe wejście daje tylko 64%.",
+   "Spadek o 8,8% w 5 sesji nie ma złego ESPI, kurs jest nad SMA200, a III kwartał przyniósł zysk netto 182,4 mln zł (+7%, powyżej konsensusu).",
+   "W oknie 09–22.12 brak potwierdzonych wydarzeń (raport, dywidenda, WZA), portfel to 17,3 mld zł, a cel +3% to ledwie jedna dzienna zmienność (3,3%)."
+  ],
+  "niedzwiedz": [
+   "Reguła była testowana bez paniki rynku, a dziś RSI2 rynku wynosi 10, trwa trzeci epizod paniki małych spółek i słaby sezon (śr. −1,2%, plus 4/12 lat).",
+   "Na samym Budimeksie 8 wcześniejszych sygnałów dało średnio −1,2%, TOP 5 na żywo zarabia tylko +0,16%, a NTT z tej samej reguły jest już −8,8%.",
+   "Spadek o 8,8% w 5 sesji pozostaje niewyjaśniony (brak ESPI, tylko rezygnacja członka RN), a bez stopu 5% transakcji reguły traci ponad 10%."
+  ],
+  "ryzyko": "Największe ryzyko to niewyjaśniony spadek o 8,8% przy panice rynku, słabym sezonie i słabej historii sygnałów na BDX (średnio −1,2% z 8). Sygnał unieważnia ESPI tłumaczące spadek albo zamknięcie pod SMA200 lub poniżej ok. 638 zł (−10%). Pozycja mała, bez dokupowania, limit 730,06 zł i wyjście na zamknięciu 22.12.",
+  "zrodla": [
+   {
+    "t": "Budimex – raporty bieżące (55/2026)",
+    "u": "https://budimex.pl/en/investor-relations/reports/current-reports/"
+   },
+   {
+    "t": "Budimex z mocnymi wynikami, ogłosi nową strategię (Parkiet)",
+    "u": "https://www.parkiet.com/budownictwo/art45407931-budimex-z-mocnymi-wynikami-w-czwartek-oglosi-nowa-strategie"
+   },
+   {
+    "t": "WIG20 przerywa serię wzrostów… Budimex mocno traci (03.12)",
+    "u": "https://gospodarka.sos.pl/wig20-przerywa-serie-wzrostow-kruk-i-zabka-liderami-zwyzek-dino-polska-i-budimex-mocno-traca-44310181.html"
    }
   ]
  }
