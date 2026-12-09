@@ -1,39 +1,4 @@
 {
- "ASB": {
-  "data": "2026-11-25",
-  "regula": "🔥 Panika",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Brak negatywnego komunikatu spółki – spadki zbiegły się z przeceną spółek AI (20.11 −11,1%, 25.11 −9,5%). III kw. (05.11): przychody 2,19 mld USD (+135% r/r), zysk netto 51,6 mln USD, ale marża brutto spadła do 6,16% z 7,03%, przepływy operacyjne −46,4 mln USD, a portfel zamówień na serwery skurczył się do ok. 530 mln USD (latem 860 mln). Szacunek październikowy 948 mln USD (+187% r/r), poniżej września. W oknie brak raportu okresowego; zaliczka dywidendy 0,35 USD wypłacana 26.11 – prawo już ustalone, nowy kupujący jej nie dostanie.",
-  "byk": [
-   "Historia sygnałów ASBIS jest dobra: średnio +4,8% na 20 sygnałów, wyraźnie powyżej celu +3% i średniej reguły (+0,29%/+0,86% na 14 latach).",
-   "Reguła dawała 84–85% zyskownych transakcji na 14 latach, a w listopadzie 2026 wszystkie 14 zamkniętych paniki zakończyły się zyskiem.",
-   "Spadek −13,9% w 5 sesji to efekt przeceny spółek AI bez złego komunikatu, a III kwartał był mocny: przychody +135% r/r, zysk netto 51,6 mln USD."
-  ],
-  "niedzwiedz": [
-   "Na 14 latach reguła daje śr. tylko +0,29%/+0,86%, a 7% transakcji traci >10% bez stopu; otwarte paniki listopada są średnio na −8,7% (CRQ −21,2%).",
-   "Rynek pod SMA200 i SMA50 nadal spada (drugi epizod paniki, trzecia sesja przeceny), a okres poł. listopada–poł. grudnia był na plus tylko w 4 z 12 lat.",
-   "Spadek napędza sektorowa przecena AI, a fundamenty słabną: portfel zamówień 530 vs 860 mln USD, marża 6,16% z 7,03%, przepływy operacyjne −46,4 mln USD."
-  ],
-  "ryzyko": "Największe ryzyko to dalsza przecena spółek AI przy rynku pod SMA200, bez stopu; otwarte paniki tracą już śr. −8,7%. Sygnał słabnie przy zamknięciu poniżej ok. 122 zł (−10% od wejścia) lub przy słabych danych za listopad przed 09.12. Ograniczenie: ½ pozycji, kupno najwyżej po 138,31 zł, bez uśredniania, wyjście najpóźniej 09.12.",
-  "zrodla": [
-   {
-    "t": "Asbis po III kwartale 2026 (StockWatch)",
-    "u": "https://www.stockwatch.pl/wiadomosci/asbis-wyniki-iii-kwartal-2026-serwery-ai-dywidenda-tziamalis,akcje,384907"
-   },
-   {
-    "t": "ASBIS bije rekord! Przychody wystrzeliły o 187% (Investing.com)",
-    "u": "https://pl.investing.com/news/stock-market-news/asbis-bije-rekord-przychody-wystrzelily-o-187-co-dalej-z-akcjami-1663589"
-   },
-   {
-    "t": "ASBIS – dywidendy (Strefa Inwestorów)",
-    "u": "https://strefainwestorow.pl/notowania/spolki/CY1000031710/dywidendy"
-   },
-   {
-    "t": "ASBIS – akcjonariat (Bankier)",
-    "u": "https://www.bankier.pl/gielda/notowania/akcje/ASBIS/akcjonariat"
-   }
-  ]
- },
  "BDF": {
   "data": "2026-12-08",
   "regula": "🔥 Panika",
@@ -66,41 +31,6 @@
    {
     "t": "Bumech Defense Partners – wyniki finansowe (Strefa Inwestorów)",
     "u": "https://strefainwestorow.pl/notowania/spolki/PLCPTLP00015/wyniki-finansowe"
-   }
-  ]
- },
- "CRI": {
-  "data": "2026-11-25",
-  "regula": "🔥 Panika",
-  "werdykt": "poważne zastrzeżenia",
-  "analityk": "Spadku 24–25.11 (638 → 608 zł) nie tłumaczy żaden komunikat; ostatnie ESPI są pozytywne – 23.11 Agencja Uzbrojenia zatwierdziła dokumentację D3 Mikroglobu (41,37 mln zł netto, koniec fazy D). Raport za III kw. wychodzi 26.11 – w dniu wejścia; NWZ 1.12 (wydzielenie części biznesu do spółki zależnej, zmiany w RN na żądanie akcjonariusza z 6,04%). H1 2026: przychody 89,6 mln zł (+34% z działalności kontynuowanej), wynik operacyjny −0,9 mln zł, przepływy operacyjne −78 mln zł; raportowany zysk 685 mln zł to jednorazowy efekt wydzielenia Creotech Quantum. Lipcowa emisja M po 740 zł, ostatnia rekomendacja Noble (maj) „trzymaj”, 667 zł.",
-  "byk": [
-   "Na 14 latach reguła dała 84–85% zyskownych transakcji, a w listopadzie 2026 wszystkie 14 zamkniętych paniki zakończyło się zyskiem; cel to tylko +3%.",
-   "Sygnały CRI dawały historycznie średnio +3,9% z 18 przypadków, a przy zmienności dziennej 6,8% limit 626,24 zł można osiągnąć nawet w jednej sesji.",
-   "Spadek o 11,4% nastąpił bez złego komunikatu, 23.11 zatwierdzono D3 (41,37 mln zł), a kurs 608 zł jest poniżej celu Noble (667 zł) i ceny emisji M (740 zł)."
-  ],
-  "niedzwiedz": [
-   "Raport za III kw. wychodzi 26.11, w dniu wejścia (godzina nieznana), a w H1 zysk netto z działalności kontynuowanej spadł do 0,3 mln zł przy przepływach −78 mln zł.",
-   "To drugi epizod paniki: CRI miał sygnał już 18.11 i dalej spada (−11,4% w 5 sesji); otwarte paniki tracą średnio −8,7% (CRQ −21,2%).",
-   "Bez stopu, przy zmienności dziennej 6,8% i 7% transakcji tracących >10%, w słabym sezonie (plus w 4 z 12 lat) i przy rynku pod SMA200."
-  ],
-  "ryzyko": "Raport za III kw. 26.11 wypada w dniu wejścia (godzina nieznana), a 11,4% spadku nie tłumaczy żaden komunikat. Sygnał unieważnia słaby raport (strata operacyjna, ujemne przepływy) albo otwarcie wyraźnie poniżej 608 zł. Ograniczenie: kupować dopiero po publikacji raportu, tylko z limitem 620,16 zł i za ½ pozycji; uwaga na NWZ 1.12.",
-  "zrodla": [
-   {
-    "t": "ESPI 63/2026 – zatwierdzenie dokumentacji D3 Mikroglob (BiznesRadar)",
-    "u": "https://www.biznesradar.pl/a/171765,creotech-instruments-sa-63-2026-informacja-o-zatwierdzeniu-przez-skarb-panstwa-agencje-uzbrojenia-dokumentacji-wynikowej-d3-oraz-zakonczeniu-fazy-d-w-projekcie-mikroglob"
-   },
-   {
-    "t": "ESPI 59/2026 – żądanie akcjonariusza (NWZ) (BiznesRadar)",
-    "u": "https://www.biznesradar.pl/a/168093,creotech-instruments-sa-59-2026-zadanie-akcjonariusza-umieszczenia-okreslonej-sprawy-w-porzadku-obrad-nadzwyczajnego-walnego-zgromadzenia-wraz-z-projektami-uchwal"
-   },
-   {
-    "t": "Kalendarium publikacji raportów okresowych (Strefa Inwestorów)",
-    "u": "https://strefainwestorow.pl/dane/raporty/lista-publikacji-raportow-okresowych/all"
-   },
-   {
-    "t": "Creotech nie rozczarował, akcje drożeją (Parkiet)",
-    "u": "https://www.parkiet.com/technologie/art45201711-creotech-nie-rozczarowal-akcje-drozeja"
    }
   ]
  },
@@ -486,6 +416,107 @@
    {
     "t": "WIG20 przerywa serię wzrostów… Budimex mocno traci (03.12)",
     "u": "https://gospodarka.sos.pl/wig20-przerywa-serie-wzrostow-kruk-i-zabka-liderami-zwyzek-dino-polska-i-budimex-mocno-traca-44310181.html"
+   }
+  ]
+ },
+ "CBF": {
+  "data": "2026-12-09",
+  "regula": "📈 Wybicie na nowy szczyt",
+  "werdykt": "z zastrzeżeniami",
+  "analityk": "Wybicia 09.12 (225,40 zł, +3,1%) nie tłumaczy żaden znaleziony ESPI ani rekomendacja; treści komunikatu z 08.12 nie ustalono. Tłem są wyniki III kw. powyżej konsensusu: przychody 280,4 mln zł (+30% r/r), skoryg. EBITDA 98,4 mln (+30%), zysk netto 24,9 mln (+86%); zarząd liczy na najmocniejszy IV kw. i rozmawia o 2–3 przejęciach (bez ogłoszeń w 2026). Fundacja prezesa kupiła akcje 30.11 (raport 37/2026, wielkości nie znaleziono), ale 25.11 ustanowiła zastawy na ok. 622 tys. akcji. Raport okresowy prawdopodobnie poza oknem; C/Z ok. 27, EV/EBITDA ok. 15.",
+  "byk": [
+   "Reguła wybicia na szczyt 52 tyg. z wolumenem ≥1,5× działała 14/14 lat (+1,6%/+1,2% w 10 sesjach), a CBF wybił do 225,40 zł przy wolumenie 2,1× mediany.",
+   "Wybicie ma oparcie w wynikach III kw. powyżej konsensusu: przychody +30% r/r, skoryg. EBITDA +30%, zysk netto +86%; zarząd oczekuje sezonowo najmocniejszego IV kwartału.",
+   "Fundacja rodzinna prezesa kupiła akcje 30.11 (raport 37/2026), a raport okresowy prawdopodobnie wypadnie poza oknem trzymania."
+  ],
+  "niedzwiedz": [
+   "Nie znaleziono ESPI/EBI ani rekomendacji z 08–09.12, która tłumaczyłaby wybicie, a treść komunikatu z 08.12 jest nieznana – źródło ruchu pozostaje niejasne.",
+   "Okno 10.12–23.12 przypada na historycznie słaby sezon (średnio −1,2%, na plus w 4 z 12 lat), a wcześniejsze sygnały CBF dawały średnio −0,3% z 12 prób.",
+   "Reguła wygrywa tylko w ~52% transakcji, 12% traci ponad 10%; stop 211,57 zł to ok. 6–8% pod wejściem, przy C/Z 27 i zastawach na akcjach fundacji prezesa."
+  ],
+  "ryzyko": "Największe ryzyko to fałszywe wybicie o niejasnym źródle, przy zastawach na akcjach prezesa i słabym sezonie. Sygnał unieważnia zamknięcie poniżej 219,60 zł (powrót pod stary szczyt), otwarcie 10.12 powyżej 229,91 zł albo ESPI o dużym przejęciu lub szacunkach 2026 przed 23.12. Trzymać się stopu kroczącego (dziś 211,57 zł) i zwykłej wielkości pozycji.",
+  "zrodla": [
+   {
+    "t": "cyber_Folks – zysk netto III kw. 2026 (StockWatch)",
+    "u": "https://www.stockwatch.pl/wiadomosci/cyber-folks-wyniki-iii-kwartal-2026-skorygowana-ebitda,akcje,385280"
+   },
+   {
+    "t": "Zysk cyber_Folks prawie się podwoił… cele ESOP (Strefa Inwestorów)",
+    "u": "https://strefainwestorow.pl/spolki/cyber-folks-wyniki-iii-kwartal-2026-esop"
+   },
+   {
+    "t": "CYBER_FOLKS (37/2026) transakcje art. 19 MAR (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/a/176136,cyber-folks-sa-37-2026-powiadomienie-o-transakcjach-w-trybie-art-19-mar"
+   },
+   {
+    "t": "CYBER_FOLKS (36/2026) zastawy – art. 19 MAR (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/a/172761,cyber-folks-sa-36-2026-powiadomienie-o-transakcjach-w-trybie-art-19-mar"
+   }
+  ]
+ },
+ "BHW": {
+  "data": "2026-12-09",
+  "regula": "📉 5 spadków z rzędu w trendzie",
+  "werdykt": "z zastrzeżeniami",
+  "analityk": "Pięciu spadkowych sesji nie tłumaczy żaden znaleziony ESPI, rekomendacja ani news; 03.12 bank ogłosił strategię 2027–29 (ROE ok. 18% w 2029, dywidenda ≥75% zysku plus wpływy ze sprzedaży detalu – warunkowo, za zgodą KNF). III kw. 2026: zysk netto 288,3 mln zł (−39% r/r, nieco pod konsensusem 291,3), wynik odsetkowy −7,1%, koszty +46% r/r; bank traci dochody po sprzedaży detalu VeloBankowi. Przed 18.12 brak raportu okresowego i zaliczki; 18.12 (ostatni dzień okna) NWZ w sprawie składu RN.",
+  "byk": [
+   "Reguła „5 spadków nad SMA100” dała 65% zyskownych transakcji, średnio +1,1%/+1,0% (trening/test), zysk w 13 z 14 lat; BHW spełnia jej warunki.",
+   "Nie znaleziono ESPI ani newsa tłumaczącego 5 spadkowych sesji, a przed 18.12 nie ma raportu okresowego – spadek wygląda technicznie.",
+   "Próg wyjścia (RSI2 > 70) to dziś zamknięcie ≥122,95 zł, tylko +0,8% od kursu przy zmienności 2,0% dziennie; rynek nad SMA200 i wyprzedany (RSI2 23)."
+  ],
+  "niedzwiedz": [
+   "Historia sygnałów BHW daje tylko +0,5% średnio z 10 transakcji, poniżej +1,1% reguły, a kurs jest zaledwie 0,3% nad SMA100 – trend jest kruchy.",
+   "Okno trzymania 10–18.12 przypada na historycznie słaby okres 15.11–15.12 (średnio −1,2%, na plus tylko w 4 z 12 lat).",
+   "Spadków nie wyjaśnia żaden news, a tło jest słabe: zysk w III kw. −39% r/r, koszty +46% r/r, a NWZ zmienia skład RN 18.12, w ostatnim dniu okna."
+  ],
+  "ryzyko": "Spadków nie wyjaśnia żaden news, a kurs jest tylko 0,3% nad SMA100 (ok. 121,6 zł) przy słabym III kw. (−39% r/r). Sygnał unieważnia zamknięcie poniżej ok. 121,6 zł (zerwanie trendu) lub stop 117,17 zł. Nie kupować powyżej 123,22 zł, wyjść na RSI2 > 70 i nie trzymać po 18.12 (NWZ).",
+  "zrodla": [
+   {
+    "t": "Citi Handlowy po trzech kwartałach z 995 mln zł zysku netto (XYZ)",
+    "u": "https://xyz.pl/dzieje-sie/citi-handlowy-po-trzech-kwartalach-z-995-mln-zl-zysku-netto-3035"
+   },
+   {
+    "t": "Wiadomości BANK-HANDLOWY – ESPI (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/wiadomosci/BANK-HANDLOWY,1"
+   },
+   {
+    "t": "Citi Handlowy stawia na wysokie dywidendy (XYZ)",
+    "u": "https://xyz.pl/dzieje-sie/citi-handlowy-stawia-na-wysokie-dywidendy-bank-chce-rosnac-szybciej-niz-rynek-2982"
+   },
+   {
+    "t": "Rekordowa dywidenda Banku Handlowego (Strefa Inwestorów)",
+    "u": "https://strefainwestorow.pl/dywidendy/bank-handlowy-dywidenda-2026"
+   }
+  ]
+ },
+ "CMP": {
+  "data": "2026-12-09",
+  "regula": "🌀 CHOP rozładowanie",
+  "werdykt": "z zastrzeżeniami",
+  "analityk": "07.12 Comp ogłosił skup do 291 667 akcji (ok. 1,5%) po 120 zł (ok. 10% nad kursem 109 zł): zapisy 09–15.12, rozliczenie do 18.12, możliwa redukcja, odwołanie lub zmiana ceny. III kw. 2026: przychody 198,5 mln zł (+4% r/r), EBIT 24,1 mln (+65%), zysk netto 17,2 mln (+19%); 08–09.12 ESPI o skorzystaniu z opcji w umowie spółki zależnej. Flaga „zarząd kupił” to najpewniej darowizna 10 035 akcji prezesa na rzecz jego fundacji (03.12, 0 zł) – innych zakupów nie znaleziono. Brak raportu, dywidendy i WZA do 23.12; C/Z ok. 25 po +88% w rok.",
+  "byk": [
+   "Skup akcji po 120 zł (ok. 10% nad kursem 109 zł, oferty 09–15.12) daje potencjalne wsparcie, a cel +3% (112,27 zł) leży znacznie niżej.",
+   "Wyniki III kw. 2026 były mocne: EBIT +65% r/r, zysk netto +19%; do 23.12 nie ma raportu okresowego, dywidendy ani WZA.",
+   "Dotychczasowe sygnały na CMP dały średnio +3,5% (14 przypadków), rynek wyprzedany (RSI2 23) i nad SMA200; cel +3% to mniej niż dzienna zmienność 4,1%."
+  ],
+  "niedzwiedz": [
+   "Przewaga reguły jest słaba: w 14 latach średnio −0,4%/+0,3%, a na żywo 12 transakcji dało 58% i +0,14%, w tym cztery CHOP z 17.11 na minusie.",
+   "Kurs może opierać się na skupie po 120 zł (oferty do 15.12, rozliczenie do 18.12, możliwe odwołanie); okno do 23.12 obejmuje okres po zniknięciu wsparcia.",
+   "Flaga „zarząd kupił” to prawdopodobnie darowizna prezesa (0 zł), a bez stopu przy zmienności 4,1%, C/Z ~25 po +88% i słabym sezonie ryzyko rośnie."
+  ],
+  "ryzyko": "Kurs może opierać się na skupie po 120 zł, który wygasa 15–18.12; potem wsparcie znika przy słabej przewadze reguły (na żywo +0,14%), bez stopu i przy C/Z ~25. Sygnał unieważnia odwołanie skupu albo otwarcie 10.12 powyżej 110,09 zł. Mała pozycja, limit 112,27 zł od razu; flagę „zarząd kupił” pominąć (darowizna).",
+  "zrodla": [
+   {
+    "t": "Comp z 17,21 mln zł zysku netto w III kw. 2026 (StockWatch)",
+    "u": "https://www.stockwatch.pl/wiadomosci/comp-wyniki-iii-kwartal-2026-zysk-netto,akcje,385704"
+   },
+   {
+    "t": "Zaproszenie do składania ofert sprzedaży akcji Comp (Trigon DM)",
+    "u": "https://www.trigon.pl/dom-maklerski/wezwania-i-zaproszenia/zaproszenie-do-skladania-ofert-sprzedazy-akcji-comp-s-a"
+   },
+   {
+    "t": "CMP – zawiadomienie o transakcjach osoby zarządczej (money.pl)",
+    "u": "https://www.money.pl/gielda/komunikaty/7357998125376577.html"
    }
   ]
  }
