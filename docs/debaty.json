@@ -34,45 +34,6 @@
    }
   ]
  },
- "DAT": {
-  "data": "2026-11-26",
-  "regula": "wystrzał",
-  "werdykt": "poważne zastrzeżenia",
-  "analityk": "Wystrzał 06.11 (+12%) zbiegł się tylko z RB o patencie w USA – nic nie wiąże go wprost z ruchem; dołek 52 tyg. to spadek o ok. 15% 04.11 po szacunkach za 9M 2026, a 20.11 przyszła umowa licencyjna z ubezpieczycielem z USA (bez wartości). III kw.: przychody ok. 3,5 mln zł (−52% r/r, czwarty spadek z rzędu), strata netto ok. 24 mln zł; 9M: przychody 14,56 mln zł (−53%), skor. EBITDA −39,6 mln zł; C/Z ujemne, DM BOŚ „trzymaj”, cel 114 zł. Do ok. 14.12 brak raportu okresowego, WZA i dywidendy; zarząd zapowiada duże umowy na listopad–grudzień, ale jedna może przejść na 2027. Ryzyka: brak nowych klientów w 2026, koszty +40% r/r, niezweryfikowany stan gotówki na 30.09, niska płynność.",
-  "byk": [
-   "Przez 14 lat testów reguła dawała ok. 90% zyskownych zagrań przy średnim wyniku +1,5%.",
-   "Wystrzał z 06.11 o +12,0% przy wolumenie 4,1× wyraźnie spełnia warunki reguły, a jej historia na DataWalk to średnio +1,4% z 10 sygnałów.",
-   "Limity 80,56 i 78,44 zł, realizujące się w 74% i 59% przypadków, dawały 84–87% zyskownych zagrań, a 20.11 spółka ogłosiła znaczącą umowę licencyjną w USA."
-  ],
-  "niedzwiedz": [
-   "Fundamenty się sypią: przychody za 9M 2026 spadły o 53% r/r (czwarty z rzędu spadek), a skorygowana EBITDA pogłębiła się z −7,94 do −39,57 mln zł.",
-   "Skaner sam ostrzega, że spółki z nowym dołkiem 52 tyg. w ciągu 20 sesji dalej przegrywały z rynkiem o 1–2,7 pkt w 2–4 tygodnie.",
-   "Rynek jest pod SMA200 i SMA50, a od połowy listopada do połowy grudnia średnio tracił 1,2% (na plus w 4 z 12 lat), przy dziennej zmienności DAT 9,3%."
-  ],
-  "ryzyko": "Największe ryzyko to dalsze spadki po słabych wynikach – oba limity leżą pod zamknięciem z 04.11 (ok. 83,9 zł), więc wypełnią się dopiero na nowych dołkach. Sygnał unieważnia zamknięcie poniżej 71,01 zł albo komunikat o przesunięciu dużych umów na 2027. Pół stawki, sztywny stop 71,01 zł, zlecenia anulować 30.11.",
-  "zrodla": [
-   {
-    "t": "Wiadomości DATAWALK (DAT) – BiznesRadar",
-    "u": "https://www.biznesradar.pl/wiadomosci/DAT"
-   },
-   {
-    "t": "Akcje DataWalk tanieją. W III kwartale 2026 r. przychody spadły o 52 proc. – Parkiet",
-    "u": "https://www.parkiet.com/technologie/art45443311-datawalk-akcje-przychody-iii-kwartal-2026"
-   },
-   {
-    "t": "DataWalk z wyższą stratą w trzech kwartałach 2026 r. – StockWatch",
-    "u": "https://www.stockwatch.pl/wiadomosci/datawalk-wyniki-trzy-kwartaly-2026-strata-ebitda-przychody,akcje,384515"
-   },
-   {
-    "t": "DataWalk: kilka dużych umów jeszcze w 2026 r. – StockWatch",
-    "u": "https://www.stockwatch.pl/wiadomosci/datawalk-duze-umowy-koniec-2026-dynamika-arr,akcje,385041"
-   },
-   {
-    "t": "Zawarcie znaczącej umowy licencyjnej z operatorem sektora ubezpieczeniowego w USA – DataWalk",
-    "u": "https://datawalk.com/pl/investors/report/zawarcie-znaczacej-umowy-licencyjnej-z-wiodacym-operatorem-sektora-ubezpieczeniowego-w-usa/"
-   }
-  ]
- },
  "MDV": {
   "data": "2026-12-07",
   "regula": "wystrzał",
@@ -517,6 +478,111 @@
    {
     "t": "CMP – zawiadomienie o transakcjach osoby zarządczej (money.pl)",
     "u": "https://www.money.pl/gielda/komunikaty/7357998125376577.html"
+   }
+  ]
+ },
+ "ICE": {
+  "data": "2026-12-10",
+  "regula": "🔥 Panika",
+  "werdykt": "z zastrzeżeniami",
+  "analityk": "Uwaga: ICE to Medinice SA (medtech – wyroby do kardiologii i kardiochirurgii, m.in. CoolCryo z zgodą FDA 510(k) z lutego 2026), a nie spółka IT. Spadku −16% w 5 sesji (9.12 −7,0%) nie tłumaczy żaden znaleziony ESPI/EBI – ostatnie to raport za III kw. (6.11) i patenty; otwarty pozostaje wątek „finalnej fazy negocjacji” z partnerem z regionu DACH (RB 41/2026 z 30.09). Spółka nie ma przychodów, strata netto III kw. −3,64 mln zł (rok wcześniej −0,93 mln), gotówka z emisji serii O 58,25 mln zł; DM INC (17.09) KUPUJ z ceną 85,30 zł. Brak raportu okresowego, dywidendy i WZA w oknie 11–24.12.",
+  "byk": [
+   "Rynek jest w czwartym epizodzie paniki od 18.11 (RSI2 = 6) i stoi nad SMA200, a reguła 🔥 na żywo dała 87% zyskownych z 39 transakcji.",
+   "ICE spadło o 16,1% w 5 sesji bez nowego ESPI/EBI i bez raportu w oknie 11–24.12, a historia 20 sygnałów na spółce daje średnio +4,8%.",
+   "Gotówka z emisji (58,25 mln zł), zgoda FDA dla CoolCryo i cel DM INC 85,30 zł wskazują, że wyprzedaż nie wynika ze znanych złych informacji."
+  ],
+  "niedzwiedz": [
+   "Przyczyny spadku o 16,1% w 5 sesji nie znaleziono, a reguła paniki nie ma stopu – w teście 14-letnim 7% transakcji traciło ponad 10%.",
+   "Spółka bez przychodów pogłębia stratę (III kw.: −3,64 mln zł vs −0,93 mln zł r/r), a straty paniki skupiają się w spółkach o słabych fundamentach.",
+   "Niesfinalizowane od 30.09 negocjacje z partnerem z DACH to binarne ryzyko w oknie 11–24.12, a sezon połowy listopada–grudnia był na plus tylko w 4 z 12 lat."
+  ],
+  "ryzyko": "Spadek o 16% jest niewyjaśniony w spółce bez przychodów i z rosnącą stratą – takie spółki odpowiadają za straty paniki. Sygnał unieważnia ESPI o fiasku negocjacji z partnerem z DACH lub o nowej emisji albo zamknięcie poniżej 41,76 zł (−10%). Tylko ½ pozycji (jak w planie), bez uśredniania, wyjście najpóźniej 24.12.",
+  "zrodla": [
+   {
+    "t": "Wiadomości MEDINICE (ICE) – BiznesRadar",
+    "u": "https://www.biznesradar.pl/wiadomosci/ICE"
+   },
+   {
+    "t": "MEDINICE SA – harmonogram raportów okresowych 2026 – PAP Biznes",
+    "u": "https://biznes.pap.pl/wiadomosci/firmy/medinice-sa-32026-harmonogram-publikacji-raportow-okresowych-w-roku-2026"
+   },
+   {
+    "t": "Rachunek zysków i strat kwartalnie MEDINICE – BiznesRadar",
+    "u": "https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/ICE,Q"
+   },
+   {
+    "t": "DM INC wydał rekomendację Kupuj dla Medinice – Strefa Inwestorów",
+    "u": "https://strefainwestorow.pl/wiadomosci/20260917/dm-inc-wydal-rekomendacje-kupuj-dla-medinice"
+   }
+  ]
+ },
+ "ENA": {
+  "data": "2026-12-10",
+  "regula": "🔥 Panika",
+  "werdykt": "z zastrzeżeniami",
+  "analityk": "Brak ESPI/EBI Enei z 19.11–10.12 tłumaczącego spadek; tanieje cały sektor (7.12: Enea −3,2%, Tauron −2,6%, PGE −1,9%) po nieoficjalnych doniesieniach (8.12), że URE chce zamrozić taryfę G na 2027 na 495,16 zł/MWh przy wnioskach ok. 600 zł/MWh – możliwe rezerwy. Decyzja URE zapowiadana do 17.12 (w oknie trzymania), w połowie grudnia także WACC dystrybucji; w grudniu 2025 Enea po taryfie zawiązała rezerwę ok. 178 mln zł. III kw. 2026: przychody 6,07 mld zł (−5,7% r/r), EBITDA 1,14 mld (−10,4%), zysk netto 542 mln (−27,4%); 9M EPS 3,85 zł. Brak raportu okresowego i dywidendy w oknie; Skarb Państwa 52,29%.",
+  "byk": [
+   "Spadek o 12,6% w 5 sesji nastąpił bez komunikatu ESPI/EBI ani raportu w oknie, a w teście 14-letnim reguła paniki dawała 84–85% transakcji zyskownych (na żywo 87%).",
+   "Przecena dotyczy całego sektora i wynika z nieoficjalnych doniesień o taryfie, nie ze spółki; wcześniejsze sygnały na Enei dały średnio +1,8% z 12 transakcji.",
+   "Kurs 19,29 zł to ok. 5× zysk netto z 9 miesięcy (EPS 3,85 zł), a Skarb Państwa ma 52,29% – to nie profil słabych spółek odpowiadających za straty paniki."
+  ],
+  "niedzwiedz": [
+   "Decyzja URE o taryfie G (495,16 vs ok. 600 zł/MWh wnioskowane) zapowiadana do 17.12 – w oknie trzymania; grozi rezerwami, jak 178 mln zł w grudniu 2025.",
+   "Spadek nie jest paniką bez przyczyny: sektor tanieje na doniesieniach o taryfie, a w połowie grudnia dojdzie decyzja o WACC dystrybucji (oczekiwany spadek ~10% → 9%).",
+   "Reguła bez stopu przy pełnej pozycji: w teście 14-letnim śr. tylko +0,3–0,9%, 7% traci >10%, a zysk Enei spada (III kw. −27,4% r/r)."
+  ],
+  "ryzyko": "Największe ryzyko to decyzje URE o taryfie G 2027 (do 17.12) i o WACC dystrybucji – obie w oknie trzymania, możliwy ESPI o rezerwie jak w 2025. Sygnał unieważnia ESPI o rezerwie po decyzji URE albo zamknięcie poniżej 17,36 zł (−10%). Wejście tylko na otwarciu do 19,68 zł, rozważyć ½ pozycji, bez dokupowania.",
+  "zrodla": [
+   {
+    "t": "Grupa Enea szacuje, że w III kw. miała 1139 mln zł EBITDA – Strefa Inwestorów",
+    "u": "https://strefainwestorow.pl/wiadomosci/20261103/grupa-enea-szacuje-ze-iii-kw-miala-1139-mln-zl-ebitda-zysk-netto-jd-wyniosl-542"
+   },
+   {
+    "t": "ENEA SA – raport kwartalny 3/2026 – BiznesRadar",
+    "u": "https://www.biznesradar.pl/a/170631,enea-sa-raport-okresowy-kwartalny-skonsolidowany-3-2026-qsr"
+   },
+   {
+    "t": "Ceny prądu w 2027 roku bez podwyżek? URE chce utrzymać obecne taryfy – Globenergia",
+    "u": "https://globenergia.pl/ceny-pradu-w-2027-roku-taryfy-ure/"
+   },
+   {
+    "t": "Mocne spadki Cognoru, banki i energia pod presją – dzień na GPW 7.12.2026",
+    "u": "https://xyz.pl/mocne-spadki-cognoru-banki-i-energia-pod-presja-dzien-na-gpw-7-grudnia-2026-r/"
+   }
+  ]
+ },
+ "PGE": {
+  "data": "2026-12-10",
+  "regula": "📉 Mocne cofnięcie",
+  "werdykt": "z zastrzeżeniami",
+  "analityk": "Brak fundamentalnych ESPI PGE w ostatnich 3 tygodniach (1–9.12 tylko raporty MAR o transakcjach osób blisko związanych, kierunku nie ustalono). Spadek jest sektorowy (10.12 PGE ok. −3,8%) po doniesieniach z 8.12, że URE chce utrzymać taryfę G na 2027 na 495,16 zł/MWh przy wnioskach ok. 600 zł – analitycy szacują rezerwy na 1,5–2 mld zł łącznie dla PGE, Taurona i Enei; wcześniej PGE wzrosło o ponad 70% od końca sierpnia. W oknie: taryfy URE do 17.12 i WACC dystrybucji, NWZ Kogeneracji 16.12; w grudniu 2025 PGE po taryfie ogłosiło rezerwę w Obrocie. III kw. 2026: przychody 15,85 mld zł (+15% r/r), EBITDA powtarzalna 2,89 mld (+2%), C/Z 3,71, C/WK 0,72; brak raportu okresowego w oknie.",
+  "byk": [
+   "Reguła mocnego cofnięcia przez 14 lat dawała 85%/82% zyskownych transakcji i 13 z 14 lat na plus, a historia na PGE to średnio +3,3% z 11 sygnałów.",
+   "Spadek o 8,9% nie wynika z ESPI spółki, tylko z nieoficjalnych doniesień o taryfie, a kurs wciąż jest nad SMA200 po wzroście o 70% od końca sierpnia.",
+   "W oknie do 24.12 nie ma raportu okresowego ani aktywnych ostrzeżeń skanera, a C/Z 3,71 i C/WK 0,72 przy przychodach +15% r/r ograniczają ryzyko fundamentalne."
+  ],
+  "niedzwiedz": [
+   "Spadek ma przyczynę: URE ma utrzymać taryfę G na 495 zł/MWh zamiast wnioskowanych ~600 zł, co grozi rezerwami 1,5–2 mld zł dla trzech spółek.",
+   "W oknie 11–24.12 są decyzja taryfowa URE (do 17.12) i niższy WACC dystrybucji, a w grudniu 2025 po taryfie PGE ogłosiło rezerwę w segmencie Obrót.",
+   "Po wzroście o 70% od sierpnia spadek o 8,9% może być początkiem realizacji zysków w sektorze, a reguła bez stopu w 5% transakcji traci ponad 10%."
+  ],
+  "ryzyko": "Największe ryzyko to decyzja URE o taryfie G do 17.12 – rok temu po niej PGE ogłosiło ESPI o rezerwie, a spadek ma już jasną przyczynę. Sygnał unieważnia ESPI o rezerwie w Obrocie albo zamknięcie poniżej 15,20 zł przed 17.12. Reguła działa bez stopu, więc rozważyć mniejszą pozycję zamiast pełnej i nie dokładać.",
+  "zrodla": [
+   {
+    "t": "Ceny prądu w 2027 roku bez podwyżek? URE chce utrzymać obecne taryfy – Globenergia",
+    "u": "https://globenergia.pl/ceny-pradu-w-2027-roku-taryfy-ure/"
+   },
+   {
+    "t": "Ile będzie kosztował prąd w przyszłym roku. Energetyka znów na celowniku – Parkiet",
+    "u": "https://www.parkiet.com/energetyka/art45365811-ile-bedzie-kosztowal-prad-w-przyszlym-roku-energetyka-znow-na-celowniku"
+   },
+   {
+    "t": "PGE podała wyniki za III kw. 2026 r.",
+    "u": "https://xyz.pl/?p=280194"
+   },
+   {
+    "t": "PGE – notowania, wskaźniki, komunikaty – BiznesRadar",
+    "u": "https://www.biznesradar.pl/notowania/PGE"
    }
   ]
  }
