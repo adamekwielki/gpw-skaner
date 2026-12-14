@@ -70,72 +70,37 @@
   ]
  },
  "TXT": {
-  "data": "2026-12-07",
+  "data": "2026-12-14",
   "regula": "wystrzał",
   "werdykt": "z zastrzeżeniami",
-  "analityk": "Wystrzał 26.11 po wynikach za I półrocze 2026/27: w II kw. zysk netto 34,0 mln zł (+18,7% r/r) i EBIT 36,4 mln zł (+20,2%) powyżej konsensusu, przy przychodach 85,8 mln zł (+3,5%); 27.11 BM PKO BP obniżył zalecenie do „trzymaj”, cel 46 zł. Po 30.11 brak ESPI i wiadomości, przyczyny oddania części skoku nie znaleziono. Zarząd wnioskuje o zaliczkę 1,21 zł/akcję (wypłata w styczniu) – zgody RN i dnia dywidendy nie znaleziono (historycznie 20.12–05.02); raport za III kw. 26.02.2027, poza oknem. MRR spadł q/q (7,46 → 7,29 mln USD), C/Z ok. 9, brak transakcji insiderów.",
+  "analityk": "Od 07.12 bez nowych ESPI/EBI, skupu, rekomendacji (ostatnia: BM PKO BP „trzymaj”, cel 46 zł, 27.11) i transakcji insiderów; ruchów kursu 08–14.12 nic nie tłumaczy (14.12 +1,46% do 41,66 zł). Strefa Inwestorów podaje dla zaliczki 1,21 zł (ok. 2,9%) ostatni dzień z prawem 22.12.2026 i wypłatę 04.01.2027 – odcięcie wypada w oknie trzymania, choć komunikatu o zgodzie RN nie znaleziono (ostatnie ESPI to wnioski zarządu z 25 i 27.11). II kw. 2026/27: przychody 85,8 mln zł (+3,5%), zysk netto 34,0 mln (+18,7%), EBITDA +19,1%; MRR spadł q/q do 7,29 mln USD, C/Z ok. 8,8. Raport za III kw. 26.02.2027 – poza oknem.",
   "byk": [
-   "Reguła działa od 14 lat: około 90% zagrań kończy się zyskiem, a limity 38,2% i 61,8% wypełniają się w 74% i 59% przypadków, z 84–87% zyskownych.",
-   "Skok miał podstawy: zysk netto II kw. +18,7%, EBIT +20,2% powyżej konsensusu; C/Z ok. 9, a cel PKO 46 zł jest ok. 10% nad kursem.",
-   "Tło sprzyja odbiciu: kurs nad SMA200, Stoch RSI 4H 5, RSI2 rynku 32, a wniosek o zaliczkę 1,21 zł (ok. 2,9%) może przyciągać kupujących."
+   "Pozycja z 40,58 zł zamknęła 14.12 na 41,66 zł, już powyżej limitu sprzedaży 41,39 zł; przy zmienności 3,5% dziennie cel +2% jest praktycznie w zasięgu.",
+   "W 14 latach limit 38,2% wypełniał się w 74% przypadków, a 84–85% takich transakcji kończyło się zyskiem; rynek jest nad SMA200 i odbił 14.12.",
+   "Wystrzał na 8× wolumenie wspierają fundamenty: zysk netto +18,7%, C/Z ok. 8,8 i cel BM PKO BP 46 zł, ok. 10% nad kursem."
   ],
   "niedzwiedz": [
-   "Na TXT ten wzorzec dotąd nie działał: 7 wcześniejszych sygnałów dało średnio −2,3%, wobec +1,5% dla całej reguły.",
-   "Zlecenie ważne do ok. 17.12 przypada na najsłabszy okres roku: od połowy listopada do połowy grudnia średnio −1,2%, na plus tylko 4 z 12 lat.",
-   "Cel +2% wobec stopu 36,13 zł, czyli −11% od 40,58 i −7,7% od 39,14 zł, przy pełnej pozycji i spadku MRR q/q (7,46 → 7,29 mln USD)."
+   "Odcięcie zaliczki 23.12 w 10-sesyjnym oknie obniży kurs o ok. 1,21 zł (2,9%), podnosząc wymagany ruch z +2% do ok. +5%; zgody RN wciąż brak.",
+   "Sam TXT dał średnio −2,3% w 7 sygnałach (mała próba) wobec +1,5% reguły, a połowa listopada–połowa grudnia średnio traci 1,2% (na plus 4/12 lat).",
+   "Asymetria: cel +2% kontra stop 36,09 zł (−11% od 40,58), rzadkie straty do −30%, a spadek MRR i brak katalizatorów nie wspierają odbicia."
   ],
-  "ryzyko": "Największe ryzyko to nieustalony dzień dywidendy: zaliczka 1,21 zł (ok. 2,9%) odcięta przed końcem trzymania zje cel +2%; do tego historia TXT śr. −2,3%. Sygnał unieważnia uchwała RN z dniem dywidendy w oknie albo zamknięcie poniżej 36,13 zł. Sprawdzać ESPI przed sesją i wtedy anulować niewypełnione limity.",
+  "ryzyko": "Największe ryzyko to odcięcie zaliczki 1,21 zł (2,9%) po 22.12, w oknie trzymania, mimo braku potwierdzonej zgody RN. Sygnał unieważnia zejście do stopu 36,09 zł. TP 41,39 zł jest już pod kursem, więc zlecenie sprzedaży wystawić od otwarcia 15.12; przed 22.12 sprawdzić ESPI o zgodzie RN.",
   "zrodla": [
    {
-    "t": "Dywidendowe podsumowanie 47 i 48 tygodnia 2026 (BiznesRadar)",
-    "u": "https://www.biznesradar.pl/a/173709,dywidendowe-podsumowanie-47-i-48-tygodnia-2026-r"
+    "t": "Text SA – dywidendy (Strefa Inwestorów)",
+    "u": "https://strefainwestorow.pl/notowania/spolki/PLLVTSF00010/dywidendy"
    },
    {
     "t": "Text SA – akcjonariat (Strefa Inwestorów)",
     "u": "https://strefainwestorow.pl/notowania/spolki/PLLVTSF00010/akcjonariat"
    },
    {
-    "t": "Kalendarium publikacji raportów mWIG40 (Strefa Inwestorów)",
-    "u": "https://strefainwestorow.pl/dane/raporty/lista-publikacji-raportow-okresowych/mwig40"
+    "t": "Notowania TEXT (TXT) – BiznesRadar",
+    "u": "https://www.biznesradar.pl/notowania/TXT"
    },
    {
-    "t": "MRR Grupy Text w II kw. 2026/27 wzrósł o 3,3% r/r (Strefa Inwestorów)",
-    "u": "https://strefainwestorow.pl/wiadomosci/20261002/mrr-grupy-text-w-ii-kw-202627-wzrosl-o-33-proc-rdr-do-729-mln-usd-szacunki"
-   }
-  ]
- },
- "KGN": {
-  "data": "2026-11-30",
-  "regula": "wybicie",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Wybicia Kogeneracji 30.11 (+6,7%, nowy roczny szczyt) nie wyjaśnia żaden znaleziony komunikat ESPI/EBI. III kw. przyniósł stratę netto ok. 34 mln zł (rezerwa CO2 +32%), ale 9M to ok. 173 mln zł zysku netto; raport III kw. wyszedł 24.11, więc w oknie nie ma raportu okresowego. W oknie trzymania jest NWZ 16.12, do którego PGE Energia Ciepła (~58% akcji) dopisała 25.11 uchwałę o nieznanej treści; trwa pozew Lemuria Partners o uchylenie uchwały NWZ z 22.05. Dywidendy za 2025 brak, free float poza OFE ok. 19%, płynność niska.",
-  "byk": [
-   "Reguła przez 14 lat była na plus w każdym roku (śr. +1,2–1,6% w 10 sesji, +2,3% w 20), choć zyskownych jest tylko ~52% transakcji.",
-   "Wybicie wyraźnie potwierdzone: wolumen 5× mediany (próg 1,5×), zamknięcie 103,00 zł blisko maksimum dnia 103,80 i 6,7% nad poprzednim szczytem.",
-   "Tło sprzyja: rynek nad SMA200, C/Z TTM ok. 4 (zysk 9M ~173 mln zł), raport III kw. już opublikowany – brak raportu w oknie."
-  ],
-  "niedzwiedz": [
-   "Przewaga jest cienka: śr. +1,2–1,6% przy ~52% trafień i 12% transakcji tracących >10%, a pierwsze 7 wybić na żywo dało śr. −2,15%.",
-   "Wejście po +6,7% przy RSI2 98, RSI2 rynku 82 i w słabym sezonie (śr. −1,2%, 4/12 lat na plus) grozi kupnem blisko lokalnego szczytu.",
-   "NWZ 16.12 z nieznaną uchwałą PGE, pozew Lemuria, brak komunikatu i free float ~19% grożą luką pod stop 95,83 zł (−7–9%)."
-  ],
-  "ryzyko": "Największe ryzyko to wybicie bez komunikatu przy free floacie ~19%, które może się cofnąć luką pod stop 95,83 zł (−7–9%). Sygnał unieważnia zamknięcie poniżej 96,50 zł albo ujawnienie przed NWZ 16.12 niekorzystnej uchwały PGE. W ramach reguły: wyjście 14.12, bez przedłużania do 20 sesji przez NWZ.",
-  "zrodla": [
-   {
-    "t": "Wiadomości KGN",
-    "u": "https://www.biznesradar.pl/wiadomosci/KGN"
-   },
-   {
-    "t": "Kogeneracja podaje wstępne wyniki: strata 34 mln zł w III kw.",
-    "u": "https://pl.investing.com/news/global-filings/zespol-elektrocieplowni-wroclawskich-kogeneracja-sa-podaje-wstepne-wyniki-strata-34-mln-zl-w-iii-kw-zysk-173-mln-zl-za-9-miesiecy-2026-r-93CH-1632842"
-   },
-   {
-    "t": "Kogeneracja nie wypłaci dywidendy z zysku za 2025",
-    "u": "https://strefainwestorow.pl/wiadomosci/20260611/kogeneracja-nie-wyplaci-dywidendy-z-zysku-za-25-popr"
-   },
-   {
-    "t": "Otrzymanie pozwu o uchylenie uchwały NWZ",
-    "u": "https://www.parkiet.com/komunikaty-espi/art45019751-zespol-elektrocieplowni-wroclawskich-kogeneracja-sa-otrzymanie-pozwu-o-uchylenie-uchwaly-nadzwyczajnego-walnego-zgromadzenia"
+    "t": "TEXT: komunikaty spółki (money.pl)",
+    "u": "https://www.money.pl/gielda/komunikaty/7315560477017153.html"
    }
   ]
  },
@@ -583,6 +548,41 @@
    {
     "t": "PGE – notowania, wskaźniki, komunikaty – BiznesRadar",
     "u": "https://www.biznesradar.pl/notowania/PGE"
+   }
+  ]
+ },
+ "MBK": {
+  "data": "2026-12-14",
+  "regula": "mocne cofnięcie",
+  "werdykt": "z zastrzeżeniami",
+  "analityk": "Spadek −9,2% w 5 sesji ma znaną przyczynę: 14.12 Citi obniżył mBank z „neutralnie” do „sprzedaj” (cel 1266 zł) i kurs stracił 5,2%, a 11.12 WIG-Banki spadł o 2,4% do minimum od 4 miesięcy (MBK −3,8%); w tle CIT 30% dla dużych banków od listopada, stopa NBP 3,75% i zysk sektora 8M −11,9% r/r. UniCredit kontroluje Commerzbank (49,65% głosów, 69,1% mBanku), ale Orcel 9.11 zapowiedział brak wezwania na mBank; doniesień o ABB ani nowych ESPI ws. CHF nie znaleziono. Wyniki mocne: III kw. zysk 1085 mln zł (+30% r/r), 9M 3098 mln (+24%), ROE 17,6%, C/Z ok. 15,8. Dane za IV kw. 3.02.2027, raport roczny 26.02.2027 – poza oknem; dywidenda 30% zysku za 2026 bez terminu.",
+  "byk": [
+   "Reguła przez 14 lat: 85%/82% zyskownych (trening/test), 13/14 lat na plus, wobec 64% i −0,4% przy losowym wejściu z tym samym wyjściem.",
+   "RSI2 = 3 i −9,2% w 5 sesji nad SMA200 to skrajne wyprzedanie po obniżce Citi, a nie po wynikach: zysk III kw. +30% r/r, ROE 17,6%.",
+   "Na żywo system ma 110 zamkniętych transakcji (78%, śr. +1,24%), cofnięcia z TP dały +2,6%; wyjście 28.12 wypada już w zwykle mocnym okresie."
+  ],
+  "niedzwiedz": [
+   "Citi 14.12 obniżył MBK do „sprzedaj” z celem 1266 zł (ok. 13% pod kursem), więc spadek ma fundamentalny katalizator, a kolejne obniżki są realnym ryzykiem.",
+   "Historia MBK to tylko +0,5% średnio z 13 sygnałów, a przy zmienności 3,8% dziennie i braku stopu ogon strat >10% (5% transakcji) jest realny.",
+   "Sektor słabnie: WIG-Banki na 4-miesięcznym minimum, CIT 30%, zysk sektora 8M −11,9% r/r, MBK najsłabszym bankiem – grozi dalsza rotacja z banków."
+  ],
+  "ryzyko": "Spadek ma przyczynę fundamentalną (Citi „sprzedaj”, cel 1266 zł), więc bez stopu może trwać dalej, a historia MBK to tylko +0,5%. Sygnał unieważnia kolejna obniżka rekomendacji przed 28.12 albo zamknięcie poniżej 1400 zł. Mała pozycja, bez kupna powyżej 1470,56 zł i bez dokładania przy spadkach.",
+  "zrodla": [
+   {
+    "t": "Giełda mocno odbija, ale nie wszyscy świętują. Banki pod presją (Strefa Biznesu)",
+    "u": "https://strefabiznesu.pl/gielda-mocno-odbija-ale-nie-wszyscy-swietuja-banki-pod-presja/ar/c3p2-29612395"
+   },
+   {
+    "t": "Dzień na GPW: WIG20 kolejny raz z wyraźną przeceną (Strefa Inwestorów)",
+    "u": "https://strefainwestorow.pl/wiadomosci/20261211/dzien-na-gpw-wig20-kolejny-raz-z-wyrazna-przecena-spada-o-2-najnizej-od-kilku"
+   },
+   {
+    "t": "Rekordowe wyniki Grupy mBanku w III kwartale 2026 (bank.pl)",
+    "u": "https://bank.pl/rekordowe-wyniki-operacyjne-i-finansowe-grupy-mbanku-w-iii-kwartale-2026-roku/"
+   },
+   {
+    "t": "mBank (MBK) – Giełda360",
+    "u": "https://gielda360.pl/spolka/MBK"
    }
   ]
  }
