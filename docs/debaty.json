@@ -105,107 +105,37 @@
   ]
  },
  "TOR": {
-  "data": "2026-12-08",
+  "data": "2026-12-15",
   "regula": "🚀 Wejście na korekcie po wystrzale",
   "werdykt": "z zastrzeżeniami",
-  "analityk": "Od 01.12 brak nowych ESPI, umów, rekomendacji i zmian w akcjonariacie; kurs ok. 59,90 zł. Wystrzał 30.11 po konferencji: zarząd zapowiada ok. 2 mld zł sprzedaży w 2027, portfel 5,98 mld zł (+34% r/r); wcześniej wyniki 9M pod konsensusem (zysk netto 50,1 vs 59,7 mln zł), w III kw. EBIT 19,9 mln zł (22,4 rok wcześniej) i najniższa marża brutto od 6 kwartałów. Gotówka netto 306,4 mln zł (spada), prezes p.o., niepewny los 38% pakietu Port Polska (dawniej CPK). Raportu, WZA ani dywidendy do 10.01.2027 nie znaleziono.",
+  "analityk": "Od 08.12 nie znaleziono nowych ESPI, umów, przetargów, rekomendacji ani transakcji insiderów (ostatnie raporty 25.11 i 27.11; część serwisów niedostępna). Skok 30.11 po konferencji: backlog ma dać ok. 2 mld zł sprzedaży w 2027 (portfel 5,98 mld zł, +34% r/r). 9M 2026: przychody 1,46 mld zł (+7,6%), zysk netto 50,1 mln zł – ok. 16% pod konsensusem; gotówka spadła z 655,8 do 421,8 mln zł, C/Z ok. 17, rezygnacja p.o. prezesa. W oknie do 08.01 brak raportu okresowego, dywidendy i WZA.",
   "byk": [
-   "Przez 14 lat limit 38,2% wypełniał się w 74% przypadków (84–85% zyskownych), a limit 61,8% w 59% (86–87% zyskownych).",
-   "Wystrzał +10,6% przy 2,6× wolumenie ma oparcie w faktach: portfel 5,98 mld zł (+34% r/r) i zapowiedź zarządu ok. 2 mld zł sprzedaży w 2027.",
-   "Do 10.01.2027 nie ma raportu, WZA ani dywidendy, od 01.12 brak negatywnych komunikatów, a gotówka netto 306,4 mln zł zmniejsza ryzyko bilansowe."
+   "Wystrzał 30.11 był mocny (+10,6%, 2,6× wolumen), a kurs po 11 sesjach wciąż stoi wyżej niż w dniu skoku.",
+   "Historia sygnałów spółki to +1,6% średnio z 19 prób, zgodnie ze średnią reguły.",
+   "Portfel 5,98 mld zł (+34% r/r) ma dać ok. 2 mld zł sprzedaży w 2027, a w oknie nie ma raportu, dywidendy ani WZA."
   ],
   "niedzwiedz": [
-   "Aktywne ostrzeżenie skanera: nowy dołek 52 tyg. w ostatnich 20 sesjach, a takie spółki w testach przegrywały z rynkiem o 1–2,7 pkt w 2–4 tygodnie.",
-   "Skok oparto na deklaracjach z konferencji, bez ESPI i nowych umów od 01.12, a wyniki 9M były ok. 16% pod konsensusem przy najniższej marży od 6 kwartałów.",
-   "Okno wypada w słabym sezonie (śr. −1,2%, plus w 4 z 12 lat) przy RSI2 rynku 10, a przy zmienności 4,5% kurs łatwo zjedzie w stronę stopu 52,66 zł."
+   "Skaner ma aktywne ostrzeżenie o nowym dołku 52 tyg.; w testach takie spółki przegrywały z rynkiem o 1–2,7 pkt w 2–4 tygodnie.",
+   "Zlecenia wygasają ok. 21.12, a kurs jest 4,1% nad pierwszym limitem, więc przy zmienności 3,8% wypełnienie jest niepewne.",
+   "Zysk 9M ok. 16% pod konsensusem, gotówka spadła z 655,8 do 421,8 mln zł, a p.o. prezesa zrezygnował."
   ],
-  "ryzyko": "Największe ryzyko to aktywne ostrzeżenie o nowym dołku 52 tyg., do tego wyniki 9M ok. 16% pod konsensusem oraz słaby sezon i rynek (RSI2 10). Sygnał unieważnia zamknięcie poniżej 52,66 zł albo brak wypełnienia do 21.12. Tylko zlecenia z limitem (bez kupna po rynku), pół pozycji na poziom, stop 52,66 zł i wyjście po 10 sesjach.",
+  "ryzyko": "Największe ryzyko to aktywne ostrzeżenie dołka 52 tyg.; skok wyjaśniony konferencją 30.11, więc werdykt jak 08.12. Limity mogą nie wejść do ok. 21.12. Sygnał unieważnia zamknięcie poniżej 52,87 zł. Mała pozycja, ewentualnie tylko głębszy limit 56,18 zł, stop awaryjny 52,87 zł.",
   "zrodla": [
    {
-    "t": "Przychody Torpolu wzrosły do 546,86 mln zł w III kw. 2026 (Stockwatch)",
-    "u": "https://www.stockwatch.pl/wiadomosci/torpol-iii-kwartal-2026-przychody-rentownosc-portfel-zamowien,akcje,386521"
-   },
-   {
-    "t": "Grupa Torpol po III kwartałach ma 50,1 mln zł zysku netto, rynek liczył na więcej (Strefa Inwestorów)",
-    "u": "https://strefainwestorow.pl/wiadomosci/20261112/grupa-torpol-po-iii-kwartalach-ma-501-mln-zl-zysku-netto-rynek-liczyl-na-wiecej"
-   },
-   {
-    "t": "Torpol o wynikach, portfelu i współpracy z Mirbudem oraz Polimeksem (Parkiet)",
-    "u": "https://www.parkiet.com/budownictwo/art45105341-torpol-o-wynikach-portfelu-i-wspolpracy-z-mirbudem-oraz-polimeksem"
-   },
-   {
-    "t": "Wiadomości TORPOL (BiznesRadar)",
+    "t": "Torpol – wiadomości (BiznesRadar)",
     "u": "https://www.biznesradar.pl/wiadomosci/TORPOL"
-   }
-  ]
- },
- "WAS": {
-  "data": "2026-12-01",
-  "regula": "wybicie",
-  "werdykt": "poważne zastrzeżenia",
-  "analityk": "Wybicie 01.12 na nowy szczyt 52 tyg. (11,20 zł, poprzedni 10,50 zł) bez nowych istotnych informacji – od 17.11 tylko ESPI 37/2026 z 20.11 o umowie z nieujawnionym kontrahentem i bez wartości oraz rejestracja statutu (26.11); brak rekomendacji i transakcji insiderów. Tło: III kw. przychody 213,6 mln zł (+83% r/r), zysk netto 27,5 mln zł (8,6 mln); C/Z ok. 11 (szacunek). Raportu okresowego do końca grudnia nie ma. W. Wajda ok. 67%, free float ok. 32%, 02.11 wymieniono całą RN; ryzyka: zależność od zamówień publicznych/KPO, ujemne przepływy w I pół. (−28 mln zł), kurs ok. +330% od początku roku.",
-  "byk": [
-   "Reguła była na plus w każdym z 14 lat: średnio +1,6%/+1,2% w 10 sesji i +2,3% w 20 sesji, choć wynik ciągną nieliczne duże ruchy.",
-   "Wybicie ma oparcie w wynikach: w III kw. przychody wzrosły o 83% r/r do 213,6 mln zł, zysk netto 27,5 mln wobec 8,6 mln, C/Z ok. 11.",
-   "WAS ma ⭐ (śr. +6,6% z 15 sygnałów), a wybicie ponad szczyt 10,50 zł potwierdza wolumen 1,8× mediany, powyżej progu 1,5×."
-  ],
-  "niedzwiedz": [
-   "RSI2 rynku 91, a połowa listopada–połowa grudnia bywała słaba (śr. −1,2%, plus w 4 z 12 lat); planowane wyjście 15.12 wypada w tym oknie.",
-   "Na żywo w listopadzie wybicia dały tylko 3/8 zyskownych, śr. −0,6%, a 14-letnia statystyka to ~52% trafień.",
-   "Przy zmienności 7,1% dziennie stop wypada 14% niżej (9,61 zł), w testach co 5. transakcja traciła ponad 10%, a kurs wzrósł już o 330% od początku roku."
-  ],
-  "ryzyko": "Ryzyko to wybicie po rajdzie +330% przy zmienności 7,1% (aktywne ostrzeżenie skanera) w słabym sezonie i przy RSI2 rynku 91, plus niewyjaśniona umowa z ESPI 37/2026 (20.11). Sygnał unieważnia zamknięcie poniżej 10,50 zł albo stopu 9,61 zł. Ograniczenie: najwyżej pół pozycji, nie kupować powyżej 11,42 zł, stop kroczący.",
-  "zrodla": [
-   {
-    "t": "BiznesRadar – wiadomości WAS",
-    "u": "https://www.biznesradar.pl/wiadomosci/WAS"
    },
    {
-    "t": "BiznesRadar – WASKO 35/2026 Zmiany w składzie Rady Nadzorczej",
-    "u": "https://www.biznesradar.pl/a/165828,wasko-sa-35-2026-zmiany-w-skladzie-rady-nadzorczej-wasko-s-a"
+    "t": "Komunikaty ESPI Torpol (money.pl)",
+    "u": "https://www.money.pl/gielda/komunikaty/?isin=pltorpl00016"
    },
    {
-    "t": "Parkiet – Wasko królem sesji, rynek docenia poprawę wyników",
-    "u": "https://www.parkiet.com/technologie/art45135921-wasko-krolem-sesji-rynek-docenia-poprawe-wynikow"
+    "t": "Torpol kontynuuje wyprzedaż – co pokazały wyniki (Comparic)",
+    "u": "https://comparic.pl/torpol-kontynuuje-wyprzedaz-co-pokazaly-wyniki/"
    },
    {
-    "t": "Stockanalysis – Wasko S.A. (WSE:WAS)",
-    "u": "https://stockanalysis.com/quote/wse/WAS/"
-   }
-  ]
- },
- "MBR": {
-  "data": "2026-12-01",
-  "regula": "wybicie",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Wybicie na szczyt 52 tyg. (455 zł) po raporcie za III kw. z 19.11: zysk netto 49,3 mln zł wobec straty 38,3 mln rok wcześniej; 9M przychody 331,7 mln zł (+57,8% r/r), zysk 91,5 mln zł, C/Z 12,9. Nowe kontrakty na likwidację nielegalnych składowisk (Parkiet, 04.11); 25.11 ESPI o zastawie pod kredyt i opcji put na 5% EL-KAJO. Do końca grudnia brak raportu, dywidendy i WZA; brak transakcji insiderów. Kurs blisko celu Noble (462 zł, „akumuluj”); zysk opiera się na jednorazowych „bombach ekologicznych” – Noble zakłada ich spadek ze 127 do 62 mln zł w 2027.",
-  "byk": [
-   "Regułę testowano 14 lat i każdy rok wyszedł na plus: średnio +1,6% w 10 sesji i +2,3% w 20, choć na żywo w XI zarobiły tylko 3/8 wybić.",
-   "Wybicie jest czyste: 455 zł wyraźnie nad starym szczytem 436 zł, wolumen 2,5× mediany (próg 1,5×), bez ostrzeżeń skanera.",
-   "Za ruchem stoją wyniki: zysk netto 9M 91,5 mln zł (rok wcześniej strata), przychody +57,8% r/r, C/Z 12,9; 12 sygnałów na spółce dało śr. +1,9%."
-  ],
-  "niedzwiedz": [
-   "Rynek jest krótkoterminowo wykupiony (RSI2 91), a okres połowa listopada–połowa grudnia był słaby: śr. −1,2%, na plus tylko w 4 z 12 lat.",
-   "Na żywo w listopadzie wybicia dały 3/8 zyskownych, śr. −0,6%, a historycznie reguła ma ~52% trafień i 12% transakcji traci ponad 10%.",
-   "Kurs 455 zł jest blisko celu Noble 462 zł, a zysk opiera się na jednorazowych „bombach ekologicznych”, których przychody mają spaść ze 127 do 62 mln zł."
-  ],
-  "ryzyko": "Największe ryzyko to nieudane wybicie przy wykupionym rynku (RSI2 91), słabym sezonie do połowy grudnia i słabych wybiciach na żywo (3/8). Sygnał unieważnia zamknięcie poniżej stopu 427,86 zł; powrót pod stary szczyt 436 zł to wczesne ostrzeżenie. Nie kupować powyżej 464,10 zł 02.12, stop kroczący, bez TP.",
-  "zrodla": [
-   {
-    "t": "BiznesRadar – MO-BRUK raport kwartalny skonsolidowany 3/2026",
-    "u": "https://www.biznesradar.pl/a/170760,mo-bruk-sa-raport-okresowy-kwartalny-skonsolidowany-3-2026-qsr"
-   },
-   {
-    "t": "Parkiet – Mo-Bruk",
-    "u": "https://www.parkiet.com/spolka/mo-bruk"
-   },
-   {
-    "t": "Noble Securities – rekomendacja MBR 31.08.2026",
-    "u": "https://www.gpw.pl/pub/pwpa/20260831_noble_securities_mbr_pl_ra.pdf"
-   },
-   {
-    "t": "BiznesRadar – wiadomości MBR",
-    "u": "https://www.biznesradar.pl/wiadomosci/MBR"
+    "t": "Torpol – rachunek zysków i strat (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/TORPOL"
    }
   ]
  },
@@ -583,6 +513,76 @@
    {
     "t": "mBank (MBK) – Giełda360",
     "u": "https://gielda360.pl/spolka/MBK"
+   }
+  ]
+ },
+ "OPL": {
+  "data": "2026-12-15",
+  "regula": "🚀 Wejście na korekcie po wystrzale",
+  "werdykt": "z zastrzeżeniami",
+  "analityk": "Wystrzału 14.12 (+8,1%, 17,09→18,47 zł) nie wyjaśnia żaden znaleziony ESPI, rekomendacja ani news – tego dnia mWIG40 +2,6% na napływie kapitału zagranicznego; 15.12 kurs w trakcie sesji −2,7%. DM BOŚ (29.11) „trzymaj” z celem 15,70 zł; 01.12 ESPI o zmianie terminu raportu rocznego (raport za 2025 był ok. 18.02 – najpewniej poza oknem). III kw. mocny: przychody 3,59 mld zł (+7,9%), zysk netto 328 mln zł (+44%), prognoza EBITDAaL 2026 podniesiona do +7–8%; C/Z ok. 25. W oknie brak dywidendy i WZA; ryzyka: wolniejszy IV kw., dług Nexery (ok. 1 mld zł), niska płynność w święta.",
+  "byk": [
+   "Płytszy limit 17,94 zł już się wypełnił, a w 14 latach taki limit dawał 84–85% zyskownych transakcji, średnio +1,4% / +1,0%.",
+   "Wystrzał 14.12 spełnia kryteria (+8,1%, 2,8× wolumen), skaner nie zgłasza ostrzeżeń, a spółka jest TOP 5 #1 ★★★.",
+   "Fundamenty wspierają kurs: w III kw. zysk netto wzrósł o 44%, a prognozę EBITDAaL na 2026 podniesiono do +7–8%."
+  ],
+  "niedzwiedz": [
+   "Skoku nie tłumaczy żaden ESPI, rekomendacja ani news – rósł cały mWIG40 (+2,64%), a 15.12 kurs cofał się do 17,98 zł (−2,68%).",
+   "Historia sygnałów na OPL to tylko +0,9% średnio z 13 prób, poniżej średniej reguły (+1,5%).",
+   "Kurs jest wyraźnie nad celem DM BOŚ 15,70 zł, RSI2 rynku wynosi 85, a połowa listopada–grudnia była zwykle słaba (śr. −1,2%)."
+  ],
+  "ryzyko": "Skok bez własnego katalizatora (ruch całego rynku), już 15.12 częściowo oddany; do tego RSI2 rynku 85, słaby sezon i kurs nad celem DM BOŚ. Sygnał unieważnia zamknięcie poniżej 16,82 zł. Mała pozycja, stop awaryjny 16,82 zł, wyjście limitem +2% lub po 10 sesjach (ok. 05.01).",
+  "zrodla": [
+   {
+    "t": "Dzień na GPW 14 grudnia 2026 (XYZ)",
+    "u": "https://xyz.pl/glowne-indeksy-gpw-na-plusie-srednie-spolki-radza-sobie-najlepiej-dzien-na-gpw-14-grudnia/"
+   },
+   {
+    "t": "Orange Polska zarobił o ponad 40 proc. więcej (Parkiet)",
+    "u": "https://www.parkiet.com/technologie/art45401331-orange-polska-zarobil-o-ponad-40-proc-wiecej-prognozy-nie-zmienia"
+   },
+   {
+    "t": "Orange Polska – dywidendy (Stockwatch)",
+    "u": "https://www.stockwatch.pl/gpw/orangepl,notowania,dywidendy.aspx"
+   },
+   {
+    "t": "Orange Polska – akcjonariat (Strefa Inwestorów)",
+    "u": "https://strefainwestorow.pl/notowania/spolki/PLTLKPL00017/akcjonariat"
+   }
+  ]
+ },
+ "PXM": {
+  "data": "2026-12-15",
+  "regula": "🚀 Wejście na korekcie po wystrzale",
+  "werdykt": "z zastrzeżeniami",
+  "analityk": "Wystrzału 14.12 (+9,7%) nie tłumaczy jednoznacznie żaden news – tego dnia wyszedł tylko ESPI 68/2026 (aneks do umowy o gwarancjach ubezpieczeniowych, treści nie widziano). Wcześniej: 04.12 umowy z EthosEnergy do 81,6 mln zł (OCGT Gryfino, Rybnik), 09.12 aneks do istotnej umowy, transakcje insiderów 16–30.11 (szczegóły nieznane). III kw.: przychody 1 022 mln zł (r/r 1 097), EBIT 35,8 mln (44,7), zysk netto 37,9 mln (35,4); portfel ok. 8 mld zł, C/Z 16,2; spółki Skarbu Państwa 61,5%. W oknie brak raportu okresowego, dywidendy, WZA i emisji.",
+  "byk": [
+   "Wystrzał 14.12 (+9,7%, 2,5× wolumen) spełnia kryteria, brak ostrzeżeń skanera, a zlecenie ważne do ok. 04.01 obejmuje zwykle mocny okres od 27.12.",
+   "W tle są świeże umowy z EthosEnergy do 81,6 mln zł (04.12) i portfel zamówień ok. 8 mld zł.",
+   "W oknie nie ma raportu okresowego, dywidendy, WZA ani emisji, więc mniej zdarzeń może zakłócić techniczny powrót do limitu."
+  ],
+  "niedzwiedz": [
+   "Historia sygnałów na PXM to tylko +0,1% średnio z 12 prób, mimo że reguła średnio daje +1,5%.",
+   "Kurs jest 6,3% nad pierwszym limitem, a skok nie ma widocznego katalizatora (ESPI 68/2026 to aneks gwarancyjny o nieznanej treści).",
+   "W III kw. przychody spadły z 1 097 do 1 022 mln zł, a EBIT z 44,7 do 35,8 mln zł – marża słabnie."
+  ],
+  "ryzyko": "Skok 14.12 bez widocznego katalizatora (aneksy z 09.12 i 14.12 o nieznanej treści), słaba historia spółki (+0,1% z 12) i słabnące marże. Sygnał unieważnia zamknięcie poniżej 6,58 zł albo negatywna treść aneksów. Mała pozycja, stop awaryjny 6,58 zł, wyjście limitem +2% lub po 10 sesjach.",
+  "zrodla": [
+   {
+    "t": "Wiadomości Polimex Mostostal (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/wiadomosci/POLIMEX"
+   },
+   {
+    "t": "Polimex Mostostal – wiadomości i wycena (Stockwatch)",
+    "u": "https://www.stockwatch.pl/gpw/polimexms,wiadomosci,wycena.aspx"
+   },
+   {
+    "t": "Raporty bieżące Polimex Mostostal",
+    "u": "https://www.polimex-mostostal.pl/reports/raporty-biezace"
+   },
+   {
+    "t": "PXM – notowania (Strefa Inwestorów)",
+    "u": "https://strefainwestorow.pl/notowania/spolki/PLMSTSD00019/wykres"
    }
   ]
  }
