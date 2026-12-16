@@ -346,33 +346,37 @@
   ]
  },
  "CMP": {
-  "data": "2026-12-09",
-  "regula": "🌀 CHOP rozładowanie",
+  "data": "2026-12-16",
+  "regula": "🚀 Wejście na korekcie po wystrzale",
   "werdykt": "z zastrzeżeniami",
-  "analityk": "07.12 Comp ogłosił skup do 291 667 akcji (ok. 1,5%) po 120 zł (ok. 10% nad kursem 109 zł): zapisy 09–15.12, rozliczenie do 18.12, możliwa redukcja, odwołanie lub zmiana ceny. III kw. 2026: przychody 198,5 mln zł (+4% r/r), EBIT 24,1 mln (+65%), zysk netto 17,2 mln (+19%); 08–09.12 ESPI o skorzystaniu z opcji w umowie spółki zależnej. Flaga „zarząd kupił” to najpewniej darowizna 10 035 akcji prezesa na rzecz jego fundacji (03.12, 0 zł) – innych zakupów nie znaleziono. Brak raportu, dywidendy i WZA do 23.12; C/Z ok. 25 po +88% w rok.",
+  "analityk": "Wystrzału 15.12 (+10,7%, ok. 108→119,6 zł, 19,5× wolumen) nie wyjaśnia żaden znaleziony ESPI, wezwanie ani rekomendacja; w tle doniesienia z 05.12 o wejściu Compu do mWIG40 (daty nie potwierdzono), 08–09.12 ESPI o opcji w umowie spółki zależnej i jedyna oferta grupy w przetargu za ponad 300 mln zł (PB, 09.12). Trwa skup do 291 667 akcji po 120 zł z rozliczeniem do 18.12 – kurs 123 zł jest już nad ceną skupu; wyniku redukcji nie znaleziono. 9M 2026: przychody 664,4 mln zł (+21,8%), EBIT 82,3 mln (+32%), zysk netto 59,2 mln (+17,5%), C/Z ok. 25. Raportu okresowego, dywidendy ani WZA do 05.01 nie znaleziono (NWZ było 04.12).",
   "byk": [
-   "Skup akcji po 120 zł (ok. 10% nad kursem 109 zł, oferty 09–15.12) daje potencjalne wsparcie, a cel +3% (112,27 zł) leży znacznie niżej.",
-   "Wyniki III kw. 2026 były mocne: EBIT +65% r/r, zysk netto +19%; do 23.12 nie ma raportu okresowego, dywidendy ani WZA.",
-   "Dotychczasowe sygnały na CMP dały średnio +3,5% (14 przypadków), rynek wyprzedany (RSI2 23) i nad SMA200; cel +3% to mniej niż dzienna zmienność 4,1%."
+   "Na 14 latach limit 61,8% wypełniał się w 59% przypadków i dawał 86–87% zyskownych; na żywo system ma 79% zyskownych ze 119 transakcji.",
+   "Wystrzał +10,7% przy 19,5× wolumenie wyraźnie przekracza próg reguły (+8%, ≥2,5×), a sygnały na CMP dawały średnio +3,3% z 15.",
+   "Za ruchem stoją fundamenty i przepływy: 9M 2026 EBIT +32%, zysk +17,5%, możliwe wejście do mWIG40, rynek nad SMA200."
   ],
   "niedzwiedz": [
-   "Przewaga reguły jest słaba: w 14 latach średnio −0,4%/+0,3%, a na żywo 12 transakcji dało 58% i +0,14%, w tym cztery CHOP z 17.11 na minusie.",
-   "Kurs może opierać się na skupie po 120 zł (oferty do 15.12, rozliczenie do 18.12, możliwe odwołanie); okno do 23.12 obejmuje okres po zniknięciu wsparcia.",
-   "Flaga „zarząd kupił” to prawdopodobnie darowizna prezesa (0 zł), a bez stopu przy zmienności 4,1%, C/Z ~25 po +88% i słabym sezonie ryzyko rośnie."
+   "Wystrzału 15.12 nie tłumaczy żaden znaleziony komunikat, a skup po 120 zł mógł podpierać kurs – wsparcie znika po rozliczeniu 18.12.",
+   "Asymetria: cel +2%, a stop 105,15 zł to −8,7% od 115,17 i −6,5% od 112,43 zł; reguła notuje rzadkie straty do −30%.",
+   "Połowa listopada–grudnia jest historycznie słaba (śr. −1,2%, na plus w 4 z 12 lat), a 16.12 rynek był na przecenie."
   ],
-  "ryzyko": "Kurs może opierać się na skupie po 120 zł, który wygasa 15–18.12; potem wsparcie znika przy słabej przewadze reguły (na żywo +0,14%), bez stopu i przy C/Z ~25. Sygnał unieważnia odwołanie skupu albo otwarcie 10.12 powyżej 110,09 zł. Mała pozycja, limit 112,27 zł od razu; flagę „zarząd kupił” pominąć (darowizna).",
+  "ryzyko": "Największe ryzyko to wystrzał 15.12 bez znalezionego komunikatu, wsparty skupem po 120 zł, który kończy się 18.12 – potem popyt może zniknąć. Sygnał unieważnia zejście do stopu 105,15 zł albo raport okresowy przed 05.01. Sprawdzić, czy TP 117,47 zł zrealizował się 16.12; połówki pozycji, stop 105,15 zł, bez dokładania.",
   "zrodla": [
    {
-    "t": "Comp z 17,21 mln zł zysku netto w III kw. 2026 (StockWatch)",
-    "u": "https://www.stockwatch.pl/wiadomosci/comp-wyniki-iii-kwartal-2026-zysk-netto,akcje,385704"
+    "t": "Comp uzupełnia tegoroczny transfer środków do akcjonariuszy (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/a/176223,comp-uzupelnia-tegoroczny-transfer-srodkow-do-akcjonariuszy"
    },
    {
-    "t": "Zaproszenie do składania ofert sprzedaży akcji Comp (Trigon DM)",
-    "u": "https://www.trigon.pl/dom-maklerski/wezwania-i-zaproszenia/zaproszenie-do-skladania-ofert-sprzedazy-akcji-comp-s-a"
+    "t": "Comp – wiadomości (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/wiadomosci/CMP"
    },
    {
-    "t": "CMP – zawiadomienie o transakcjach osoby zarządczej (money.pl)",
-    "u": "https://www.money.pl/gielda/komunikaty/7357998125376577.html"
+    "t": "COMP – raport kwartalny skonsolidowany 3/2026 (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/a/171306,comp-sa-raport-okresowy-kwartalny-skonsolidowany-3-2026-qsr"
+   },
+   {
+    "t": "Comp ma umowę w ramach SAFE na ponad ćwierć miliarda (Parkiet)",
+    "u": "https://www.parkiet.com/technologie/art44493831-comp-ma-umowe-w-ramach-safe-na-ponad-cwierc-miliarda-kurs-wystrzelil"
    }
   ]
  },
@@ -583,6 +587,41 @@
    {
     "t": "PXM – notowania (Strefa Inwestorów)",
     "u": "https://strefainwestorow.pl/notowania/spolki/PLMSTSD00019/wykres"
+   }
+  ]
+ },
+ "VOX": {
+  "data": "2026-12-16",
+  "regula": "📉 5 spadków z rzędu w trendzie",
+  "werdykt": "bez zastrzeżeń",
+  "analityk": "Pięciu spadkowych sesji nie wyjaśnia żaden komunikat – w grudniu brak ESPI/EBI, a 14.12 DM BOŚ wpisał Voxel na listę „Top Picks 2027” (wcześniej „kupuj”, cel 184,1 zł z 29.11; Trigon 180 zł). 26.11 kurs +8,3% po wynikach III kw. powyżej konsensusu: przychody 155,5 mln zł (+8,7% r/r), zysk netto 36,1 mln zł (+30,9%; 9M +37,9%), C/Z ok. 12. W oknie 17–25.12 brak raportu okresowego, WZA i dywidendy (2,50 zł wypłacone 04.12). Ryzyka: niska płynność (16.12 ok. 6,5 tys. akcji) i cięcia NFZ – od 04.2026 nadwykonania TK/MR płatne w 50%, a refundacja to ok. 80% sprzedaży.",
+  "byk": [
+   "Reguła „5 spadków nad SMA100” przez 14 lat dawała średnio +1,1% na transakcję przy 65% zyskownych i 13 z 14 lat na plus.",
+   "VOX spełnia warunki czysto: kurs 4,4% nad SMA100, brak ostrzeżeń skanera, rynek nad SMA200, a sygnały na spółce dawały średnio +3,2% z 7.",
+   "Spadki nie wynikają ze złych wiadomości: brak ESPI w grudniu, zysk III kw. +30,9% r/r i powyżej konsensusu, 14.12 „Top Picks 2027” DM BOŚ."
+  ],
+  "niedzwiedz": [
+   "Okno 17–25.12 wypada w historycznie słabym sezonie (śr. −1,2%, na plus w 4 z 12 lat), a 16.12 rynek tracił (ETF WIG20TR −1,3%).",
+   "Odległość od szczytu 52 tyg. nieznana; po skoku +8,3% 26.11 kurs może być blisko szczytu, gdzie reguła daje tylko +0,7%/+1,0%.",
+   "Stop 140 zł to −6% (dwie dzienne zmienności) przy średnim zysku ok. 1% (TOP 5 na żywo +0,60%), a obrót 6,5 tys. akcji grozi poślizgiem."
+  ],
+  "ryzyko": "Największe ryzyko to niska płynność (16.12 ok. 6,5 tys. akcji) grożąca poślizgiem, plus słaby sezon grudniowy. Sygnał słabnie po zamknięciu poniżej SMA100 (ok. 142,7 zł), unieważnia go zejście do stopu 140 zł. Wejście z limitem do 150,49 zł, mała pozycja; wyjście najpóźniej 23.12, bo 24–25.12 GPW nie handluje.",
+  "zrodla": [
+   {
+    "t": "Wyniki Voxel w III kw. 2026 roku vs. konsensus PAP (Strefa Inwestorów)",
+    "u": "https://strefainwestorow.pl/wiadomosci/20261125/wyniki-voxel-w-iii-kw-2026-roku-vs-konsensus-pap-tabela"
+   },
+   {
+    "t": "Voxel – raport kwartalny skonsolidowany 3/2026 (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/a/172725,voxel-sa-raport-okresowy-kwartalny-skonsolidowany-3-2026-qsr"
+   },
+   {
+    "t": "Rekomendacje Voxel (money.pl)",
+    "u": "https://www.money.pl/gielda/rekomendacje/?isin=plvoxel00014"
+   },
+   {
+    "t": "Cięcia NFZ boleśnie uderzą w wyniki spółek, najmocniej odczuje to Voxel (Parkiet)",
+    "u": "https://www.parkiet.com/medycyna-i-zdrowie/art44426831-ciecia-nfz-bolesnie-uderza-w-wyniki-spolek-najmocniej-odczuje-to-voxel"
    }
   ]
  }
