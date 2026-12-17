@@ -139,76 +139,6 @@
    }
   ]
  },
- "NTT": {
-  "data": "2026-12-03",
-  "regula": "📉 Mocne cofnięcie",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Spadek o ok. 40% wywołał raport za III kw. z 27.11: EBIT kwartału 7,04 mln zł (rok wcześniej ok. 10,5 mln), zysk netto 2,0 mln (ok. 7,3 mln); 30.11 kurs spadł o blisko 30%, zarząd wini drożejące komponenty i podtrzymuje plan roczny. Wcześniej rajd >160% od początku roku (koniunktura na pamięci), zakres 52 tyg. 8,59–43,50 zł. Po 9M przychody 961,5 mln zł (+19%), zysk netto 23,1 mln (+53%), C/Z ok. 7,3, kapitalizacja ok. 285 mln zł. Do 17.12 brak raportu, WZA i emisji; free float ok. 31,5%, mała płynność, brak rekomendacji.",
-  "byk": [
-   "Reguła w 14 latach dała 85%/82% zyskownych (trening/test), 13 z 14 lat na plus, wobec 64% i −0,4% przy losowym wejściu – przewaga realna, choć skromna (+1,1%/+0,5%).",
-   "Sygnał jest skrajny: −40,1% w 5 sesji, RSI2=5, kurs nad SMA200 i ok. 53% pod szczytem 52 tyg. – spełnia warunek, przy którym cofnięcia RSI2 działają lepiej.",
-   "Fundamenty nie uzasadniają paniki: 9M zysk netto +53% r/r, C/Z ok. 7,3, C/WK 1,1, zarząd podtrzymuje plan roczny, a do 17.12 brak raportów i emisji."
-  ],
-  "niedzwiedz": [
-   "Spadek o 40,1% to reakcja na słaby III kwartał (EBIT 7,04 wobec ok. 10,5 mln zł, zysk netto 2,0 wobec 7,3 mln), a nie panika bez przyczyny.",
-   "Plan nie ma stopu, a dzienna zmienność wynosi 16% przy małej płynności: 5% transakcji reguły traci ponad 10%, a na żywo BMC stracił 41% po 10 sesjach.",
-   "Okno 04–17.12 wypada w sezonowo słabym okresie (średnio −1,2%, na plus w 4 z 12 lat), a RSI2 rynku 91 oznacza wykupienie szerokiego rynku."
-  ],
-  "ryzyko": "Spadek ma konkretną przyczynę (słaby III kw., 27.11), a reguła nie ma stopu przy zmienności 16% dziennie i małej płynności. Sygnał słabnie, gdy kurs zejdzie pod dołek sesji 3.12 (20,00 zł) albo otworzy się z luką ponad 20,81 zł. Ograniczenie: ½ pozycji, kupno nie drożej niż 20,81 zł, bez dokupowania.",
-  "zrodla": [
-   {
-    "t": "NTT System zarobił w trzecim kwartale mniej niż przed rokiem. Notowania mocno w dół",
-    "u": "https://www.parkiet.com/technologie/art45564701-ntt-system-zarobil-mniej-niz-przed-rokiem-notowania-mocno-spadaja"
-   },
-   {
-    "t": "Rachunek zysków i strat NTT – BiznesRadar",
-    "u": "https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/NTT,C,3"
-   },
-   {
-    "t": "NTT System – notowania i wskaźniki – StockWatch",
-    "u": "https://www.stockwatch.pl/gpw/nttsystem,notowania,wskazniki.aspx"
-   },
-   {
-    "t": "NTT System SA – dywidendy – Strefa Inwestorów",
-    "u": "https://strefainwestorow.pl/notowania/spolki/PLNTSYS00013/dywidendy"
-   }
-  ]
- },
- "DNP": {
-  "data": "2026-12-03",
-  "regula": "📉 5 spadków",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Brak ESPI/EBI z ostatnich 3 tygodni; wg Biznesradaru (za „Pulsem Biznesu”) kurs spadał po ostrzeżeniu analityka BNP, którego treści nie znaleziono. III kw. (5.11): przychody 9,71 mld zł (+10,8% r/r), zysk netto 483 mln (+0,2%, minimalnie pod konsensusem), LFL tylko +0,1%, marża EBITDA 9M 7,3% wobec 7,8% – zarząd wskazuje deflację żywności i promocje. C/Z ok. 22,4, Biernacki 51%, brak transakcji insiderów i ABB. Do 14.12 brak raportu, WZA i dywidendy; ostatnie komunikaty operacyjne (kasy samoobsługowe, umowa z Energą) neutralne.",
-  "byk": [
-   "Reguła ma solidną historię: na 14 latach 65% transakcji zyskownych, średnio +1,1% (trening) i +1,0% (test), a 13 z 14 lat na plus.",
-   "Sygnał spełnia warunki reguły: pięć spadkowych zamknięć z rzędu przy kursie 1,5% nad SMA100, rynek nad SMA200, a trzy wcześniejsze sygnały na DNP dały średnio +1,5%.",
-   "Spadek wywołała opinia analityka, nie twarde fakty: brak ESPI, ABB, sprzedaży Biernackiego i regulacji, a przychody w III kw. wzrosły o 10,8% r/r."
-  ],
-  "niedzwiedz": [
-   "Rynek jest wykupiony (RSI2 91), a okno do 14.12 przypada na sezonowo słaby okres: od połowy listopada do połowy grudnia średnio −1,2%, plus tylko 4 z 12 lat.",
-   "Spadki mogą mieć tło fundamentalne, a nie być szumem: ostrzeżenie BNP o nieznanej treści, LFL +0,1% i marża EBITDA 9M 7,3% wobec 7,8% rok wcześniej.",
-   "Przewaga jest cienka: średnio +1,1–1,5% na transakcję przy dziennej zmienności 2,9%, a historia DNP to tylko 3 sygnały, więc statystycznie niewiele znaczy."
-  ],
-  "ryzyko": "Największe ryzyko to nieznana treść ostrzeżenia BNP – spadek może mieć tło fundamentalne (LFL +0,1%, kurczące się marże) przy wykupionym rynku (RSI2 91) w słabym sezonie. Sygnał unieważnia zamknięcie poniżej 33,72 zł albo otwarcie 04.12 powyżej 36,16 zł. W ramach reguły: nie gonić kursu, trzymać stop awaryjny i wyjść najpóźniej 14.12.",
-  "zrodla": [
-   {
-    "t": "Dino pokazało wyniki za III kw.",
-    "u": "https://xyz.pl/dzieje-sie/dino-pokazalo-wyniki-za-iii-kw-symboliczne-zmiany-wzgledem-2025-roku-4672"
-   },
-   {
-    "t": "Wiadomości DNP – BiznesRadar",
-    "u": "https://www.biznesradar.pl/wiadomosci/DNP"
-   },
-   {
-    "t": "Dino Polska Q3 2026 earnings summary – Quartr",
-    "u": "https://quartr.com/events/dino-polska-sa-dnp-q3-2026_FkQ4BjYH"
-   },
-   {
-    "t": "Akcjonariat Dino – Strefa Inwestorów",
-    "u": "https://strefainwestorow.pl/notowania/spolki/PLDINPL00011/akcjonariat?page=1"
-   }
-  ]
- },
  "CRQ": {
   "data": "2026-12-04",
   "regula": "🚀 Wejście na korekcie po wystrzale",
@@ -622,6 +552,41 @@
    {
     "t": "Cięcia NFZ boleśnie uderzą w wyniki spółek, najmocniej odczuje to Voxel (Parkiet)",
     "u": "https://www.parkiet.com/medycyna-i-zdrowie/art44426831-ciecia-nfz-bolesnie-uderza-w-wyniki-spolek-najmocniej-odczuje-to-voxel"
+   }
+  ]
+ },
+ "KGN": {
+  "data": "2026-12-17",
+  "regula": "wybicie",
+  "werdykt": "z zastrzeżeniami",
+  "analityk": "Ruchu na nowy roczny szczyt nie wyjaśnia żaden znaleziony komunikat o wynikach, skupie, wezwaniu czy rekomendacji; w tle seria ESPI o NWZ 16.12 zwołanym na wniosek PGE EC (zmiany w RN, zmiana statutu – treści uchwał nie ustalono), a kolejne NWZ zwołano na 05.01.2027 (porządek nieznany). W oknie trzymania nie znaleziono raportu okresowego; dywidendy za 2025 nie wypłacono mimo zysku 384,4 mln zł. 9M 2026: przychody 1 995,7 mln zł (+13,5%), zysk netto 173,0 mln zł (+28,5%), ale słaby III kw.; C/Z ok. 5,4, C/WK ok. 0,61. PGE ma 58,07%, free float 28,84%; ryzyka: niska płynność, konflikt PGE z mniejszością (pozwy z sierpnia), 1,31 mld zł należności z cash poolingu PGE.",
+  "byk": [
+   "Reguła ma udokumentowaną przewagę: wybicie na szczyt 52 tyg. z wolumenem ≥1,5× dawało średnio +2,3% w 20 sesji, przewagę +1,9 pkt i działało 14/14 lat.",
+   "Wybicie jest wyraźne i potwierdzone: kurs 4,2% nad poprzednim szczytem 109,40 zł, wolumen 1,7× mediany, rynek nad SMA200, a skaner nie zgłosił żadnych ostrzeżeń.",
+   "Wsparciem jest sezonowość i wycena: okres 27.12–15.01 dawał średnio +3,5% (10/13 lat), a C/Z ok. 5,4 i C/WK 0,61 przy zysku netto za 9M +28,5%."
+  ],
+  "niedzwiedz": [
+   "Stop na 103,21 zł to 9,5% poniżej zamknięcia 114 zł (do ~11% od 116,28 zł), a oczekiwany zysk to tylko +1,2–2,3%; 12% transakcji reguły traci ponad 10%.",
+   "Na żywo reguła słabnie: 21 zamkniętych wybić, 43% zyskownych, śr. +0,96%; historia KGN (+1,2% z 15) bez jednego wybicia +18,9% daje około zera.",
+   "RSI2 spółki 93 i rynku 88 wskazują na wykupienie, płynność jest niska (17 335 akcji), a NWZ 05.01 o nieznanym porządku, w trakcie konfliktu PGE z mniejszością, wypada w oknie."
+  ],
+  "ryzyko": "Największe ryzyko: NWZ 05.01.2027 w oknie trzymania, o nieznanym porządku, w trakcie konfliktu PGE z mniejszością, plus nieznana treść uchwał z 16.12 i niska płynność. Sygnał unieważnia zamknięcie poniżej 109,40 zł (nieudane wybicie) lub 103,21 zł albo ogłoszenie przymusowego wykupu/delistingu. Nie wchodzić powyżej 116,28 zł, pozycję liczyć na stratę ~11%, sprawdzić porządek NWZ.",
+  "zrodla": [
+   {
+    "t": "Kogeneracja – komunikaty (Stockwatch)",
+    "u": "https://www.stockwatch.pl/gpw/kogenera,komunikaty,dywidendy.aspx"
+   },
+   {
+    "t": "Kogeneracja – raport QSr 3/2026 (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/a/172035,kogeneracja-sa-raport-okresowy-kwartalny-skonsolidowany-3-2026-qsr"
+   },
+   {
+    "t": "SII: Kogeneracja po wynikach 2Q 2026 – 1,3 mld należności i zero dywidendy",
+    "u": "https://www.sii.org.pl/19331/analizy/analizy-i-komentarze/kogeneracja-sa-po-wynikach-2q-2026-1-3-mld-naleznosci-i-zero-dywidendy-analiza-wideo.html"
+   },
+   {
+    "t": "Kogeneracja – wyniki finansowe (Strefa Inwestorów)",
+    "u": "https://strefainwestorow.pl/notowania/spolki/PLKGNRC00015/wyniki-finansowe"
    }
   ]
  }
