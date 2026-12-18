@@ -139,41 +139,6 @@
    }
   ]
  },
- "CRQ": {
-  "data": "2026-12-04",
-  "regula": "🚀 Wejście na korekcie po wystrzale",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Creotech Quantum (technologie kwantowe/QKD, spin-off Creotech Instruments, na GPW od 17.04.2026) wzrósł 03.12 o 30% (164,00 → 213,20 zł, obrót ok. 26–33,5 mln zł) po umowie o współpracy z maltańską Merqury Cybersecurity bez podanej wartości; tego dnia NSA/CISA wydały oświadczenie o kryptografii postkwantowej, a ESPI 41/2026 (dofinansowanie PARP) nie zostało sprawdzone. Przyczyny listopadowego spadku do minimum 52 tyg. 135,50 zł (25.11) nie znaleziono. Raport za III kw. opublikowano 30.11: przychody 2,94 mln zł, strata 2,65 mln zł; kapitalizacja ok. 641 mln zł, C/WK 7,85, przychody nieregularne, zależne od grantów. Do 24.12 nie znaleziono raportu, dywidendy ani WZA; TFI PZU ma 12%, free float 68%, emisja w maju po 232 zł.",
-  "byk": [
-   "Reguła ma 14 lat historii: wystrzał +8% przy wolumenie ≥2,5× daje ok. 90% zyskownych zagrań, a CRQ to wystrzał +30% przy 8× wolumenie.",
-   "Limity są na zniżce, bez gonienia kursu: 38,2% (194,41 zł) wypełnia się w 74% i daje 84–85% zyskownych, a 61,8% w 59% i daje 86–87%.",
-   "Wystrzał miał realny katalizator: umowa QKD z Merqury, obrót 26–33,5 mln zł i oświadczenie NSA/CISA o kryptografii postkwantowej, a odbicie startowało od dołka 52 tyg."
-  ],
-  "niedzwiedz": [
-   "Asymetria ryzyka: zysk +2% wobec stopu 154,56 zł (−20,5% od 194,41; −15,4% od 182,79) przy zmienności dziennej 9,4%; reguła notuje rzadkie straty do −30%.",
-   "CRQ jest pod SMA200, Stoch RSI 1D 92 w strefie realizacji, a sygnały na spółce dały średnio tylko +0,7% z 9; listopadowa panika zamknięta −3,5%.",
-   "Tło rynkowe przeciw: RSI2 rynku 94 (wykupienie), a od połowy listopada do połowy grudnia rynek średnio tracił 1,2%, rosnąc tylko w 4 z 12 lat."
-  ],
-  "ryzyko": "Największe ryzyko to oddanie całego wystrzału: umowa z Merqury nie ma podanej wartości przy kapitalizacji 641 mln zł, a przyczyny listopadowego spadku nie wyjaśniono. Ostrzeżeniem jest zamknięcie poniżej 164,00 zł (start skoku), a sygnał unieważnia stop 154,56 zł. Ryzyko ograniczają tylko limity 194,41 i 182,79 zł po ½ pozycji, bez dokupowania i z wyjściem po 10 sesjach.",
-  "zrodla": [
-   {
-    "t": "Technologia kwantowa rozpala wyobraźnię – Creotech Quantum królem sesji (Parkiet)",
-    "u": "https://www.parkiet.com/technologie/art45583281-technologia-kwantowa-rozpala-wyobraznie-creotech-quantum-krolem-sesji"
-   },
-   {
-    "t": "Creotech Quantum – profil i komunikaty (Parkiet)",
-    "u": "https://www.parkiet.com/firmy/445361-creotech-quantum"
-   },
-   {
-    "t": "Creotech Quantum – dane finansowe (Stockwatch)",
-    "u": "https://www.stockwatch.pl/gpw/crquantum,notowania,dane-finansowe.aspx"
-   },
-   {
-    "t": "Creotech Quantum – wiadomości (Bankier)",
-    "u": "https://www.bankier.pl/gielda/notowania/akcje/CRQUANTUM/wiadomosci"
-   }
-  ]
- },
  "BDX": {
   "data": "2026-12-08",
   "regula": "📉 Mocne cofnięcie",
@@ -206,37 +171,37 @@
   ]
  },
  "CBF": {
-  "data": "2026-12-09",
+  "data": "2026-12-18",
   "regula": "📈 Wybicie na nowy szczyt",
   "werdykt": "z zastrzeżeniami",
-  "analityk": "Wybicia 09.12 (225,40 zł, +3,1%) nie tłumaczy żaden znaleziony ESPI ani rekomendacja; treści komunikatu z 08.12 nie ustalono. Tłem są wyniki III kw. powyżej konsensusu: przychody 280,4 mln zł (+30% r/r), skoryg. EBITDA 98,4 mln (+30%), zysk netto 24,9 mln (+86%); zarząd liczy na najmocniejszy IV kw. i rozmawia o 2–3 przejęciach (bez ogłoszeń w 2026). Fundacja prezesa kupiła akcje 30.11 (raport 37/2026, wielkości nie znaleziono), ale 25.11 ustanowiła zastawy na ok. 622 tys. akcji. Raport okresowy prawdopodobnie poza oknem; C/Z ok. 27, EV/EBITDA ok. 15.",
+  "analityk": "Od 09.12 nie znaleziono ESPI o przejęciu ani nowych rekomendacji; fundacja prezesa złożyła kolejne raporty MAR 38/2026 (~11.12) i 39/2026 (17.12) – typu, wolumenu i ceny nie ustalono (37/2026: zakup 30.11 po ~214 zł). 15.12 prezes w Parkiecie mówił o przejęciach do 1,2 mld zł i największej transakcji w historii (>500 mln zł, cel nieujawniony); 17.12 spółka wymieniona w Erste „Top Picks 2027”. III kw.: przychody +30%, skoryg. EBITDA +30%, zysk netto ok. +85%; C/Z wysokie (BiznesRadar 69,8), C/WK 5,1. Daty raportu za IV kw. nie znaleziono (roczny za 2025: 18.03 – w oknie mało prawdopodobny); ryzyka: zastawy fundacji na ~622 tys. akcji, finansowanie przejęcia długiem lub emisją.",
   "byk": [
-   "Reguła wybicia na szczyt 52 tyg. z wolumenem ≥1,5× działała 14/14 lat (+1,6%/+1,2% w 10 sesjach), a CBF wybił do 225,40 zł przy wolumenie 2,1× mediany.",
-   "Wybicie ma oparcie w wynikach III kw. powyżej konsensusu: przychody +30% r/r, skoryg. EBITDA +30%, zysk netto +86%; zarząd oczekuje sezonowo najmocniejszego IV kwartału.",
-   "Fundacja rodzinna prezesa kupiła akcje 30.11 (raport 37/2026), a raport okresowy prawdopodobnie wypadnie poza oknem trzymania."
+   "Okno trzymania (21.12–~05.01, do 20 sesji) obejmuje historycznie mocny okres 27.12–15.01: średnio +3,5%, na plusie w 10 z 13 lat.",
+   "Wybicie ponad szczyt 248 zł na wolumenie 3,2× mediany, nad SMA200 – reguła (14 lat) daje śr. +1,2–1,6% w 10 sesji i +2,3% w 20.",
+   "Skaner sygnalizuje zakup zarządu (reguła Insiderzy: +1% vs rynek w 10 dni), fundacja prezesa kupowała 30.11 po ~214 zł, a 15.12 prezes zapowiedział największe przejęcie."
   ],
   "niedzwiedz": [
-   "Nie znaleziono ESPI/EBI ani rekomendacji z 08–09.12, która tłumaczyłaby wybicie, a treść komunikatu z 08.12 jest nieznana – źródło ruchu pozostaje niejasne.",
-   "Okno 10.12–23.12 przypada na historycznie słaby sezon (średnio −1,2%, na plus w 4 z 12 lat), a wcześniejsze sygnały CBF dawały średnio −0,3% z 12 prób.",
-   "Reguła wygrywa tylko w ~52% transakcji, 12% traci ponad 10%; stop 211,57 zł to ok. 6–8% pod wejściem, przy C/Z 27 i zastawach na akcjach fundacji prezesa."
+   "Historia reguły na CBF to średnio −0,3% z 12 sygnałów, a ogólna przewaga (+1,2–1,6%, ~52% trafień) jest mała wobec stopu −6,2% i zmienności 3,1% dziennie.",
+   "Wybicie jest tylko 0,6% nad szczytem 248 zł, przy RSI2 rynku 92 i słabym sezonie połowy grudnia (śr. −1,2%, na plus 4/12 lat) – ryzyko fałszywego wybicia.",
+   "Sygnał insiderski niepotwierdzony: typ i cena raportów MAR 38–39 nieznane, fundacja ma zastawy na ~622 tys. akcji, a przejęcie >500 mln zł może oznaczać emisję lub dług."
   ],
-  "ryzyko": "Największe ryzyko to fałszywe wybicie o niejasnym źródle, przy zastawach na akcjach prezesa i słabym sezonie. Sygnał unieważnia zamknięcie poniżej 219,60 zł (powrót pod stary szczyt), otwarcie 10.12 powyżej 229,91 zł albo ESPI o dużym przejęciu lub szacunkach 2026 przed 23.12. Trzymać się stopu kroczącego (dziś 211,57 zł) i zwykłej wielkości pozycji.",
+  "ryzyko": "Główne ryzyko to fałszywe wybicie (tylko 0,6% nad szczytem, RSI2 rynku 92) i ogłoszenie przejęcia za >500 mln zł finansowanego emisją. Sygnał unieważnia zamknięcie poniżej 234,20 zł albo ESPI o emisji lub sprzedaży w MAR 38–39. Przed otwarciem 21.12 sprawdzić MAR 38–39, nie kupować powyżej 254,59 zł, stop kroczący bez TP.",
   "zrodla": [
    {
-    "t": "cyber_Folks – zysk netto III kw. 2026 (StockWatch)",
-    "u": "https://www.stockwatch.pl/wiadomosci/cyber-folks-wyniki-iii-kwartal-2026-skorygowana-ebitda,akcje,385280"
+    "t": "Notowania CYBER_FOLKS (CBF) – BiznesRadar",
+    "u": "https://www.biznesradar.pl/notowania/CBF"
    },
    {
-    "t": "Zysk cyber_Folks prawie się podwoił… cele ESOP (Strefa Inwestorów)",
-    "u": "https://strefainwestorow.pl/spolki/cyber-folks-wyniki-iii-kwartal-2026-esop"
+    "t": "Raporty – cyber_Folks Investors",
+    "u": "https://investors.cyberfolks.pl/raporty/"
    },
    {
-    "t": "CYBER_FOLKS (37/2026) transakcje art. 19 MAR (BiznesRadar)",
-    "u": "https://www.biznesradar.pl/a/176136,cyber-folks-sa-37-2026-powiadomienie-o-transakcjach-w-trybie-art-19-mar"
+    "t": "cyber_Folks pozyskał 521 mln zł na rekordowe przejęcie (XYZ)",
+    "u": "https://xyz.pl/cyber_folks-pozyskal-521-mln-zl-na-rekordowe-przejecie-chce-przelamac-amerykanska-dominacje-w-technologii/"
    },
    {
-    "t": "CYBER_FOLKS (36/2026) zastawy – art. 19 MAR (BiznesRadar)",
-    "u": "https://www.biznesradar.pl/a/172761,cyber-folks-sa-36-2026-powiadomienie-o-transakcjach-w-trybie-art-19-mar"
+    "t": "cyber_Folks kończy połączenie z Shoperem (Strefa Inwestorów)",
+    "u": "https://strefainwestorow.pl/analizy/cyber-folks-shoper-polaczenie"
    }
   ]
  },
@@ -311,37 +276,37 @@
   ]
  },
  "ICE": {
-  "data": "2026-12-10",
-  "regula": "🔥 Panika",
+  "data": "2026-12-18",
+  "regula": "🚀 Wejście na korekcie po wystrzale",
   "werdykt": "z zastrzeżeniami",
-  "analityk": "Uwaga: ICE to Medinice SA (medtech – wyroby do kardiologii i kardiochirurgii, m.in. CoolCryo z zgodą FDA 510(k) z lutego 2026), a nie spółka IT. Spadku −16% w 5 sesji (9.12 −7,0%) nie tłumaczy żaden znaleziony ESPI/EBI – ostatnie to raport za III kw. (6.11) i patenty; otwarty pozostaje wątek „finalnej fazy negocjacji” z partnerem z regionu DACH (RB 41/2026 z 30.09). Spółka nie ma przychodów, strata netto III kw. −3,64 mln zł (rok wcześniej −0,93 mln), gotówka z emisji serii O 58,25 mln zł; DM INC (17.09) KUPUJ z ceną 85,30 zł. Brak raportu okresowego, dywidendy i WZA w oknie 11–24.12.",
+  "analityk": "Wystrzału 11.12 (+18,5%), który odrobił spadek −16% z 5 wcześniejszych sesji, nie wyjaśnia żaden komunikat ani rekomendacja; umowy z partnerem z DACH (negocjacje od 30.09) wciąż brak. Jedyny ESPI to RB 45/2026 (14.12) o połączeniu z pustą spółką zależną Medinice B+R – bez emisji i WZA, drugie zawiadomienie 29.12. Raportu okresowego, WZA, emisji ani dywidendy w oknie nie znaleziono. Spółka bez przychodów (strata III kw. −3,64 mln zł), gotówka ok. 58 mln zł; akcjonariat: fundacja prezesa 15,1%, TFI PZU 12,5%, NN PTE 11,2%.",
   "byk": [
-   "Rynek jest w czwartym epizodzie paniki od 18.11 (RSI2 = 6) i stoi nad SMA200, a reguła 🔥 na żywo dała 87% zyskownych z 39 transakcji.",
-   "ICE spadło o 16,1% w 5 sesji bez nowego ESPI/EBI i bez raportu w oknie 11–24.12, a historia 20 sygnałów na spółce daje średnio +4,8%.",
-   "Gotówka z emisji (58,25 mln zł), zgoda FDA dla CoolCryo i cel DM INC 85,30 zł wskazują, że wyprzedaż nie wynika ze znanych złych informacji."
+   "Reguła ma 14-letnią historię: ok. 90% transakcji zyskownych, średnio +1,5%, a na ICE 20 sygnałów dało średnio +4,8%.",
+   "Płytsza transza z 51,71 zł jest już nad celem 52,75 zł (kurs 55,10), a druga kupi dopiero po spadku ~9,8% do 49,69 zł – 61,8% korekty wystrzału.",
+   "Okno zlecenia do ~01.01 i 10-sesyjne wyjście nachodzą na historycznie mocny okres 27.12–15.01 (śr. +3,5%, 10/13 lat), a 58 mln zł gotówki ogranicza ryzyko emisji."
   ],
   "niedzwiedz": [
-   "Przyczyny spadku o 16,1% w 5 sesji nie znaleziono, a reguła paniki nie ma stopu – w teście 14-letnim 7% transakcji traciło ponad 10%.",
-   "Spółka bez przychodów pogłębia stratę (III kw.: −3,64 mln zł vs −0,93 mln zł r/r), a straty paniki skupiają się w spółkach o słabych fundamentach.",
-   "Niesfinalizowane od 30.09 negocjacje z partnerem z DACH to binarne ryzyko w oknie 11–24.12, a sezon połowy listopada–grudnia był na plus tylko w 4 z 12 lat."
+   "Asymetria: cel to tylko +2% (49,69→50,68 zł), a stop 44,34 zł leży 10,8% niżej; przy zmienności 7,5% dziennie co dziesiąta transakcja traci ponad 10%.",
+   "Wystrzał 11.12 nie ma przyczyny: brak komunikatu, umowy DACH i rekomendacji, a jedyny ESPI to techniczne połączenie z pustą spółką zależną, więc korekta może pójść głębiej.",
+   "Głębszy limit wymaga spadku o ~10% w ok. 6 sesjach do 01.01; przy wykupionym rynku (RSI2 92) wypełnienie oznaczałoby raczej łapanie spadającego noża w spółce bez przychodów."
   ],
-  "ryzyko": "Spadek o 16% jest niewyjaśniony w spółce bez przychodów i z rosnącą stratą – takie spółki odpowiadają za straty paniki. Sygnał unieważnia ESPI o fiasku negocjacji z partnerem z DACH lub o nowej emisji albo zamknięcie poniżej 41,76 zł (−10%). Tylko ½ pozycji (jak w planie), bez uśredniania, wyjście najpóźniej 24.12.",
+  "ryzyko": "Największe ryzyko to wystrzał 11.12 bez znalezionej przyczyny – korekta może zejść poniżej 49,69 zł i głębsza transza łapie spadający nóż. Sygnał unieważnia zamknięcie poniżej 44,34 zł albo ESPI o zerwaniu negocjacji DACH lub emisji. Tylko ½ pozycji, sztywny stop 44,34 zł, bez dokładania poza limitem 49,69 zł.",
   "zrodla": [
    {
-    "t": "Wiadomości MEDINICE (ICE) – BiznesRadar",
-    "u": "https://www.biznesradar.pl/wiadomosci/ICE"
+    "t": "Zaskakująco wysoki wzrost kursu Medinice – notowania GPW 11.12.2026 (XYZ)",
+    "u": "https://xyz.pl/orlen-najslabsza-spolka-w-wig20-zaskakujaco-wysoki-wzrost-kursu-medinice-notowania-gpw-11-grudnia-2026-r/"
    },
    {
-    "t": "MEDINICE SA – harmonogram raportów okresowych 2026 – PAP Biznes",
-    "u": "https://biznes.pap.pl/wiadomosci/firmy/medinice-sa-32026-harmonogram-publikacji-raportow-okresowych-w-roku-2026"
+    "t": "MEDINICE SA (45/2026) Pierwsze zawiadomienie o zamiarze połączenia (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/a/177783,medinice-sa-45-2026-pierwsze-zawiadomienie-o-zamiarze-polaczenia"
    },
    {
-    "t": "Rachunek zysków i strat kwartalnie MEDINICE – BiznesRadar",
-    "u": "https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/ICE,Q"
+    "t": "Akcjonariat spółki Medinice SA (StockWatch)",
+    "u": "https://www.stockwatch.pl/gpw/medinice,akcjonariat,dywidendy.aspx"
    },
    {
-    "t": "DM INC wydał rekomendację Kupuj dla Medinice – Strefa Inwestorów",
-    "u": "https://strefainwestorow.pl/wiadomosci/20260917/dm-inc-wydal-rekomendacje-kupuj-dla-medinice"
+    "t": "Medinice – harmonogram raportów okresowych 2026 (Bankier)",
+    "u": "https://www.bankier.pl/wiadomosc/MEDINICE-S-A-Harmonogram-publikacji-raportow-okresowych-w-roku-2026-9071974.html"
    }
   ]
  },
