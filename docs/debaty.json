@@ -554,5 +554,75 @@
     "u": "https://strefainwestorow.pl/notowania/spolki/PLKGNRC00015/wyniki-finansowe"
    }
   ]
+ },
+ "WAS": {
+  "data": "2026-12-21",
+  "regula": "wystrzał",
+  "werdykt": "z zastrzeżeniami",
+  "analityk": "Wystrzał 17.12 (+16%, ponad +40% w 4 sesje) wywołało włączenie Wasko do sWIG80 w nadzwyczajnej korekcie po sesji 18.12 – bez ESPI/EBI z 14–18.12; 21.12 kurs −6,3%. Mocne wyniki III kw.: przychody 213,6 mln zł (+83% r/r), zysk netto 27,5 mln zł (rok wcześniej 8,6), C/Z ok. 12,5; w IV kw. kontrakty publiczne >40 mln zł netto. Raportu okresowego, NWZ ani emisji w oknie nie znaleziono (raport za IV kw. zwykle przełom lutego/marca – niepotwierdzone). Free float ok. 18% (rodzina Wajdów ok. 82%), kurs od początku 2026 wzrósł z ok. 2 zł; transakcji MAR nie udało się sprawdzić.",
+  "byk": [
+   "Reguła w 14 latach dała ~90% zyskownych zagrań (śr. +1,5%), a limit 12,05 zł (38,2%) wypełnia się w 74% przypadków z 84–85% skutecznością.",
+   "Plan omija gonienie (dające −1 do −3%): kurs jest 5% nad pierwszym limitem, a 21.12 spadł już o 6,3%, więc korekta do limitów realnie trwa.",
+   "Rynek nad SMA200, zlecenie do ~07.01 obejmuje historycznie mocny okres 27.12–15.01 (śr. +3,5%, 10/13 lat), a zysk netto III kw. wzrósł z 8,6 do 27,5 mln zł."
+  ],
+  "niedzwiedz": [
+   "Katalizatorem było jednorazowe włączenie do sWIG80 po sesji 18.12, a 21.12 kurs spadł o 6,3% bez nowych ESPI, więc popyt indeksowy mógł już minąć.",
+   "Asymetria: cel tylko +2%, a stop 10,50 zł to −12,9% od 12,05 i −9,9% od 11,65, czyli jedna strata kasuje około pięciu–sześciu wygranych.",
+   "Przegrzanie: +40% w 4 sesje i ok. 2→12,65 zł w 2026, free float 18%, zmienność 7,9% dziennie, a rynek wykupiony (RSI2 95) w historycznie słabej połowie grudnia."
+  ],
+  "ryzyko": "Największe ryzyko to jednorazowy katalizator: popyt z wejścia do sWIG80 (po sesji 18.12) wygasł, a free float to 18%. Sygnał unieważnia zejście poniżej 10,50 zł (ceny sprzed skoku) albo ESPI z wynikami lub zmianą w zarządzie przed 07.01.2027. Pół pozycji, tylko limity 12,05/11,65 zł bez gonienia, wyjście najpóźniej po 10 sesjach.",
+  "zrodla": [
+   {
+    "t": "Akcje Wasko w 4 dni rosną o ponad 40%! Spółka wejdzie do indeksu sWIG80 (Comparic)",
+    "u": "https://comparic.pl/akcje-wasko-w-4-dni-rosna-o-ponad-40-spolka-wejdzie-do-indeksu-swig80/"
+   },
+   {
+    "t": "WASKO SA (37/2026) Informacja o podpisaniu umowy z kontrahentem (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/a/171486,wasko-sa-37-2026-informacja-o-podpisaniu-umowy-z-kontrahentem"
+   },
+   {
+    "t": "Rachunek zysków i strat WASKO (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/WASKO"
+   },
+   {
+    "t": "Listopadowi twardziele z GPW (Parkiet)",
+    "u": "https://www.parkiet.com/analizy-rynkowe/art45554081-listopadowi-twardziele-z-gpw-czy-w-grudniu-tez-wygraja-z-rynkiem"
+   }
+  ]
+ },
+ "CTX": {
+  "data": "2026-12-21",
+  "regula": "wystrzał",
+  "werdykt": "poważne zastrzeżenia",
+  "analityk": "Wystrzał 18.12 (+16,4%) wywołał RB 47/2026 z 17.12: umowa badawcza z Isomorphic Labs – 12 mln USD opłaty wstępnej w dwóch transzach plus nieujawnione kamienie milowe; umowa nie dotyczy własnych leków spółki. Przyczyny wcześniejszego zejścia do dołka 52 tyg. nie znaleziono; 14.12 RB 46/2026 o nowym harmonogramie projektu finansowanego przez ABM (szczegółów nie pobrano). 9M 2026: przychody 3,28 mln zł, strata netto −36,3 mln zł, gotówka 55,9 mln zł (30.09), spalanie ok. 12 mln zł/kwartał, runway do III kw. 2027; historycznie emisje ABB. Raportu okresowego, WZA, emisji ani odczytów klinicznych w oknie nie znaleziono; transakcji MAR brak.",
+  "byk": [
+   "Reguła ma 14-letnią statystykę: ~90% zyskownych zagrań, śr. +1,5%; limit 38,2% wypełnia się w 74% przypadków (84–85% zyskownych), 61,8% w 59% (86–87%).",
+   "Wystrzał ma realny katalizator, czyli umowę z Isomorphic Labs (12 mln USD z góry, partner pokrywa B+R), oraz +16,4% przy 7,7× wolumenu, co najmniej dwa razy ponad progi reguły.",
+   "Plan nie goni kursu (jest 3,7% nad pierwszym limitem), a zlecenie ważne do 08.01 obejmuje historycznie mocny okres 27.12–15.01 (śr. +3,5%, 10/13 lat)."
+  ],
+  "niedzwiedz": [
+   "Aktywne ostrzeżenie skanera: nowy dołek 52 tyg. w ostatnich 20 sesjach, a takie spółki w testach przegrywały z rynkiem o 1–2,7 pkt; przyczyny spadku nie znaleziono.",
+   "Asymetria: zysk ograniczony do +2%, a stop 44,96 zł to −12,0% od 51,10 i −8,8% od 49,30, przy dziennej zmienności 5,4% i rzadkich stratach do −30%.",
+   "Spalanie ok. 12 mln zł/kwartał przy 55,9 mln gotówki, umowa z Isomorphic nie dotyczy własnych leków, a historycznie finansowanie to emisje ABB – ryzyko przeceny."
+  ],
+  "ryzyko": "Aktywne ostrzeżenie skanera o dołku 52 tyg. przy niewyjaśnionym spadku; RB 46 z 14.12 może oznaczać opóźnienie projektu, a ewentualna emisja ABB groziłaby przeceną. Sygnał unieważnia kurs poniżej 44,96 zł (ceny sprzed skoku) przed 08.01.2027. Tylko ½ pozycji, sztywne limity 51,10/49,30 zł bez gonienia kursu, stop 44,96 zł i wyjście najpóźniej po 10 sesjach.",
+  "zrodla": [
+   {
+    "t": "Captor Therapeutics SA (47/2026) Umowa o współpracy badawczej z Isomorphic Labs (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/a/179259,captor-therapeutics-sa-47-2026-zawarcie-umowy-o-wspolpracy-badawczej-z-isomorphic-labs"
+   },
+   {
+    "t": "Captor Therapeutics – raport kwartalny 3/2026 (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/a/171117,captor-therapeutics-sa-raport-okresowy-kwartalny-skonsolidowany-3-2026-qsr"
+   },
+   {
+    "t": "Captor ma środki do końca III kw. 2027 (Strefa Inwestorów)",
+    "u": "https://strefainwestorow.pl/wiadomosci/20260918/captor-ma-srodki-do-konca-iii-kw-27-podtrzymuje-cel-podpisania-umowy"
+   },
+   {
+    "t": "Captor Therapeutics – wiadomości i komunikaty (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/wiadomosci/CTX"
+   }
+  ]
  }
 }
