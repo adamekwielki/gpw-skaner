@@ -148,6 +148,7 @@ Typy z rozdziałów + napisów filmów (lista w badania/skrypty/2026-12-22_podla
 - Shorty (10): luka −1,3%, zamknięcie −1,9% w dniu filmu.
 - Po filmie: 5 sesji i miesiąc ≈ rynek (kupowanie po filmie nic nie daje).
 - **Problem: przewidzenie typów.** Powtórki (małe/średnie z 3 ostatnich filmów) trafiają 15% – koszyk +0,44% (kup 2 sesje przed, sprzedaj na otwarciu) ≈ zero po spreadach. Trafione dałyby +2,7%.
+- **Predyktor: jego filmy z 10 dni przed typami (221 nagrań, napisy).** Top-3 małe/średnie spółki z największą nadwyżką wzmianek vs jego średnia → 37% trafień (powtórki: 15%). Koszyk top-3: kup na zamknięciu ostatniej sesji poprzedniego miesiąca, sprzedaj na OTWARCIU w dniu filmu (~2,5 sesji): +1,70% vs rynek +0,25% (73 transakcje, 66% wygranych, 2025–26 ok. +2% ponad rynek, 2024 na minusie). Mediana +0,7% ponad rynek, t=1,8 – obiecujące, ale na granicy istotności; 2 miesiące (+12%, +10%) robią dużą część średniej. Limit +3% gorszy niż sprzedaż na otwarciu (wystrzał jest rano). Dane: badania/dane/podlacki_wzmianki_przed_typami.txt. Ryzyko: data filmu bywa przesunięta (5.01, 7.04).
 - Dalej: w filmie 12.2026 mówi „na dzisiaj to tylko potwierdzę” – zapowiada typy wcześniej. Sprawdzić jego filmy z ~7 dni przed typami jako predyktor.
 
 ## Kolejka hipotez do zbadania (agent badawczy bierze pierwszą niezbadaną)
@@ -161,6 +162,7 @@ Typy z rozdziałów + napisów filmów (lista w badania/skrypty/2026-12-22_podla
 15. 🩸 Luka paniki – wykonanie przed otwarciem: czy da się przewidzieć dzień luki paniki przed 9:00 (S&P/kontrakty < −2%, VIX, DAX rano, kurs ostatniej świecy) i czy zlecenia z limitem −4…−7% poniżej zamknięcia, złożone przed otwarciem na zmienne płynne spółki (wysoka beta do rynku), łapią efekt z badania 20.12 bez kupowania w zwykłe dni (wtedy luka ≤ −4% po otwarciu dalej traci).
 
 ## Dziennik prac (najnowsze na górze)
+- 2026-12-22: Podlacki – predyktor z filmów przed typami: top-3 37% trafień, koszyk +1,7% vs rynek +0,25% (t=1,8) – obserwować na żywo.
 - 2026-12-22: po sesji – ręczny skan 18:15 OK; 2 zamknięte, obie stratne (śr. −2,6%): 🌀 LPP −3,9%, 📈 ANR −1,2% (10 sesji); wypełniony limit 🚀 WAS 11,65 (zamknięcie 12,00); na żywo 129 zamkniętych, 77%, śr. +1,17% (TOP 5: 49, 78%, +0,43%); 📈 wybicie 25: 44%, +1,03% (mediana −0,5%) – poniżej progu, słabnie; brak nowych ostrzeżeń; 24 otwarte śr. −0,3% (CBF +12,7%, PCO −12,1%); siódma sesja odbicia, węższa (równowagowa +0,56%, mediana +0,11%, ETF WIG20TR +0,15%, MQR +25%), RSI2 rynku 97; nowe 🚀 BMC, 👔 DAD; brak 🔥/📉 cofnięć; TOP 5: ICE, CTX, CMP ★★★, OPL, CBF.
 - 2026-12-22: Podlacki – dzień filmu z typami: efekt w małych/średnich (+2,5 pkt szczyt), przewidywanie typów na razie za słabe.
 - 2026-12-22: badanie YouTuberów GPW (event study + przewidywanie typów) – brak przewagi, nie wdrażać.
