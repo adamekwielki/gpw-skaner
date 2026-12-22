@@ -1,74 +1,4 @@
 {
- "BDF": {
-  "data": "2026-12-08",
-  "regula": "🔥 Panika",
-  "werdykt": "poważne zastrzeżenia",
-  "analityk": "17.11 zajęto 9 mln akcji BDF należących do Bumech S.A. (50% kapitału) i jego wierzytelność 12,56 mln zł; Bumech wycofał deklarację objęcia 9 mln akcji serii E po 1,50 zł. Zapisy na serię E (do 18 mln akcji, możliwe podwojenie liczby akcji z 18 do 36 mln) skończyły się 8.12, przydział 22.12 – w oknie trzymania; wyniku subskrypcji jeszcze nie ma, a 4.12 podmiot powiązany zbył prawa poboru. Spółka nie ma przychodów (strata 12 mies. −1,52 mln zł, kapitalizacja ok. 65 mln zł); 30.11 kurs spadł o 18,5%. Raportu okresowego, WZA ani dywidendy w oknie nie znaleziono.",
-  "byk": [
-   "Na BDF sygnały skanera dały średnio +21,4% z 19 przypadków, a plan wymaga tylko +3% (3,73 zł) przy dziennej zmienności 13,2%.",
-   "RSI2 rynku wynosi 10 przy rynku nad SMA200; w teście z 14 lat reguła paniki dała 83% zyskownych transakcji (n≈526–568), a na żywo 86% z 37 zamkniętych.",
-   "W oknie nie znaleziono raportu okresowego, WZA ani dywidendy; zajęcie akcji (17.11) i podaż praw poboru są znane od tygodni, a kurs spadł z 3,96 do 3,62 zł."
-  ],
-  "niedzwiedz": [
-   "Na żywo panika wypada dużo słabiej niż w tabeli (86% zyskownych, śr. +0,63% zamiast ~95% i +2,5%), a 03.12 paniki zamknięto ze stratami, m.in. BMC −41,4%.",
-   "Przydział akcji serii E po 1,50 zł wypada 22.12, w ostatnim dniu okna trzymania, i może podwoić liczbę akcji z 18 do 36 mln (kurs 3,62 zł).",
-   "Bumech ma zajęte 9 mln akcji BDF (50% kapitału), podmiot powiązany zbywa prawa poboru, a spółka nie ma przychodów i jest 71,7% pod rocznym szczytem."
-  ],
-  "ryzyko": "Największe ryzyko to rozwodnienie: przydział do 18 mln akcji serii E po 1,50 zł 22.12, w oknie trzymania, plus możliwa podaż 9 mln zajętych akcji Bumechu. Sygnał unieważnia ESPI o wyniku subskrypcji przed wejściem albo otwarcie 09.12 powyżej 3,69 zł. Tylko ½ pozycji, limit 3,73 zł od razu, zamknięcie najpóźniej 22.12 bez przedłużania.",
-  "zrodla": [
-   {
-    "t": "Bumech – komunikat 17.11.2026: zajęcie akcji BDF, wycofanie deklaracji zapisu (money.pl)",
-    "u": "https://www.money.pl/gielda/komunikaty/7352011335046209.html"
-   },
-   {
-    "t": "Bumech Defense Partners – komunikaty ESPI (Parkiet)",
-    "u": "https://www.parkiet.com/firmy/231151-bumech-defense-partners"
-   },
-   {
-    "t": "Nabycie udziałów Bumech Defense, oferta serii E (Parkiet, ESPI)",
-    "u": "https://www.parkiet.com/komunikaty-espi/art45397991-bumech-defense-partners-spolka-akcyjna-nabycie-udzialow-bumech-defense-sp-z-o-o-od-bumech-s-a"
-   },
-   {
-    "t": "Bumech Defense Partners – wyniki finansowe (Strefa Inwestorów)",
-    "u": "https://strefainwestorow.pl/notowania/spolki/PLCPTLP00015/wyniki-finansowe"
-   }
-  ]
- },
- "MDV": {
-  "data": "2026-12-07",
-  "regula": "wystrzał",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Modivo (dawne CCC) wystrzeliło 27.11 po raporcie za III kw.: przychody 3,2 mld zł (+11% r/r), skor. EBITDA 450 mln zł (+48%), ale EBIT 120 mln zł (−14%) i zysk netto 5,1 mln zł (rok wcześniej 52,5 mln); rynek skupił się na LFL CCC +40% na początku listopada. 18.11 aneks do umowy kredytowej spółki zależnej z PKO BP (szczegółów nie odczytano), 23.11 MDV w rekordowym rejestrze krótkich pozycji KNF; po 30.11 brak ESPI i danych o listopadzie. Terminu kolejnego raportu nie znaleziono (prawdopodobnie poza oknem), dywidendy ani WZA brak. Strata netto 12M −648 mln zł, dług netto/EBITDA ok. 7, zapasy 4,6 mld zł (+21%); kurs nad celami Trigon 95 zł i BOŚ 136,90 zł z VI 2026.",
-  "byk": [
-   "Przez 14 lat reguła dała ok. 90% zyskownych zagrań, średnio +1,5%, a wypełnione limity 38,2% i 61,8% kończyły się zyskiem w 84–87% przypadków.",
-   "Wystrzał przekroczył progi z zapasem (+11,2% przy 3,9× wolumenie wobec 8% i 2,5×), a po sześciu sesjach kurs wciąż jest nad dniem skoku i SMA200.",
-   "Wystrzał ma paliwo fundamentalne: LFL CCC +40% na początku listopada, skor. EBITDA III kw. +48%, tło sektorowe LPP +24%, raport prawdopodobnie poza oknem."
-  ],
-  "niedzwiedz": [
-   "Asymetria: cel +2%, a stop 117,78 zł to ok. −9% od 129,34 zł; reguła ma rzadkie straty do −30%, a jedyny wcześniejszy sygnał na MDV dał −7,3%.",
-   "Dług netto/EBITDA ok. 7, strata netto 12M −648 mln zł, zapasy +21% r/r, a kurs jest już nad celem „kupuj” BOŚ (136,90 zł).",
-   "Zlecenie do 18.12 przypada na słaby sezon (śr. −1,2%, plus w 4 z 12 lat), a limit 129,34 zł wymaga spadku o 6,4% od 138,25 zł."
-  ],
-  "ryzyko": "Największe ryzyko to dźwignia (dług netto/EBITDA ok. 7) przy niewyjaśnionym aneksie kredytowym z 18.11 i dużych krótkich pozycjach – zła wiadomość może otworzyć kurs luką pod stopem. Sygnał unieważnia zamknięcie poniżej 117,78 zł albo ESPI o finansowaniu przed 18.12. Tylko limity, bez gonienia kursu; niewypełnione anulować 18.12.",
-  "zrodla": [
-   {
-    "t": "MODIVO (MDV) – wiadomości (BiznesRadar)",
-    "u": "https://www.biznesradar.pl/wiadomosci/MDV,1"
-   },
-   {
-    "t": "Modivo SA – raport kwartalny skonsolidowany 3/2026 (BiznesRadar)",
-    "u": "https://www.biznesradar.pl/a/173346,modivo-sa-raport-okresowy-kwartalny-skonsolidowany-3-2026-qsr"
-   },
-   {
-    "t": "Modivo – notowania i wskaźniki (StockWatch)",
-    "u": "https://www.stockwatch.pl/gpw/modivo,notowania,wskazniki.aspx"
-   },
-   {
-    "t": "Modivo – profil i komunikaty (Parkiet)",
-    "u": "https://www.parkiet.com/firmy/95521-modivo"
-   }
-  ]
- },
  "TXT": {
   "data": "2026-12-14",
   "regula": "wystrzał",
@@ -136,37 +66,6 @@
    {
     "t": "Torpol – rachunek zysków i strat (BiznesRadar)",
     "u": "https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/TORPOL"
-   }
-  ]
- },
- "BDX": {
-  "data": "2026-12-08",
-  "regula": "📉 Mocne cofnięcie",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Nie znaleziono ESPI ani newsa tłumaczącego spadek o ok. 9% w 5 sesjach; 03.12 (−2,6%) członek RN Angel Luis Sanchez Gil złożył rezygnację z dniem 31.12 bez podania powodu. III kw. 2026: przychody 2,83 mld zł (+3,4%), zysk netto 182,4 mln zł (+7%, powyżej konsensusu), ale 9M zysk −2% z odpisem 58,5 mln zł (PGE), a kurs po wynikach spadł o 5,5%. Portfel 17,3 mld zł + 4 mld do podpisania, C/Z ok. 24 (szacunek). W oknie 09–22.12 nie znaleziono raportu, WZA ani dywidendy.",
-  "byk": [
-   "Reguła na 14 latach dała 85% / 82% zyskownych transakcji (śr. +1,1% / +0,5%) i 13 z 14 lat na plus, a losowe wejście daje tylko 64%.",
-   "Spadek o 8,8% w 5 sesji nie ma złego ESPI, kurs jest nad SMA200, a III kwartał przyniósł zysk netto 182,4 mln zł (+7%, powyżej konsensusu).",
-   "W oknie 09–22.12 brak potwierdzonych wydarzeń (raport, dywidenda, WZA), portfel to 17,3 mld zł, a cel +3% to ledwie jedna dzienna zmienność (3,3%)."
-  ],
-  "niedzwiedz": [
-   "Reguła była testowana bez paniki rynku, a dziś RSI2 rynku wynosi 10, trwa trzeci epizod paniki małych spółek i słaby sezon (śr. −1,2%, plus 4/12 lat).",
-   "Na samym Budimeksie 8 wcześniejszych sygnałów dało średnio −1,2%, TOP 5 na żywo zarabia tylko +0,16%, a NTT z tej samej reguły jest już −8,8%.",
-   "Spadek o 8,8% w 5 sesji pozostaje niewyjaśniony (brak ESPI, tylko rezygnacja członka RN), a bez stopu 5% transakcji reguły traci ponad 10%."
-  ],
-  "ryzyko": "Największe ryzyko to niewyjaśniony spadek o 8,8% przy panice rynku, słabym sezonie i słabej historii sygnałów na BDX (średnio −1,2% z 8). Sygnał unieważnia ESPI tłumaczące spadek albo zamknięcie pod SMA200 lub poniżej ok. 638 zł (−10%). Pozycja mała, bez dokupowania, limit 730,06 zł i wyjście na zamknięciu 22.12.",
-  "zrodla": [
-   {
-    "t": "Budimex – raporty bieżące (55/2026)",
-    "u": "https://budimex.pl/en/investor-relations/reports/current-reports/"
-   },
-   {
-    "t": "Budimex z mocnymi wynikami, ogłosi nową strategię (Parkiet)",
-    "u": "https://www.parkiet.com/budownictwo/art45407931-budimex-z-mocnymi-wynikami-w-czwartek-oglosi-nowa-strategie"
-   },
-   {
-    "t": "WIG20 przerywa serię wzrostów… Budimex mocno traci (03.12)",
-    "u": "https://gospodarka.sos.pl/wig20-przerywa-serie-wzrostow-kruk-i-zabka-liderami-zwyzek-dino-polska-i-budimex-mocno-traca-44310181.html"
    }
   ]
  },
@@ -416,37 +315,37 @@
   ]
  },
  "OPL": {
-  "data": "2026-12-15",
+  "data": "2026-12-22",
   "regula": "🚀 Wejście na korekcie po wystrzale",
   "werdykt": "z zastrzeżeniami",
-  "analityk": "Wystrzału 14.12 (+8,1%, 17,09→18,47 zł) nie wyjaśnia żaden znaleziony ESPI, rekomendacja ani news – tego dnia mWIG40 +2,6% na napływie kapitału zagranicznego; 15.12 kurs w trakcie sesji −2,7%. DM BOŚ (29.11) „trzymaj” z celem 15,70 zł; 01.12 ESPI o zmianie terminu raportu rocznego (raport za 2025 był ok. 18.02 – najpewniej poza oknem). III kw. mocny: przychody 3,59 mld zł (+7,9%), zysk netto 328 mln zł (+44%), prognoza EBITDAaL 2026 podniesiona do +7–8%; C/Z ok. 25. W oknie brak dywidendy i WZA; ryzyka: wolniejszy IV kw., dług Nexery (ok. 1 mld zł), niska płynność w święta.",
+  "analityk": "Przyczyny wystrzału 14.12 (+8,1%) nadal nie potwierdzono – tego dnia rósł cały mWIG40 (+2,6%), a prezeska Grupy Orange mówiła PAP Biznes o konsolidacji rynku; od RB 19/2026 (01.12) brak nowych ESPI, 21.12 umowa z Eleven Sports, a umowa z Canal+ na 8 kanałów wygasa z końcem roku. Wyniki za 2026 według kalendarza IR 17.02.2027 – poza oknem; dywidendy i WZA w oknie brak. III kw.: przychody 3,59 mld zł (+7,9%), EBITDAaL 1,04 mld zł (+15,6%), zysk netto 328 mln zł (+44%), prognozy bez zmian; C/Z 24,8 po wzroście kursu o ok. 94% w rok. Transakcji insiderów ani nowych rekomendacji nie znaleziono (cel DM BOŚ 15,70 zł z 29.11 niezweryfikowany).",
   "byk": [
-   "Płytszy limit 17,94 zł już się wypełnił, a w 14 latach taki limit dawał 84–85% zyskownych transakcji, średnio +1,4% / +1,0%.",
-   "Wystrzał 14.12 spełnia kryteria (+8,1%, 2,8× wolumen), skaner nie zgłasza ostrzeżeń, a spółka jest TOP 5 #1 ★★★.",
-   "Fundamenty wspierają kurs: w III kw. zysk netto wzrósł o 44%, a prognozę EBITDAaL na 2026 podniesiono do +7–8%."
+   "Według 14 lat danych limit 61,8% (17,61 zł) wypełnia się w 59% przypadków, a potem 86–87% transakcji kończy się zyskiem, średnio +1,4%.",
+   "Zlecenie jest ważne do ok. 04.01, a 10 sesji po zakupie przypada na sezon 27.12–15.01, gdy płynne spółki rosły średnio +3,5% (10 z 13 lat).",
+   "W oknie nie ma zdarzeń: wyniki dopiero 17.02.2027, brak dywidendy, WZA i ESPI, a III kw. był mocny (zysk netto +44%, prognozy bez zmian)."
   ],
   "niedzwiedz": [
-   "Skoku nie tłumaczy żaden ESPI, rekomendacja ani news – rósł cały mWIG40 (+2,64%), a 15.12 kurs cofał się do 17,98 zł (−2,68%).",
-   "Historia sygnałów na OPL to tylko +0,9% średnio z 13 prób, poniżej średniej reguły (+1,5%).",
-   "Kurs jest wyraźnie nad celem DM BOŚ 15,70 zł, RSI2 rynku wynosi 85, a połowa listopada–grudnia była zwykle słaba (śr. −1,2%)."
+   "Głębszy limit 17,61 zł wymaga spadku o 6,2% (ok. 2× zmienność dzienna 3,1%) tuż przed sezonowo mocnym okresem, więc może się nie wypełnić przed 04.01.",
+   "Asymetria jest niekorzystna: cel 17,97 zł to tylko +2,0% od 17,61 zł, a stop 16,80 zł to −4,6%; historia OPL daje zaledwie +0,9% średnio z 13 sygnałów.",
+   "Spółka jest mocno rozgrzana (+93,7% w 12M, C/Z 24,8, RSI2 rynku 97), przyczyny wystrzału nie potwierdzono, a cel DM BOŚ 15,70 zł leży poniżej stopu."
   ],
-  "ryzyko": "Skok bez własnego katalizatora (ruch całego rynku), już 15.12 częściowo oddany; do tego RSI2 rynku 85, słaby sezon i kurs nad celem DM BOŚ. Sygnał unieważnia zamknięcie poniżej 16,82 zł. Mała pozycja, stop awaryjny 16,82 zł, wyjście limitem +2% lub po 10 sesjach (ok. 05.01).",
+  "ryzyko": "Limit 17,61 zł wypełni się raczej przy złej wiadomości – np. wygaśnięciu umowy z Canal+ 31.12 lub zgaśnięciu spekulacji o konsolidacji – czyli wejście w spadek o nieznanej przyczynie. Sygnał unieważnia zamknięcie poniżej 16,80 zł albo komunikat o nieprzedłużeniu umowy z Canal+ przed wypełnieniem limitu. Tylko z limitu, bez gonienia kursu, sztywny stop.",
   "zrodla": [
    {
-    "t": "Dzień na GPW 14 grudnia 2026 (XYZ)",
-    "u": "https://xyz.pl/glowne-indeksy-gpw-na-plusie-srednie-spolki-radza-sobie-najlepiej-dzien-na-gpw-14-grudnia/"
+    "t": "Orange Polska – wiadomości (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/wiadomosci/ORANGE"
    },
    {
-    "t": "Orange Polska zarobił o ponad 40 proc. więcej (Parkiet)",
+    "t": "Orange for investors – kalendarz IR",
+    "u": "https://www.orange-ir.pl/"
+   },
+   {
+    "t": "Orange Polska zarobił o ponad 40 proc. więcej, prognozy nie zmienia (Parkiet)",
     "u": "https://www.parkiet.com/technologie/art45401331-orange-polska-zarobil-o-ponad-40-proc-wiecej-prognozy-nie-zmienia"
    },
    {
-    "t": "Orange Polska – dywidendy (Stockwatch)",
-    "u": "https://www.stockwatch.pl/gpw/orangepl,notowania,dywidendy.aspx"
-   },
-   {
-    "t": "Orange Polska – akcjonariat (Strefa Inwestorów)",
-    "u": "https://strefainwestorow.pl/notowania/spolki/PLTLKPL00017/akcjonariat"
+    "t": "Orange Polska – notowania (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/notowania/ORANGE"
    }
   ]
  },
