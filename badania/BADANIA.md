@@ -141,6 +141,15 @@ Kanały: Zawód Inwestor, Konrad Książak, Strefa Inwestorów, inwestorzy.tv, S
 - Przewidywanie typów: najlepiej działa historia wzmianek (te same spółki wracają) – trafienie w top-10 z 140 spółek: 33% (los 7%); KOMBO ruch+wolumen+historia 24%; blisko szczytu 52-tyg. 13%; sam ruch/wolumen ≈ los.
 - WNIOSEK: brak przewagi handlowej z YouTuberów – ani podążanie, ani wyprzedzanie (skoro film nie rusza ceną, zgadnięcie typu nic nie daje). Nie dodawać do skanera. Szum: StockWatch „BNP” (seria portfela), XTB u Zawód Inwestor (własne akcje/sponsor).
 
+## 🎬 Podlacki – typy miesięczne a dzień filmu – badanie 22.12.2026 (25 filmów 02.2024–12.2026, 145 typów long, 10 short)
+Typy z rozdziałów + napisów filmów (lista w badania/skrypty/2026-12-22_podlacki_dzien_filmu.py; dane OHLC z yfinance). Film wychodzi zwykle ~7:30 PL na początku miesiąca.
+- **Dzień filmu – efekt JEST, ale tylko w małych/średnich spółkach**: szczyt dnia +2,5 pkt proc. ponad typowy dzień tej spółki, luka na otwarciu +0,8 pkt, zamknięcie +1,2% ponad rynek. Duże spółki (PKO, Orlen, Dino, CDR, KGHM…) – zero.
+- Ogółem (wszystkie long): szczyt +2,7% vs typowo +1,3% (t=5,2), 21 z 25 filmów z ponadnormalnym szczytem. Efekt rośnie z czasem (2024 słaby, 2025–26 mocny).
+- Shorty (10): luka −1,3%, zamknięcie −1,9% w dniu filmu.
+- Po filmie: 5 sesji i miesiąc ≈ rynek (kupowanie po filmie nic nie daje).
+- **Problem: przewidzenie typów.** Powtórki (małe/średnie z 3 ostatnich filmów) trafiają 15% – koszyk +0,44% (kup 2 sesje przed, sprzedaj na otwarciu) ≈ zero po spreadach. Trafione dałyby +2,7%.
+- Dalej: w filmie 12.2026 mówi „na dzisiaj to tylko potwierdzę” – zapowiada typy wcześniej. Sprawdzić jego filmy z ~7 dni przed typami jako predyktor.
+
 ## Kolejka hipotez do zbadania (agent badawczy bierze pierwszą niezbadaną)
 4. Reakcja na raporty kwartalne: luka po raporcie i dryf w kolejnych 5–10 sesjach. **29.11.2026: brak danych** – historii dat raportów nie da się pobrać z tego środowiska (Yahoo earnings_dates, bankier.pl, gpw.pl zablokowane przez proxy; t.calendar daje tylko najbliższą datę). Potrzebne źródło dat (np. plik CSV z kalendarzem raportów od Adama albo zbieranie dat na żywo przez skaner od teraz).
 9. Przełom roku: czy efekt 27.12→15.01 jest silniejszy dla małych spółek / przegranych roku po odjęciu rynku; jak wyglądał w latach 2005–2012.
@@ -152,6 +161,7 @@ Kanały: Zawód Inwestor, Konrad Książak, Strefa Inwestorów, inwestorzy.tv, S
 15. 🩸 Luka paniki – wykonanie przed otwarciem: czy da się przewidzieć dzień luki paniki przed 9:00 (S&P/kontrakty < −2%, VIX, DAX rano, kurs ostatniej świecy) i czy zlecenia z limitem −4…−7% poniżej zamknięcia, złożone przed otwarciem na zmienne płynne spółki (wysoka beta do rynku), łapią efekt z badania 20.12 bez kupowania w zwykłe dni (wtedy luka ≤ −4% po otwarciu dalej traci).
 
 ## Dziennik prac (najnowsze na górze)
+- 2026-12-22: Podlacki – dzień filmu z typami: efekt w małych/średnich (+2,5 pkt szczyt), przewidywanie typów na razie za słabe.
 - 2026-12-22: badanie YouTuberów GPW (event study + przewidywanie typów) – brak przewagi, nie wdrażać.
 - 2026-12-21: debata agentów – CTX (TOP 5 #3, 🚀 wystrzał): poważne zastrzeżenia – aktywne ostrzeżenie dołka 52 tyg. i niewyjaśniony wcześniejszy spadek (wystrzał 18.12 z umowy Isomorphic Labs, spalanie ok. 12 mln zł/kw., ryzyko ABB); unieważnia zamknięcie < 44,96 zł. WAS: z zastrzeżeniami.
 - 2026-12-21: po sesji – ręczny skan 18:15 OK; 4 zamknięte (2 zyskowne, śr. −2,2%): 🌀 CLD +2,6% (TP), 📈 ACP +1,1% (10 sesji), 📉 RSI2 ALR −4,0%, 🚀 MDV −8,5% (10 sesji); na żywo 127 zamkniętych, 78%, śr. +1,23% (TOP 5: 49, 78%, +0,43%); 📈 wybicie 24: 46%, +1,13% – poniżej progu; brak nowych ostrzeżeń; 20 otwartych śr. −1,1% (CBF +9,8%, PCO −11,3%); szósta sesja odbicia (równowagowa +0,64%, ETF WIG20TR +0,7%, BMC +23,7%), RSI2 rynku 95; nowe 🚀 CTX, 📈 ACP, MRB, PLW, LWB, DOM; brak 🔥/📉 cofnięć; TOP 5 (same 🚀 limity): CMP, WAS, CTX, ICE, OPL ★★★.
