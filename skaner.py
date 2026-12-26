@@ -468,6 +468,8 @@ def analiza(t, D, H, panika_rynku, r2_rynku=50.0, wymus=False):
             pow.append("świeży dołek 52 tyg.")
         if m["typ"] == "wystrzal" and not nad200:
             pow.append("kurs pod SMA200")
+        if m["typ"] in ("rsi2", "5spadkow") and WYK.get(t, {}).get("pkt", 1) < 0.3:
+            pow.append("brzydki wykres (ocena 1–3 na 10) – w testach takie odbicia traciły")
         if m["typ"] == "chop":
             pow.append("ta reguła w 13-letniej symulacji portfela pogarszała wynik")
         if pow:
@@ -605,6 +607,7 @@ details .k{border-color:var(--ln);background:var(--bg)}
 .stopka{color:var(--mut);font-size:12.5px;margin-top:20px;text-align:center}
 .szuk{display:flex;gap:8px;margin:0 0 6px} .szuk input{flex:1;min-width:0;background:var(--card);color:var(--tx);border:1px solid var(--ln);border-radius:12px;padding:11px 13px;font:inherit;font-size:16px}
 .szuk input:focus{outline:2px solid var(--acc);border-color:var(--acc)} .szuk button{background:var(--card);color:var(--mut);border:1px solid var(--ln);border-radius:12px;padding:0 14px;font:inherit;cursor:pointer}
+.tb .wer+.tg{margin-top:8px}
 .wer{margin-top:8px;padding:8px 10px;border-radius:10px;font-size:14.5px;font-weight:600}
 .wer.ex{background:rgba(245,184,75,.16)} .wer.ost{background:rgba(240,90,90,.12);color:var(--bad)} .wer.okb{background:rgba(61,220,151,.12);color:var(--acc)} .wer.neu{background:rgba(127,127,127,.10);color:var(--mut);font-weight:500}
 .nazwa{color:var(--mut);font-size:13.5px}
@@ -625,6 +628,7 @@ NAZWA = {"panika": "Odbicie po panice na rynku", "wystrzal": "Wejście na korekc
 INSIDERZY = {}
 BRAK_POZ = []
 DEBATY = {}
+WYK = {}     # spółka -> ocena wyglądu wykresu (ocena_wykresu.py), ustawiane w main()
 MOMENT = {}  # spółka -> miejsce (0–1) w rankingu siły z ostatnich ~6 miesięcy, ustawiane w main()
 SESJA = {"kup": "jutro na otwarciu"}  # ustawiane w main() wg daty danych
 
@@ -722,6 +726,75 @@ def debata_html(t):
             f'{f"<div class=info>Źródła: {zr}</div>" if zr else ""}</details>')
 
 
+def linia_wykresu(t):
+    """Krótka linia wysoko na karcie: ocena wykresu, układ, wolumen i werdykt debaty."""
+    w, cz = WYK.get(t), []
+    if w:
+        kl = "okb" if w["ocena"] >= 8 else "ost" if w["ocena"] <= 2 else "neu"
+        op = " · ".join(x for x in (("➕ " + w["plus"]) if w["plus"] else "", ("➖ " + w["minus"]) if w["minus"] else "") if x)
+        cz.append(f'<div class="wer {kl}">📐 <b>Wykres {w["ocena"]}/10</b>{" · " + op if op else ""}</div>')
+        u = w["uklad"]
+        if u:
+            if u["stan"] == "przed":
+                txt = f'👀 {u["opis"]}. Wybicie: zamknięcie powyżej <b>{zl(u["poziom"])}</b>, najlepiej na wolumenie ponad 2× średniej.'
+            elif u["vr"] > 2:
+                txt = f'🚩 Wybicie z układu na wolumenie {u["vr"]:.1f}× średniej ({u["opis"]}).'.replace(".", ",", 1)
+            else:
+                txt = f'🚩 Wybicie z układu, ale wolumen tylko {u["vr"]:.1f}× średniej – słabszy sygnał ({u["opis"]}).'.replace(".", ",", 1)
+            cz.append(f'<div class="wer neu">{txt}</div>')
+    v = DEBATY.get(t)
+    if v and v.get("werdykt"):
+        kl = {"bez zastrzeżeń": "okb", "poważne zastrzeżenia": "ost"}.get(v["werdykt"], "ex")
+        cz.append(f'<div class="wer {kl}">🗣️ Debata {v["data"][8:10]}.{v["data"][5:7]}: <b>{html.escape(v["werdykt"])}</b></div>')
+    return "".join(cz)
+
+
+def sekcja_ladne(wyniki):
+    """Spółki z układem na wykresie: świeże wybicia i te tuż przed wybiciem (ocena wykresu 9–10)."""
+    kurs = {r["spolka"]: r["kurs"] for r in wyniki}
+    A = [(t, w) for t, w in WYK.items() if t in kurs and w["uklad"] and w["ocena"] >= 9]
+    wyb = sorted([x for x in A if x[1]["uklad"]["stan"] == "wybicie"], key=lambda x: -x[1]["uklad"]["vr"])
+    prz = sorted([x for x in A if x[1]["uklad"]["stan"] == "przed"], key=lambda x: -x[1]["pkt"])[:6]
+    if not wyb and not prz:
+        return ""
+    h = ""
+    for t, w in wyb + prz:
+        u = w["uklad"]
+        naz = html.escape(NAZWY.get(t, "").split("|")[0])
+        if u["stan"] == "wybicie":
+            mocne = u["vr"] > 2
+            kl, st = ("okb", "🚩 wybicie potwierdzone wolumenem") if mocne else ("neu", "🚩 wybicie bez wolumenu – słabsze")
+            krot = f"{u['vr']:.1f}".replace(".", ",")
+            tr = f'Zamknięcie ponad {zl(u["poziom"])}, wolumen {krot}× średniej. '
+            tr += "W testach: kupno na otwarciu następnej sesji i trzymanie 20 sesji." if mocne else "W testach takie wybicia dawały niewiele – poczekaj na wolumen."
+        else:
+            kl, st = "ex", f'👀 {(u["poziom"] / kurs[t] - 1) * 100:.1f}% do wybicia'.replace(".", ",")
+            ile = f"{2 * u['vm']:,.0f}".replace(",", " ")
+            tr = (f'Czekaj na zamknięcie powyżej <b>{zl(u["poziom"])}</b> i obrót ponad {ile} akcji (2× średniej).')
+        h += (f'<div class="k"><div class="kh"><a href="wykresy.html#{t}">{t}</a><span class="nazwa">{naz}</span>'
+              f'<span class="tag">📐 {w["ocena"]}/10</span><span class="kurs">{zl(kurs[t])}</span></div>'
+              f'<div class="wer {kl}">{st}</div><div class="info">{u["opis"][0].upper() + u["opis"][1:]}. {tr}</div></div>')
+    return ('<h2>👀 Ładne wykresy <small>układ tuż przed wybiciem albo świeże wybicie – w obserwacji</small></h2>'
+            '<div class="box">W testach 2017–2026 wybicie z układu przy ocenie wykresu 9–10 i wolumenie ponad 2× dawało średnio ok. +2,2% '
+            'w 20 sesji, ale zyskowna była tylko co druga transakcja. To dłuższa gra niż plan i osobna pula pieniędzy.</div>' + h)
+
+
+def zapisz_uklady(wyniki, plik):
+    """Dziennik wybić z układów (docs/uklady.csv) – do oceny na żywo przez agenta niedzielnego."""
+    p = Path(plik)
+    J = pd.read_csv(p, dtype=str) if p.exists() else pd.DataFrame(columns=["data", "spolka", "kurs", "poziom", "ocena", "wolumen_x", "uklad"])
+    nowe = []
+    for r in wyniki:
+        w = WYK.get(r["spolka"])
+        if w and w["uklad"] and w["uklad"]["stan"] == "wybicie" and not ((J.data == r["data"]) & (J.spolka == r["spolka"])).any():
+            u = w["uklad"]
+            nowe.append(dict(data=r["data"], spolka=r["spolka"], kurs=round(r["kurs"], 4), poziom=round(u["poziom"], 4),
+                             ocena=w["ocena"], wolumen_x=round(u["vr"], 2), uklad=u["opis"].split(":")[0]))
+    if nowe:
+        pd.concat([J, pd.DataFrame(nowe)], ignore_index=True).to_csv(p, index=False)
+    print(f"układy: dopisano {len(nowe)} wybić")
+
+
 def ocena(r):
     """Punkty do rankingu TOP 5: siła reguły z testów + dodatki. None = nie do kupna."""
     if any(x.startswith("⛔") for x in r["ostrz"]):
@@ -778,7 +851,7 @@ def karta_top(i, r):
     return (f'<div class="top{" r1" if i == 0 else ""}"><div class="nr">{i + 1}</div><div class="tb">'
             f'<div class="th"><a href="{tv}" target="_blank">{r["spolka"]}</a><a class="wyk" href="wykresy.html#{r["spolka"]}" title="wykres z naszymi wskaźnikami">📈</a><span class="sila" title="siła sygnału">{kropki(p)}</span>'
             f'<span class="kurs">{zl(r["kurs"])}</span></div>'
-            f'<div class="tt">{m["tytul"].split(" ", 1)[0]} {NAZWA[m["typ"]]} · {html.escape(r["sektor"])}</div>'
+            f'<div class="tt">{m["tytul"].split(" ", 1)[0]} {NAZWA[m["typ"]]} · {html.escape(r["sektor"])}</div>{linia_wykresu(r["spolka"])}'
             f'<div class="tg"><div class="kp"><span>KUP</span>{m["kup"]}</div>'
             f'<div class="sp"><span>SPRZEDAJ</span>{m["sprzedaj"]}</div>'
             f'<div class="st"><span>STOP</span>{m["stop"]}</div></div>'
@@ -838,7 +911,7 @@ def karta(r, z_werdyktem=False):
     return (f'<div class="k" data-typy="{typy}" data-t="{r["spolka"]}" data-n="{html.escape(naz_all.replace("|", " "))}"><div class="kh"><a href="{tv}" target="_blank">{r["spolka"]}</a><a class="wyk" href="wykresy.html#{r["spolka"]}" title="wykres z naszymi wskaźnikami">📈</a>'
             f'{f"<span class=nazwa>{html.escape(naz)}</span>" if z_werdyktem and naz else ""}'
             f'{star}<span class="tag">{html.escape(sek)}</span><span class="kurs">{zl(r["kurs"])}</span></div>'
-            f'{ex if z_werdyktem else ""}{mods}{ost}{"" if z_werdyktem else ex}{debata_html(r["spolka"])}<div class="info">{"<b>½ pozycji</b> · " if r["atr"] > 5 and r["mod"] else ""}Zmienność {r["atr"]:.1f}% · RSI2 {r["r2"]:.0f} · Stoch RSI 1D {r["k1"]:.0f}'
+            f'{linia_wykresu(r["spolka"])}{ex if z_werdyktem else ""}{mods}{ost}{"" if z_werdyktem else ex}{debata_html(r["spolka"])}<div class="info">{"<b>½ pozycji</b> · " if r["atr"] > 5 and r["mod"] else ""}Zmienność {r["atr"]:.1f}% · RSI2 {r["r2"]:.0f} · Stoch RSI 1D {r["k1"]:.0f}'
             f'{" · 4H " + format(r["k4"], ".0f") if r["k4"] is not None else ""} · CHOP {r["ch1"]:.0f} · '
             f'{"nad" if r["nad200"] else "pod"} SMA200{hist}</div></div>')
 
@@ -935,6 +1008,7 @@ def raport(wyniki, plik, rynek, sektory, panika, wyniki_html="", pozycje=()):
 <div id="all" hidden>{wszystkie_html}</div>
 {top_h2}
 {top_html}
+{sekcja_ladne(wyniki)}
 {reszta_html}
 {inne_html}
 {wyniki_html}
@@ -1293,6 +1367,12 @@ def main():
         if len(c) > 131 and (c * df["Volume"]).tail(20).median() >= MIN_OBROT:
             sila[s[:-3]] = float(c.iloc[-11] / c.iloc[-131] - 1)
     MOMENT.update(pd.Series(sila).rank(pct=True).to_dict())
+    try:
+        from ocena_wykresu import ocen
+        WYK.update(ocen({s[:-3]: df for s, df in D.items()}, MIN_OBROT))
+        print(f"ocena wykresów: {len(WYK)} spółek, układów: {sum(1 for w in WYK.values() if w['uklad'])}")
+    except Exception as ex:
+        print("ocena wykresów: błąd", ex)
 
     ostatnia = max(df.index[-1] for df in D.values())
     from zoneinfo import ZoneInfo
@@ -1355,6 +1435,8 @@ def main():
             print("dziennik: dane nieaktualne – nie zapisuję nowych sygnałów")
         else:
             zapisz_sygnaly(wyniki, plik_dz)
+            if not SESJA.get("trwa"):
+                zapisz_uklady(wyniki, Path(args.out).parent / "uklady.csv")
     except Exception as e:
         print("dziennik: błąd zapisu", e)
     alerty(wyniki, panika, str(Path(args.out).parent / "alerty.json"), pozycje)

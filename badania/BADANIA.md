@@ -180,6 +180,17 @@ Symulacja dzień po dniu 2014–12.2026 (reguły i ranking jak w skaner.py, bez 
 - Dane: MOL w skanerze to węgierski koncern (Yahoo podaje ujemne ceny), nie Molecure (MOC) – usunięty.
 - W skanerze: plakietki „w planie / poza planem”, dopisek 🧹, strona docs/plan.html. **Agent niedzielny:** podawaj osobno wynik sygnałów w planie i poza planem.
 
+## 📐 Wygląd wykresu, układy i skrajny wolumen – badanie 26.12.2026 (pomysł Adama)
+Lista skanera i 366 spółek, 2013–2026, koszt 0,4%. Skrypty: `badania/skrypty/2026-12-26_wykres_*.py`. Ok. 90 wariantów – pojedyncze wyniki z t < 3 to tylko ślady.
+- **Same klasyczne układy: słabo.** Wybicie z ciasnej bazy, VCP, trójkąt zwyżkujący, flagi, golden cross, schodki: 0 do +0,7 pkt nad rynek w 10 sesji, 45–51% zyskownych. **Pułapki:** podwójne dno z przebiciem szyi (−1,8 / −0,9 pkt, 3/14 lat), przebicie po trzech niższych szczytach (−0,7 / −0,2), objęcie hossy po spadku (−0,7 / −1,4).
+- **Sam skrajny wolumen (3×, 5×, 10×, rekord roku, „akumulacja” przy stojącym kursie): brak przewagi**; wolumen >5× przy spadku >5% i wolumen wyschnięty raczej szkodzą.
+- **Ocena wykresu (model liniowy na 46 cechach kształtu, uczony tylko na przeszłości, co rok od nowa, test 2017–26):** cel 20 sesji. Na liście skanera najgorsze 10% −1,75 pkt do średniej (na plus 1/10 lat), najlepsze 10% +1,1 pkt (8/10 lat, od 2022 +1,7). Model lepiej wskazuje, czego unikać, niż co kupić. Najwyżej ceni: blisko rocznego szczytu, spokojny ruch, bez świeżego skoku. Drzewa (HistGradientBoosting) nie były lepsze.
+- **Połączenie działa najlepiej:** wybicie z układu (trójkąt albo baza <15%, nad SMA200) + ocena ≥ 0,8 + wolumen > 2×, 20 sesji: +2,17% / +2,25% (2017–21 / 2022–26), przewaga +1,9 / +2,0 pkt, t 2,2 / 4,0, 9/10 lat, 51–52% zyskownych, 7% strat >10%. Bez wolumenu (<1,5×): −0,1% / +1,3%.
+- **W sygnałach planu:** ocena wykresu <0,3 psuje 📉 RSI2 (27 szt., −3,2%) i 5 spadków (34 szt., 0,0%) → „poza planem”. Dla cofnięcia, paniki i wystrzału bez znaczenia. Wolumen dnia sygnału nie rozróżnia dobrych i złych.
+- Portfel samych 10 najlepszych wykresów (2017–26): 18–20% rocznie vs rynek 17%, obsunięcie ok. −30% → bez istotnej przewagi, nie wdrażać.
+- W skanerze: 📐 ocena 1–10 wysoko na każdej karcie, sekcja „👀 Ładne wykresy”, docs/uklady.csv (dziennik wybić). Wagi: model_wykresu.json (`ocena_wykresu.py`).
+- **Agent niedzielny:** oceń wybicia z docs/uklady.csv (kupno na otwarciu następnej sesji, 20 sesji) osobno dla wolumenu >2× i oceny ≥9; sprawdź też, czy spółki z oceną 1–2 dalej przegrywają. Wniosek dopiero po ok. 30 wybiciach.
+
 ## Kolejka hipotez do zbadania (agent badawczy bierze pierwszą niezbadaną)
 4. Reakcja na raporty kwartalne: luka po raporcie i dryf w kolejnych 5–10 sesjach. **29.11.2026: brak danych** – historii dat raportów nie da się pobrać z tego środowiska (Yahoo earnings_dates, bankier.pl, gpw.pl zablokowane przez proxy; t.calendar daje tylko najbliższą datę). Potrzebne źródło dat (np. plik CSV z kalendarzem raportów od Adama albo zbieranie dat na żywo przez skaner od teraz).
 9. Przełom roku: czy efekt 27.12→15.01 jest silniejszy dla małych spółek / przegranych roku po odjęciu rynku; jak wyglądał w latach 2005–2012.
@@ -189,6 +200,7 @@ Symulacja dzień po dniu 2014–12.2026 (reguły i ranking jak w skaner.py, bez 
 15. 🩸 Luka paniki – wykonanie przed otwarciem: czy da się przewidzieć dzień luki paniki przed 9:00 (S&P/kontrakty < −2%, VIX, DAX rano, kurs ostatniej świecy) i czy zlecenia z limitem −4…−7% poniżej zamknięcia, złożone przed otwarciem na zmienne płynne spółki (wysoka beta do rynku), łapią efekt z badania 20.12 bez kupowania w zwykłe dni (wtedy luka ≤ −4% po otwarciu dalej traci).
 
 ## Dziennik prac (najnowsze na górze)
+- 2026-12-26: wygląd wykresu – układy i wolumen osobno nie działają, razem z oceną wykresu tak (+2,2% w 20 sesji, w obserwacji); ocena 1–10 i sekcja „Ładne wykresy” w skanerze.
 - 2026-12-26: symulacja całego skanera jako portfela: stary TOP 5 11,5%/rok i −58% (gorzej niż rynek 14%), po filtrach i limitach 19,1% i −25%; filtry + plan.html w skanerze; MOL usunięty.
 - 2026-12-26: nowe taktyki – 🎯 limit −3% dla reguł odbicia działa (+2,8% / +2,3% na transakcję vs +0,9% / +0,7%), hipotezy 13 (nie) i 14 (tak) zamknięte; luka na wolumenie, IBS, SMA20 – odrzucone.
 - 2026-12-26: harmonogram – sesja.yml odświeża skaner 9:20–16:20 co godzinę i o 17:35 (cron GitHuba spóźniał się 5–7 h). Naprawione: 18 ze 133 zamkniętych transakcji w dzienniku miało kurs wyjścia ze środka sesji (skan ok. 16:00) zamiast z zamknięcia; stare wpisy bez zmian, średnia różnica ok. −0,5 pkt na tych 18.
