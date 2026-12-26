@@ -70,7 +70,7 @@ details.deb summary{font-size:14.5px;font-weight:600} details.deb[open] summary{
 @media (max-width:560px){.top{padding:12px;gap:9px}.nr{width:30px;height:30px;font-size:16px}.tg span{display:block;min-width:0}.th a{font-size:21px}}
 </style></head>
 <body><div class="wrap"><h1>Skaner GPW <a class="tabw" href="wykresy.html">📈 Wykresy</a></h1>
-<div class="sub">Stan na 26.12.2026, godz. 18:02 · 123 spółek · kliknij nazwę spółki, żeby otworzyć wykres</div>
+<div class="sub">Stan na 26.12.2026, godz. 19:50<b id="wiek"></b> · 123 spółek · kliknij nazwę spółki, żeby otworzyć wykres</div>
 <div class="box ok">📅 <b>Dane z sesji śr. 23.12</b> → kupno na otwarciu pon. 28.12</div>
 <div class="box ok">🟢 Rynek (średnia płynnych spółek) nad SMA200 – gramy normalnie. RSI2 rynku: 99.</div><div class="box ok">📅 <b>Sezon:</b> 27.12 → 15.01 bywał mocny: płynne spółki średnio +3,5% (10 z 13 lat), a najsłabsze spółki mijającego roku +4,6% (12 z 13 lat).</div>
 
@@ -124,4 +124,11 @@ let t;q.addEventListener('input',()=>{clearTimeout(t);t=setTimeout(pokaz,250);})
 document.getElementById('qx').onclick=()=>{q.value='';pokaz();q.focus();};
 try{const z=localStorage.getItem('moje');if(z){q.value=z;pokaz();}}catch(e){}
 })();
+
+// świeżość: wiek raportu + automatyczne przeładowanie, gdy na serwerze jest nowszy
+(()=>{const W=1798311015;const el=document.getElementById('wiek');
+const pokaz=()=>{const m=Math.max(0,Math.round((Date.now()/1000-W)/60));el.textContent=m<60?` · ${m} min temu`:m<2880?` · ${Math.round(m/60)} godz. temu`:` · ${Math.round(m/1440)} dni temu`};
+const spr=async()=>{pokaz();try{const r=await fetch('wersja.json?'+Date.now(),{cache:'no-store'});const w=(await r.json()).w;
+if(w>W&&sessionStorage.getItem('odsw')!==String(w)){sessionStorage.setItem('odsw',String(w));location.replace(location.pathname+'?v='+w+location.hash)}}catch(e){}};
+spr();setInterval(spr,300000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)spr()})})();
 </script></body></html>
