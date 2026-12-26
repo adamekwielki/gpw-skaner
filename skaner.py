@@ -549,6 +549,8 @@ def analiza(t, D, H, panika_rynku, r2_rynku=50.0, wymus=False):
 
 # ---------------------- raport ----------------------
 CSS = """
+.biore{margin-top:10px;padding:8px 14px;border-radius:10px;border:1px solid var(--ln);background:transparent;color:var(--tx);font:600 14.5px system-ui,sans-serif;cursor:pointer}.biore.on{background:rgba(61,220,151,.16);border-color:var(--acc);color:var(--acc)}
+h1 .tabw{display:inline-block;margin-top:4px}
 .tabw{font-size:.55em;margin-left:10px;padding:4px 10px;border:1px solid var(--ln);border-radius:8px;color:var(--acc);text-decoration:none;vertical-align:middle}.wyk{margin-left:5px;text-decoration:none;font-size:.85em}
 :root{--bg:#0f1115;--card:#171a21;--tx:#eef0f4;--mut:#9aa1b1;--ln:#2a2f3a;--acc:#3ddc97;--warn:#f5b84b;--bad:#f06a6a;--blue:#7aa2ff;--gold:#f5c84b}
 @media (prefers-color-scheme: light){:root{--bg:#f4f5f7;--card:#fff;--tx:#12151c;--mut:#5d6474;--ln:#e0e3e9;--acc:#0e9a63;--warn:#b77c08;--bad:#d03f3f;--blue:#3a64d8;--gold:#c99a10}}
@@ -726,6 +728,20 @@ def debata_html(t):
             f'{f"<div class=info>Źródła: {zr}</div>" if zr else ""}</details>')
 
 
+def przycisk(t, kurs, skad):
+    """„👍 biorę” – wybór zapisuje się tylko w przeglądarce użytkownika (strona wybory.html liczy wyniki)."""
+    return (f'<button class="biore" data-b="{t}" data-c="{kurs:.4f}" data-y="{skad}" data-d="{SESJA.get("dane") or ""}">👍 biorę</button>')
+
+
+def zapisz_kursy(D, plik, n=90):
+    """Otwarcia i zamknięcia z ostatnich sesji – dla strony „Moje wybory”."""
+    import json
+    dni = sorted({d for df in D.values() for d in df.index[-n:]})[-n:]
+    kt = lambda v: [None if x != x else round(float(x), 4) for x in v]
+    out = {s[:-3]: [kt(df["Open"].reindex(dni)), kt(df["Close"].reindex(dni))] for s, df in D.items()}
+    Path(plik).write_text(json.dumps(dict(dni=[f"{pd.Timestamp(d):%Y-%m-%d}" for d in dni], k=out), separators=(",", ":")), encoding="utf-8")
+
+
 def linia_wykresu(t):
     """Krótka linia wysoko na karcie: ocena wykresu, układ, wolumen i werdykt debaty."""
     w, cz = WYK.get(t), []
@@ -773,7 +789,7 @@ def sekcja_ladne(wyniki):
             tr = (f'Czekaj na zamknięcie powyżej <b>{zl(u["poziom"])}</b> i obrót ponad {ile} akcji (2× średniej).')
         h += (f'<div class="k"><div class="kh"><a href="wykresy.html#{t}">{t}</a><span class="nazwa">{naz}</span>'
               f'<span class="tag">📐 {w["ocena"]}/10</span><span class="kurs">{zl(kurs[t])}</span></div>'
-              f'<div class="wer {kl}">{st}</div><div class="info">{u["opis"][0].upper() + u["opis"][1:]}. {tr}</div></div>')
+              f'<div class="wer {kl}">{st}</div><div class="info">{u["opis"][0].upper() + u["opis"][1:]}. {tr}</div>{przycisk(t, kurs[t], "wykres")}</div>')
     return ('<h2>👀 Ładne wykresy <small>układ tuż przed wybiciem albo świeże wybicie – w obserwacji</small></h2>'
             '<div class="box">W testach 2017–2026 wybicie z układu przy ocenie wykresu 9–10 i wolumenie ponad 2× dawało średnio ok. +2,2% '
             'w 20 sesji, ale zyskowna była tylko co druga transakcja. To dłuższa gra niż plan i osobna pula pieniędzy.</div>' + h)
@@ -855,7 +871,7 @@ def karta_top(i, r):
             f'<div class="tg"><div class="kp"><span>KUP</span>{m["kup"]}</div>'
             f'<div class="sp"><span>SPRZEDAJ</span>{m["sprzedaj"]}</div>'
             f'<div class="st"><span>STOP</span>{m["stop"]}</div></div>'
-            f'{ostrz}<div class="tw">{"".join(bd)}</div><div class="info">{m["opis"]}</div>{debata_html(r["spolka"])}</div></div>')
+            f'{ostrz}<div class="tw">{"".join(bd)}</div><div class="info">{m["opis"]}</div>{przycisk(r["spolka"], r["kurs"], m["typ"])}{debata_html(r["spolka"])}</div></div>')
 
 
 def werdykt(r):
@@ -911,7 +927,7 @@ def karta(r, z_werdyktem=False):
     return (f'<div class="k" data-typy="{typy}" data-t="{r["spolka"]}" data-n="{html.escape(naz_all.replace("|", " "))}"><div class="kh"><a href="{tv}" target="_blank">{r["spolka"]}</a><a class="wyk" href="wykresy.html#{r["spolka"]}" title="wykres z naszymi wskaźnikami">📈</a>'
             f'{f"<span class=nazwa>{html.escape(naz)}</span>" if z_werdyktem and naz else ""}'
             f'{star}<span class="tag">{html.escape(sek)}</span><span class="kurs">{zl(r["kurs"])}</span></div>'
-            f'{linia_wykresu(r["spolka"])}{ex if z_werdyktem else ""}{mods}{ost}{"" if z_werdyktem else ex}{debata_html(r["spolka"])}<div class="info">{"<b>½ pozycji</b> · " if r["atr"] > 5 and r["mod"] else ""}Zmienność {r["atr"]:.1f}% · RSI2 {r["r2"]:.0f} · Stoch RSI 1D {r["k1"]:.0f}'
+            f'{linia_wykresu(r["spolka"])}{ex if z_werdyktem else ""}{mods}{przycisk(r["spolka"], r["kurs"], r["mod"][0]["typ"] if r["mod"] else "wlasny")}{ost}{"" if z_werdyktem else ex}{debata_html(r["spolka"])}<div class="info">{"<b>½ pozycji</b> · " if r["atr"] > 5 and r["mod"] else ""}Zmienność {r["atr"]:.1f}% · RSI2 {r["r2"]:.0f} · Stoch RSI 1D {r["k1"]:.0f}'
             f'{" · 4H " + format(r["k4"], ".0f") if r["k4"] is not None else ""} · CHOP {r["ch1"]:.0f} · '
             f'{"nad" if r["nad200"] else "pod"} SMA200{hist}</div></div>')
 
@@ -997,7 +1013,7 @@ def raport(wyniki, plik, rynek, sektory, panika, wyniki_html="", pozycje=()):
     wersja = int(dt.datetime.now().timestamp())
     strona = f"""<!doctype html><html lang="pl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Skaner GPW</title><style>{CSS}</style></head>
-<body><div class="wrap"><h1>Skaner GPW <a class="tabw" href="wykresy.html">📈 Wykresy</a> <a class="tabw" href="plan.html">📋 Plan gry</a></h1>
+<body><div class="wrap"><h1>Skaner GPW <a class="tabw" href="wykresy.html">📈 Wykresy</a> <a class="tabw" href="plan.html">📋 Plan gry</a> <a class="tabw" href="wybory.html">👍 Moje wybory</a></h1>
 <div class="sub">Stan na {teraz}<b id="wiek"></b> · {len(wyniki)} spółek · kliknij nazwę spółki, żeby otworzyć wykres</div>
 {dane_html}
 <div class="box {rk}">{rynek[1]}</div>{pan}{sezon}
@@ -1054,6 +1070,12 @@ document.getElementById('qx').onclick=()=>{{q.value='';pokaz();q.focus();}};
 try{{const z=localStorage.getItem('moje');if(z){{q.value=z;pokaz();}}}}catch(e){{}}
 }})();
 
+// „👍 biorę”
+(()=>{{const K='wybory',cz=()=>{{try{{return JSON.parse(localStorage.getItem(K))||[]}}catch(e){{return[]}}}};
+const mal=()=>{{const w=cz();document.querySelectorAll('.biore').forEach(b=>{{const on=w.some(x=>x.t===b.dataset.b&&x.d===b.dataset.d);b.classList.toggle('on',on);b.textContent=on?'✅ wzięte · cofnij':'👍 biorę'}})}};
+document.addEventListener('click',e=>{{const b=e.target.closest('.biore');if(!b)return;let w=cz();const i=w.findIndex(x=>x.t===b.dataset.b&&x.d===b.dataset.d);
+if(i>=0)w.splice(i,1);else w.push({{t:b.dataset.b,d:b.dataset.d,c:+b.dataset.c,y:b.dataset.y}});try{{localStorage.setItem(K,JSON.stringify(w))}}catch(e){{}}mal()}});mal();
+new MutationObserver(m=>{{if(m.some(x=>[...x.addedNodes].some(n=>n.querySelector&&n.querySelector('.biore'))))mal()}}).observe(document.body,{{childList:true,subtree:true}})}})();
 // świeżość: wiek raportu + automatyczne przeładowanie, gdy na serwerze jest nowszy
 (()=>{{const W={wersja};const el=document.getElementById('wiek');
 const pokaz=()=>{{const m=Math.max(0,Math.round((Date.now()/1000-W)/60));el.textContent=m<60?` · ${{m}} min temu`:m<2880?` · ${{Math.round(m/60)}} godz. temu`:` · ${{Math.round(m/1440)}} dni temu`}};
@@ -1439,6 +1461,10 @@ def main():
                 zapisz_uklady(wyniki, Path(args.out).parent / "uklady.csv")
     except Exception as e:
         print("dziennik: błąd zapisu", e)
+    try:
+        zapisz_kursy(D, Path(args.out).parent / "kursy.json")
+    except Exception as ex:
+        print("kursy: błąd", ex)
     alerty(wyniki, panika, str(Path(args.out).parent / "alerty.json"), pozycje)
     print("\nRaport:", os.path.abspath(args.out))
 

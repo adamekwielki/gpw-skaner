@@ -200,6 +200,7 @@ Lista skanera i 366 spółek, 2013–2026, koszt 0,4%. Skrypty: `badania/skrypty
 15. 🩸 Luka paniki – wykonanie przed otwarciem: czy da się przewidzieć dzień luki paniki przed 9:00 (S&P/kontrakty < −2%, VIX, DAX rano, kurs ostatniej świecy) i czy zlecenia z limitem −4…−7% poniżej zamknięcia, złożone przed otwarciem na zmienne płynne spółki (wysoka beta do rynku), łapią efekt z badania 20.12 bez kupowania w zwykłe dni (wtedy luka ≤ −4% po otwarciu dalej traci).
 
 ## Dziennik prac (najnowsze na górze)
+- 2026-12-26: przycisk „👍 biorę” i strona docs/wybory.html (wybory Adama vs wszystkie sygnały; dane tylko w jego przeglądarce – agent ich nie widzi).
 - 2026-12-26: wygląd wykresu – układy i wolumen osobno nie działają, razem z oceną wykresu tak (+2,2% w 20 sesji, w obserwacji); ocena 1–10 i sekcja „Ładne wykresy” w skanerze.
 - 2026-12-26: symulacja całego skanera jako portfela: stary TOP 5 11,5%/rok i −58% (gorzej niż rynek 14%), po filtrach i limitach 19,1% i −25%; filtry + plan.html w skanerze; MOL usunięty.
 - 2026-12-26: nowe taktyki – 🎯 limit −3% dla reguł odbicia działa (+2,8% / +2,3% na transakcję vs +0,9% / +0,7%), hipotezy 13 (nie) i 14 (tak) zamknięte; luka na wolumenie, IBS, SMA20 – odrzucone.
