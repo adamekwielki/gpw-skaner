@@ -236,6 +236,66 @@ def to_4h(h):
         {"Open": "first", "High": "max", "Low": "min", "Close": "last", "Volume": "sum"}).dropna()
 
 
+# ---------------------- dane do zakładki „📈 Wykresy” ----------------------
+def zapisz_dane_wykresow(D, H, outdir, n_d=520, n_4h=420, M15=None):
+    """zapisuje świece (1D i 4H) do docs/dane/<TICKER>.json + lista.json dla strony wykresy.html"""
+    import json
+    from zoneinfo import ZoneInfo
+    od = Path(outdir) / "dane"
+    od.mkdir(parents=True, exist_ok=True)
+    lista = []
+
+    def rows(df, czas):
+        out = []
+        for ix, r in df.iterrows():
+            out.append([czas(ix)] + [round(float(r[k]), 4) for k in ("Open", "High", "Low", "Close")] + [int(r["Volume"])])
+        return out
+
+    def t_dzien(ix):
+        return pd.Timestamp(ix).strftime("%Y-%m-%d")
+
+    def t_4h(ix):  # czas lokalny „udający” UTC, żeby wykres pokazywał polskie godziny
+        ts = pd.Timestamp(ix)
+        if ts.tzinfo is None:
+            ts = ts.tz_localize("UTC")
+        ts = ts.tz_convert(ZoneInfo("Europe/Warsaw"))
+        return int(ts.replace(tzinfo=None).tz_localize("UTC").timestamp())
+
+    for s, df in D.items():
+        t = s.replace(".WA", "")
+        try:
+            dane = {"t": t, "d": rows(df.tail(n_d), t_dzien)}
+            h1 = H.get(s) if H else None
+            if h1 is not None and len(h1) > 50:
+                dane["h1"] = rows(h1.tail(420), t_4h)
+            h4 = None
+            if h1 is not None and len(h1) > 50:
+                x = h1.copy()
+                if x.index.tz is None:
+                    x.index = x.index.tz_localize("UTC")
+                x.index = x.index.tz_convert("Europe/Warsaw")
+                # świeca z aukcji zamknięcia (17:00) doklejona do sesji 13–17, żeby nie było „pustych” świec 4h
+                x.index = x.index.where(x.index.hour < 17, x.index.normalize() + pd.Timedelta(hours=16))
+                h4 = x.resample("4h", offset="1h").agg({"Open": "first", "High": "max", "Low": "min",
+                                                         "Close": "last", "Volume": "sum"}).dropna()
+            if h4 is not None and len(h4):
+                dane["h4"] = rows(h4.tail(n_4h), t_4h)
+            m15 = (M15 or {}).get(s)
+            if m15 is not None and len(m15) > 50:
+                dane["m15"] = rows(m15.tail(340), t_4h)
+                m30 = m15.resample("30min").agg({"Open": "first", "High": "max", "Low": "min",
+                                                  "Close": "last", "Volume": "sum"}).dropna()
+                dane["m30"] = rows(m30.tail(340), t_4h)
+            (od / f"{t}.json").write_text(json.dumps(dane, separators=(",", ":")), encoding="utf-8")
+            lista.append({"t": t, "n": NAZWY.get(t, "").split("|")[0]})
+        except Exception as ex:
+            print("wykres – pominięto", t, ex)
+    lista.sort(key=lambda x: x["t"])
+    (od / "lista.json").write_text(json.dumps({"stan": dt.datetime.now().strftime("%Y-%m-%d %H:%M"), "spolki": lista},
+                                              ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"dane wykresów: {len(lista)} spółek")
+
+
 # ---------------------- mini-backtest per spółka (⭐) ----------------------
 def historia_sygnalow(D, koniec_bez=20):
     """Średni wynik reguł na tej spółce w przeszłości (bez ostatnich 20 sesji)."""
@@ -461,6 +521,7 @@ def analiza(t, D, H, panika_rynku, r2_rynku=50.0, wymus=False):
 
 # ---------------------- raport ----------------------
 CSS = """
+.tabw{font-size:.55em;margin-left:10px;padding:4px 10px;border:1px solid var(--ln);border-radius:8px;color:var(--acc);text-decoration:none;vertical-align:middle}.wyk{margin-left:5px;text-decoration:none;font-size:.85em}
 :root{--bg:#0f1115;--card:#171a21;--tx:#eef0f4;--mut:#9aa1b1;--ln:#2a2f3a;--acc:#3ddc97;--warn:#f5b84b;--bad:#f06a6a;--blue:#7aa2ff;--gold:#f5c84b}
 @media (prefers-color-scheme: light){:root{--bg:#f4f5f7;--card:#fff;--tx:#12151c;--mut:#5d6474;--ln:#e0e3e9;--acc:#0e9a63;--warn:#b77c08;--bad:#d03f3f;--blue:#3a64d8;--gold:#c99a10}}
 *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,Segoe UI,Arial,sans-serif}
@@ -682,7 +743,7 @@ def karta_top(i, r):
     bd.insert(0, pozycja(r))
     ostrz = "".join(f'<div class="ost">{html.escape(x)}</div>' for x in r["ostrz"])
     return (f'<div class="top{" r1" if i == 0 else ""}"><div class="nr">{i + 1}</div><div class="tb">'
-            f'<div class="th"><a href="{tv}" target="_blank">{r["spolka"]}</a><span class="sila" title="siła sygnału">{kropki(p)}</span>'
+            f'<div class="th"><a href="{tv}" target="_blank">{r["spolka"]}</a><a class="wyk" href="wykresy.html#{r["spolka"]}" title="wykres z naszymi wskaźnikami">📈</a><span class="sila" title="siła sygnału">{kropki(p)}</span>'
             f'<span class="kurs">{zl(r["kurs"])}</span></div>'
             f'<div class="tt">{m["tytul"].split(" ", 1)[0]} {NAZWA[m["typ"]]} · {html.escape(r["sektor"])}</div>'
             f'<div class="tg"><div class="kp"><span>KUP</span>{m["kup"]}</div>'
@@ -741,7 +802,7 @@ def karta(r, z_werdyktem=False):
     naz = naz_all.split("|")[0]
     if z_werdyktem:
         ex = werdykt(r)
-    return (f'<div class="k" data-typy="{typy}" data-t="{r["spolka"]}" data-n="{html.escape(naz_all.replace("|", " "))}"><div class="kh"><a href="{tv}" target="_blank">{r["spolka"]}</a>'
+    return (f'<div class="k" data-typy="{typy}" data-t="{r["spolka"]}" data-n="{html.escape(naz_all.replace("|", " "))}"><div class="kh"><a href="{tv}" target="_blank">{r["spolka"]}</a><a class="wyk" href="wykresy.html#{r["spolka"]}" title="wykres z naszymi wskaźnikami">📈</a>'
             f'{f"<span class=nazwa>{html.escape(naz)}</span>" if z_werdyktem and naz else ""}'
             f'{star}<span class="tag">{html.escape(sek)}</span><span class="kurs">{zl(r["kurs"])}</span></div>'
             f'{ex if z_werdyktem else ""}{mods}{ost}{"" if z_werdyktem else ex}{debata_html(r["spolka"])}<div class="info">{"<b>½ pozycji</b> · " if r["atr"] > 5 and r["mod"] else ""}Zmienność {r["atr"]:.1f}% · RSI2 {r["r2"]:.0f} · Stoch RSI 1D {r["k1"]:.0f}'
@@ -829,7 +890,7 @@ def raport(wyniki, plik, rynek, sektory, panika, wyniki_html="", pozycje=()):
                   f'<small>sygnały z sesji {d_dane:%d.%m}, najmocniejsze wg testów</small></h2>')
     strona = f"""<!doctype html><html lang="pl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Skaner GPW</title><style>{CSS}</style></head>
-<body><div class="wrap"><h1>Skaner GPW</h1>
+<body><div class="wrap"><h1>Skaner GPW <a class="tabw" href="wykresy.html">📈 Wykresy</a></h1>
 <div class="sub">Stan na {teraz} · {len(wyniki)} spółek · kliknij nazwę spółki, żeby otworzyć wykres</div>
 {dane_html}
 <div class="box {rk}">{rynek[1]}</div>{pan}{sezon}
@@ -1143,6 +1204,11 @@ def main():
     D = pobierz(symbole, "1d", "2y")
     H = pobierz(symbole, "1h", "1y")
     luki = uzupelnij_luki(D, H)
+    try:
+        M15 = pobierz(symbole, "15m", "1mo")
+        zapisz_dane_wykresow(D, H, Path(args.out).parent, M15=M15)
+    except Exception as ex:
+        print("błąd zapisu danych wykresów:", ex)
     # luka „rynkowa” = brakowało świecy dziennej w co najmniej 20% spółek
     SESJA["luki"] = sorted(d for d, n in luki.items() if n >= 0.2 * len(D))
     if luki:

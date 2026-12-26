@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wykresy GPW – nasze wskaźniki</title>
+<script src="lib/lightweight-charts.standalone.production.js"></script>
+<style>
+:root{--bg:#0f1115;--card:#171a21;--tx:#eef0f4;--mut:#9aa1b1;--ln:#2a2f3a;--acc:#3ddc97;--warn:#f5b84b;--bad:#ff6b6b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:12px}
+h1{font-size:1.3em;margin:4px 0 10px}h1 a{color:var(--mut);font-size:.6em;text-decoration:none;margin-left:8px;border:1px solid var(--ln);padding:3px 9px;border-radius:8px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+input[type=text]{background:var(--card);color:var(--tx);border:1px solid var(--ln);border-radius:8px;padding:8px 10px;font-size:16px;width:200px;text-transform:uppercase}
+button,.chip{background:var(--card);color:var(--tx);border:1px solid var(--ln);border-radius:8px;padding:7px 11px;font-size:14px;cursor:pointer}
+button.on,.chip.on{border-color:var(--acc);color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 10px}
+.chip input{display:none}
+.nm{font-size:1.15em;font-weight:600}.nm small{color:var(--mut);font-weight:400}
+.stan{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.st{background:var(--card);border:1px solid var(--ln);border-radius:8px;padding:5px 9px;font-size:13px}
+.st.g{border-color:#2e7d5b;color:var(--acc)}.st.r{border-color:#7d2e2e;color:var(--bad)}.st.y{border-color:#7d662e;color:var(--warn)}
+.pane{position:relative;background:var(--card);border:1px solid var(--ln);border-radius:10px;margin-bottom:6px;overflow:hidden}
+.lab{position:absolute;left:8px;top:4px;z-index:3;font-size:12px;color:var(--mut);pointer-events:none}
+.lab b{color:var(--tx);font-weight:600}
+.mut{color:var(--mut);font-size:12.5px}
+details{margin:6px 0 10px}summary{cursor:pointer;color:var(--mut)}
+.set{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}.set label{font-size:13px;color:var(--mut)}.set input{width:56px;background:var(--card);color:var(--tx);border:1px solid var(--ln);border-radius:6px;padding:4px}
+#ulub{display:flex;flex-wrap:wrap;gap:5px}#ulub button{padding:4px 8px;font-size:13px}
+</style></head>
+<body><div class="wrap">
+<h1>📈 Wykresy GPW <a href="index.html">← Skaner</a></h1>
+<div class="bar">
+  <input id="q" type="text" list="ls" placeholder="spółka, np. PKN" autocomplete="off">
+  <datalist id="ls"></datalist>
+  <span id="ivs"></span>
+  <button id="bfav" title="dodaj do szybkich">☆</button>
+</div>
+<div id="ulub"></div>
+<div class="chips" id="chips"></div>
+<details><summary>⚙️ Ustawienia wskaźników</summary><div class="set" id="set"></div></details>
+<div class="nm" id="nm">…</div>
+<div class="stan" id="stan"></div>
+<div id="panes"></div>
+<p class="mut" id="info"></p>
+<p class="mut">Dane z Yahoo Finance, odświeżane razem ze skanerem (rano i po sesji). Wskaźniki liczone w przeglądarce. To narzędzie pomocnicze, nie porada inwestycyjna. Wykresy: <a href="https://www.tradingview.com/" style="color:var(--mut)">TradingView Lightweight Charts™</a>.</p>
+</div>
+<script>
+const LS={get(k,d){try{const v=localStorage.getItem('wyk_'+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('wyk_'+k,JSON.stringify(v))}catch(e){}}};
+const IND=[
+ ['sma','Średnie (SMA)',true],['ema','EMA',false],['bb','Bollinger',false],['hi52','Szczyt 52 tyg.',true],
+ ['vol','Wolumen',true],['macd','MACD',true],['chop','CHOP',true],['srsi','Stoch RSI',true],['rsi','RSI',false],['rsi2','RSI2',false]];
+const DEF={sma:'20,50,100,200',ema:'9,21',bb:'20,2',macd:'12,26,9',chop:'14',srsi:'14,14,3,3',rsi:'14'};
+let on=LS.get('on',Object.fromEntries(IND.map(i=>[i[0],i[2]])));
+let par=Object.assign({},DEF,LS.get('par',{}));
+let iv=LS.get('iv','d'), fav=LS.get('fav',['PKN','CDR','ASB','KGH','DNP']);
+let LISTA=[], CACHE={}, cur=null, charts=[];
+const C={up:'#3ddc97',dn:'#ff6b6b',grid:'#20242d',tx:'#9aa1b1'};
+const SMAC=['#f5b84b','#4fa3ff','#c77dff','#ff8fab','#7ee0d0'];
+
+// ---------- wskaźniki ----------
+const sma=(a,n)=>{const o=Array(a.length).fill(null);let s=0;for(let i=0;i<a.length;i++){s+=a[i];if(i>=n)s-=a[i-n];if(i>=n-1)o[i]=s/n}return o};
+const ema=(a,n)=>{const o=Array(a.length).fill(null),k=2/(n+1);let e=null;for(let i=0;i<a.length;i++){if(a[i]==null)continue;if(e===null){if(i>=n-1){let s=0;for(let j=i-n+1;j<=i;j++)s+=a[j];e=s/n;o[i]=e}continue}e=a[i]*k+e*(1-k);o[i]=e}return o};
+function rsi(c,n){const o=Array(c.length).fill(null);let g=0,l=0;for(let i=1;i<c.length;i++){const d=c[i]-c[i-1],up=Math.max(d,0),dn=Math.max(-d,0);if(i<=n){g+=up;l+=dn;if(i===n){g/=n;l/=n;o[i]=l===0?100:100-100/(1+g/l)}}else{g=(g*(n-1)+up)/n;l=(l*(n-1)+dn)/n;o[i]=l===0?100:100-100/(1+g/l)}}return o}
+function std(a,n){const o=Array(a.length).fill(null);for(let i=n-1;i<a.length;i++){let s=0,q=0;for(let j=i-n+1;j<=i;j++){s+=a[j];q+=a[j]*a[j]}const m=s/n;o[i]=Math.sqrt(Math.max(q/n-m*m,0))}return o}
+function chop(h,l,c,n){const o=Array(c.length).fill(null),tr=c.map((x,i)=>i?Math.max(h[i]-l[i],Math.abs(h[i]-c[i-1]),Math.abs(l[i]-c[i-1])):h[i]-l[i]);for(let i=n;i<c.length;i++){let s=0,mx=-1e18,mn=1e18;for(let j=i-n+1;j<=i;j++){s+=tr[j];mx=Math.max(mx,h[j]);mn=Math.min(mn,l[j])}o[i]=mx>mn?100*Math.log10(s/(mx-mn))/Math.log10(n):null}return o}
+function stochRsi(c,rn,sn,kn,dn){const r=rsi(c,rn),st=Array(c.length).fill(null);for(let i=0;i<c.length;i++){if(i<rn+sn-1||r[i]==null)continue;let mx=-1,mn=101;for(let j=i-sn+1;j<=i;j++){if(r[j]==null){mx=null;break}mx=Math.max(mx,r[j]);mn=Math.min(mn,r[j])}if(mx===null)continue;st[i]=mx>mn?100*(r[i]-mn)/(mx-mn):50}
+ const sm=(a,n)=>{const o=Array(a.length).fill(null);for(let i=0;i<a.length;i++){let s=0,k=0;for(let j=i-n+1;j<=i;j++){if(j<0||a[j]==null){k=-1;break}s+=a[j];k++}if(k===n)o[i]=s/n}return o};
+ const K=sm(st,kn);return [K,sm(K,dn)]}
+
+// ---------- UI ----------
+function chipsUI(){const el=document.getElementById('chips');el.innerHTML='';IND.forEach(([k,n])=>{const b=document.createElement('button');b.className='chip'+(on[k]?' on':'');b.textContent=n;b.onclick=()=>{on[k]=!on[k];LS.set('on',on);chipsUI();rysuj()};el.appendChild(b)});
+ const s=document.getElementById('set');s.innerHTML='';[['sma','SMA okresy'],['ema','EMA okresy'],['bb','Bollinger n,σ'],['macd','MACD'],['chop','CHOP n'],['srsi','StochRSI'],['rsi','RSI n']].forEach(([k,n])=>{const L=document.createElement('label');L.innerHTML=n+' ';const i=document.createElement('input');i.value=par[k];i.style.width=(par[k].length*9+24)+'px';i.onchange=()=>{par[k]=i.value.replace(/\s/g,'')||DEF[k];LS.set('par',par);rysuj()};L.appendChild(i);s.appendChild(L)});
+ const r=document.createElement('button');r.textContent='Domyślne';r.onclick=()=>{par=Object.assign({},DEF);LS.set('par',par);chipsUI();rysuj()};s.appendChild(r)}
+function favUI(){const el=document.getElementById('ulub');el.innerHTML='';fav.forEach(t=>{const b=document.createElement('button');b.textContent=t;if(t===cur)b.className='on';b.onclick=()=>otworz(t);el.appendChild(b)});document.getElementById('bfav').textContent=fav.includes(cur)?'★':'☆'}
+document.getElementById('bfav').onclick=()=>{if(!cur)return;fav=fav.includes(cur)?fav.filter(x=>x!==cur):[...fav,cur];LS.set('fav',fav);favUI()};
+const IVS=[['m15','15m'],['m30','30m'],['h1','1h'],['h4','4h'],['d','1D'],['w','1W']];
+function ivUI(){const el=document.getElementById('ivs');el.innerHTML='';IVS.forEach(([k,n])=>{const b=document.createElement('button');b.textContent=n;b.style.marginRight='4px';if(k===iv)b.className='on';b.onclick=()=>{iv=k;LS.set('iv',iv);ivUI();rysuj()};el.appendChild(b)})}
+const IVN=Object.fromEntries(IVS);
+function tydzien(d){const o=[];let cur=null,key=null;d.forEach(r=>{const dt=new Date(r[0]+'T00:00:00Z');const dd=(dt.getUTCDay()+6)%7;const mon=new Date(dt-dd*864e5).toISOString().slice(0,10);if(mon!==key){if(cur)o.push(cur);key=mon;cur=[mon,r[1],r[2],r[3],r[4],r[5]]}else{cur[2]=Math.max(cur[2],r[2]);cur[3]=Math.min(cur[3],r[3]);cur[4]=r[4];cur[5]+=r[5]}});if(cur)o.push(cur);return o}
+const q=document.getElementById('q');
+q.addEventListener('change',()=>{const v=q.value.trim().toUpperCase();const f=LISTA.find(s=>s.t===v)||LISTA.find(s=>(s.t+' '+s.n).toUpperCase().includes(v));if(f)otworz(f.t);q.value=''});
+window.addEventListener('hashchange',()=>{const t=location.hash.slice(1).toUpperCase();if(t&&t!==cur)otworz(t)});
+
+async function otworz(t){cur=t;LS.set('cur',t);if(location.hash.slice(1)!==t)history.replaceState(null,'','#'+t);favUI();
+ const s=LISTA.find(x=>x.t===t);document.getElementById('nm').innerHTML=`${t} <small>${s?s.n:''}</small>`;
+ if(!CACHE[t]){try{const r=await fetch('dane/'+t+'.json?v='+(window.STAN||''));if(!r.ok)throw 0;CACHE[t]=await r.json()}catch(e){document.getElementById('panes').innerHTML='<p class="mut">Brak danych dla '+t+'. Spółki spoza listy skanera pojawią się po dodaniu ich do skanera.</p>';document.getElementById('stan').innerHTML='';return}}
+ rysuj()}
+
+function nowyChart(h,label,priceScale){const box=document.createElement('div');box.className='pane';box.style.height=h+'px';const lab=document.createElement('div');lab.className='lab';lab.innerHTML=label;box.appendChild(lab);document.getElementById('panes').appendChild(box);
+ const ch=LightweightCharts.createChart(box,{height:h,layout:{background:{color:'transparent'},textColor:C.tx,fontSize:11,attributionLogo:charts.length===0},grid:{vertLines:{color:C.grid},horzLines:{color:C.grid}},rightPriceScale:{borderColor:'#2a2f3a',minimumWidth:72,...(priceScale||{})},timeScale:{borderColor:'#2a2f3a',timeVisible:!['d','w'].includes(iv),secondsVisible:false,rightOffset:3},crosshair:{mode:0},handleScroll:true,handleScale:true,localization:{locale:'pl-PL'}});
+ charts.push(ch);return {ch,lab}}
+const pts=(T,a)=>a.map((v,i)=>v==null||!isFinite(v)?{time:T[i]}:{time:T[i],value:v});
+const lvl=(ch,s,v,col)=>s.createPriceLine({price:v,color:col||'#555b68',lineWidth:1,lineStyle:2,axisLabelVisible:false});
+const f2=v=>v==null?'–':(Math.abs(v)>=100?v.toFixed(1):v.toFixed(2));
+
+function rysuj(){if(!cur||!CACHE[cur])return;charts.forEach(c=>c.remove());charts=[];document.getElementById('panes').innerHTML='';
+ let raw=iv==='w'?tydzien(CACHE[cur].d):CACHE[cur][iv];let zast=false;if(!raw||!raw.length){raw=CACHE[cur].d;zast=true}const intra=!['d','w'].includes(iv)&&!zast;
+ const T=raw.map(r=>r[0]),O=raw.map(r=>r[1]),H=raw.map(r=>r[2]),L=raw.map(r=>r[3]),Cc=raw.map(r=>r[4]),V=raw.map(r=>r[5]),n=Cc.length,last=n-1;
+ const stan=[];const narrow=window.innerWidth<600;
+ // główny
+ const M=nowyChart(narrow?320:400,`<b>${cur}</b> ${zast?'1D':IVN[iv]} · ${f2(Cc[last])} zł`);
+ const cs=M.ch.addCandlestickSeries({upColor:C.up,downColor:C.dn,borderUpColor:C.up,borderDownColor:C.dn,wickUpColor:C.up,wickDownColor:C.dn});
+ cs.setData(raw.map(r=>({time:r[0],open:r[1],high:r[2],low:r[3],close:r[4]})));
+ let lg=[];
+ if(on.sma){par.sma.split(',').map(Number).filter(x=>x>1).forEach((p,k)=>{const a=sma(Cc,p);M.ch.addLineSeries({color:SMAC[k%5],lineWidth:p>=100?2:1,priceLineVisible:false,lastValueVisible:false}).setData(pts(T,a));lg.push(`<span style="color:${SMAC[k%5]}">SMA${p} ${f2(a[last])}</span>`);
+   if(a[last]!=null&&(p===200||p===100)){const nad=Cc[last]>a[last];stan.push([nad?'g':'r',`${nad?'nad':'pod'} SMA${p} (${((Cc[last]/a[last]-1)*100).toFixed(1)}%)`])}})}
+ if(on.ema){par.ema.split(',').map(Number).filter(x=>x>1).forEach((p,k)=>{const a=ema(Cc,p);M.ch.addLineSeries({color:['#e0e0e0','#9be564','#ffd166'][k%3],lineWidth:1,lineStyle:1,priceLineVisible:false,lastValueVisible:false}).setData(pts(T,a));lg.push(`EMA${p} ${f2(a[last])}`)})}
+ if(on.bb){const [bn,bk]=par.bb.split(',').map(Number);const m=sma(Cc,bn||20),sd=std(Cc,bn||20),k=bk||2;const up=m.map((v,i)=>v==null?null:v+k*sd[i]),dn=m.map((v,i)=>v==null?null:v-k*sd[i]);
+   [up,m,dn].forEach((a,j)=>M.ch.addLineSeries({color:'#6c7a96',lineWidth:1,lineStyle:j===1?2:0,priceLineVisible:false,lastValueVisible:false}).setData(pts(T,a)));
+   const szer=(up[last]-dn[last])/m[last]*100;lg.push(`BB szer. ${szer.toFixed(1)}%`)}
+ if(on.hi52&&(iv==='d'||iv==='w')){const w=Math.min(iv==='w'?52:250,n);const hi=Math.max(...H.slice(n-w));lvl(M.ch,cs,hi,'#f5b84b');const od=(Cc[last]/hi-1)*100;lg.push(`<span style="color:#f5b84b">szczyt 52t ${f2(hi)} (${od.toFixed(1)}%)</span>`);if(od>-2)stan.push(['y','przy szczycie 52 tyg.'])}
+ M.lab.innerHTML+='<br>'+lg.join(' · ');
+ // wolumen
+ if(on.vol){const P=nowyChart(narrow?90:100,'Wolumen');const s=P.ch.addHistogramSeries({priceFormat:{type:'volume'},priceLineVisible:false,lastValueVisible:false});s.setData(raw.map((r,i)=>({time:r[0],value:r[5],color:r[4]>=r[1]?'rgba(61,220,151,.5)':'rgba(255,107,107,.5)'})));const vm=sma(V,20);P.ch.addLineSeries({color:'#f5b84b',lineWidth:1,priceLineVisible:false,lastValueVisible:false}).setData(pts(T,vm));const rel=V[last]/vm[last];P.lab.innerHTML=`Wolumen · <b>${rel?rel.toFixed(1):'–'}×</b> średniej 20`;if(rel>2)stan.push(['y',`wolumen ${rel.toFixed(1)}× średniej`])}
+ // MACD
+ if(on.macd){const [a,b,c]=par.macd.split(',').map(Number);const m1=ema(Cc,a||12),m2=ema(Cc,b||26),mac=m1.map((v,i)=>v==null||m2[i]==null?null:v-m2[i]);const first=mac.findIndex(v=>v!=null);const sig=Array(n).fill(null);if(first>=0){const e=ema(mac.slice(first),c||9);e.forEach((v,i)=>sig[first+i]=v)}const hist=mac.map((v,i)=>v==null||sig[i]==null?null:v-sig[i]);
+   const P=nowyChart(narrow?110:130,'');P.ch.addHistogramSeries({priceLineVisible:false,lastValueVisible:false}).setData(hist.map((v,i)=>v==null?{time:T[i]}:{time:T[i],value:v,color:v>=0?(hist[i-1]!=null&&v<hist[i-1]?'rgba(61,220,151,.45)':'#3ddc97'):(hist[i-1]!=null&&v>hist[i-1]?'rgba(255,107,107,.45)':'#ff6b6b')}));
+   P.ch.addLineSeries({color:'#4fa3ff',lineWidth:1,priceLineVisible:false,lastValueVisible:false}).setData(pts(T,mac));P.ch.addLineSeries({color:'#f5b84b',lineWidth:1,priceLineVisible:false,lastValueVisible:false}).setData(pts(T,sig));
+   let cross='';for(let i=last;i>last-5&&i>0;i--){if(hist[i]!=null&&hist[i-1]!=null&&Math.sign(hist[i])!==Math.sign(hist[i-1])){cross=hist[i]>0?'przecięcie w górę':'przecięcie w dół';stan.push([hist[i]>0?'g':'r',`MACD ${cross} (${last-i===0?'ostatnia świeca':last-i+' św. temu'})`]);break}}
+   P.lab.innerHTML=`MACD ${par.macd} · <b>${f2(mac[last])}</b> / sygn. ${f2(sig[last])}`}
+ // CHOP
+ if(on.chop){const cn=Number(par.chop)||14,a=chop(H,L,Cc,cn);const P=nowyChart(narrow?100:110,'',{scaleMargins:{top:.1,bottom:.1}});const s=P.ch.addLineSeries({color:'#c77dff',lineWidth:1.5,priceLineVisible:false,lastValueVisible:false});s.setData(pts(T,a));lvl(P.ch,s,61.8,'#7d662e');lvl(P.ch,s,38.2,'#2e7d5b');
+   const v=a[last];const opis=v==null?'':v>61.8?'konsolidacja (chop)':v<38.2?'silny trend':'przejściowo';P.lab.innerHTML=`CHOP ${cn} · <b>${f2(v)}</b> ${opis}`;if(v!=null)stan.push([v>61.8?'y':v<38.2?'g':'',`CHOP ${v.toFixed(0)} – ${opis}`]);
+   // wyjście z konsolidacji
+   for(let i=last;i>last-3&&i>0;i--){if(a[i]!=null&&a[i-1]!=null&&a[i-1]>61.8&&a[i]<=61.8){stan.push(['g','CHOP wychodzi z konsolidacji']);break}}}
+ // Stoch RSI
+ if(on.srsi){const [r1,s1,k1,d1]=par.srsi.split(',').map(Number);const [K,D]=stochRsi(Cc,r1||14,s1||14,k1||3,d1||3);const P=nowyChart(narrow?100:110,'');const s=P.ch.addLineSeries({color:'#4fa3ff',lineWidth:1.5,priceLineVisible:false,lastValueVisible:false});s.setData(pts(T,K));P.ch.addLineSeries({color:'#f5b84b',lineWidth:1,priceLineVisible:false,lastValueVisible:false}).setData(pts(T,D));lvl(P.ch,s,80);lvl(P.ch,s,20);
+   const k=K[last],d=D[last];P.lab.innerHTML=`Stoch RSI ${par.srsi} · K <b>${f2(k)}</b> D ${f2(d)}`;
+   if(k!=null){if(k<20)stan.push([K[last-1]!=null&&k>K[last-1]&&k>d?'g':'y',`StochRSI wyprzedany (${k.toFixed(0)})${k>d?' – zawraca w górę':''}`]);else if(k>80)stan.push(['r',`StochRSI wykupiony (${k.toFixed(0)})`])}}
+ // RSI
+ if(on.rsi){const rn=Number(par.rsi)||14,a=rsi(Cc,rn);const P=nowyChart(narrow?90:100,'');const s=P.ch.addLineSeries({color:'#7ee0d0',lineWidth:1.5,priceLineVisible:false,lastValueVisible:false});s.setData(pts(T,a));lvl(P.ch,s,70);lvl(P.ch,s,30);P.lab.innerHTML=`RSI ${rn} · <b>${f2(a[last])}</b>`}
+ if(on.rsi2){const a=rsi(Cc,2);const P=nowyChart(narrow?90:100,'');const s=P.ch.addLineSeries({color:'#ff8fab',lineWidth:1,priceLineVisible:false,lastValueVisible:false});s.setData(pts(T,a));lvl(P.ch,s,90);lvl(P.ch,s,10);P.lab.innerHTML=`RSI2 · <b>${f2(a[last])}</b> (nasz sygnał: &lt;10)`;if(a[last]<10)stan.push(['g',`RSI2 ${a[last].toFixed(0)} – wyprzedanie`])}
+ // synchronizacja osi czasu
+ let lock=false;charts.forEach(a=>a.timeScale().subscribeVisibleLogicalRangeChange(r=>{if(lock||!r)return;lock=true;charts.forEach(b=>{if(b!==a)b.timeScale().setVisibleLogicalRange(r)});lock=false}));
+ const pokaz=iv==='w'?n:iv==='d'?(narrow?120:180):(narrow?90:150);charts[0].timeScale().setVisibleLogicalRange({from:Math.max(0,n-pokaz),to:n+2});
+ // stan
+ const ch1=(Cc[last]/Cc[last-1]-1)*100;stan.unshift([ch1>=0?'g':'r',`${ch1>=0?'+':''}${ch1.toFixed(2)}% ostatnia świeca`]);
+ document.getElementById('stan').innerHTML=stan.map(([c,t])=>`<span class="st ${c}">${t}</span>`).join('');
+ const tl=T[last];document.getElementById('info').textContent='Ostatnia świeca: '+(typeof tl==='number'?new Date(tl*1000).toISOString().slice(0,16).replace('T',' '):tl)+(zast?' (brak danych '+IVN[iv]+' – pokazuję 1D; dane intraday pojawią się po najbliższym uruchomieniu skanera)':'');
+}
+window.addEventListener('resize',()=>{clearTimeout(window._rt);window._rt=setTimeout(rysuj,250)});
+
+(async()=>{chipsUI();ivUI();
+ try{const r=await fetch('dane/lista.json?'+Date.now());const j=await r.json();LISTA=j.spolki;window.STAN=j.stan;document.getElementById('ls').innerHTML=LISTA.map(s=>`<option value="${s.t}">${s.n}</option>`).join('')}catch(e){document.getElementById('nm').textContent='Dane jeszcze się nie wygenerowały – uruchom skaner.'}
+ otworz((location.hash.slice(1)||LS.get('cur','PKN')).toUpperCase())})();
+</script></body></html>
