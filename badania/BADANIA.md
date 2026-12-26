@@ -165,6 +165,21 @@ Dane: yfinance dzienne 140 spółek z TICKERY 2013–12.2026 (trening 2013–21 
 - W skanerze od 26.12: na kartach reguł odbicia dopisek 🎯 z ceną limitu. Ranking i dziennik bez zmian.
 - **Do przeglądu tygodnia (agent niedzielny):** z docs/dziennik_sygnalow.csv dla typów rsi2, 5spadkow, cofniecie policz też wariant „limit 0,97 × kurs, tylko sesja t+1” (wypełniony, gdy minimum ≤ limit; cena = min(otwarcie, limit); to samo wyjście) i porównaj z kupnem na otwarciu. Ocena po ok. 30 wypełnieniach.
 
+## 💼 Cały skaner jako jeden portfel + filtry strat + spółki podupadłe – badanie 26.12.2026
+Symulacja dzień po dniu 2014–12.2026 (reguły i ranking jak w skaner.py, bez insiderów i ⭐), 5 miejsc po 20% (połowa przy ATR > 5%), koszt 0,4%, wycena codzienna. Skrypty: `badania/skrypty/portfel_sim.py`, `2026-12-26_portfel_*.py`. Filtry wybrane na 2014–21, sprawdzone na 2022–26 (test nie jest w pełni „czysty” – znaliśmy wcześniejsze badania z całego okresu).
+| Wariant | rocznie (2014–21 / 2022–26) | najgłębsze obsunięcie | zyskowne | śr. kapitał w grze |
+|---|---|---|---|---|
+| TOP 5 przed zmianami | 11,5% (8,9 / 15,7) | −58% | 69% | 61% |
+| 139 spółek po równo | 14,0% (10,5 / 19,6) | −48% | – | 100% |
+| **PLAN: odbicia + filtry + limit −3%** | **19,1% (16,1 / 24,3)** | **−25%** | **85%** | **14%** |
+- **Wniosek główny: stary TOP 5 grany w całości NIE bił rynku** (choć losowe spółki z tymi samymi wyjściami dawały ok. −15% rocznie). Pojedyncze reguły mają przewagę, ale szkodziły: 🌀 CHOP, 📈 wybicia (kapitał zajęty, 45% zyskownych) i odbicia słabych spółek.
+- **Filtry:** 🔥 panika i 📉 RSI2 tylko w górnej połowie momentu 6 mies. (zwrot od t−130 do t−10); panika i 🚀 wystrzał bez dołka 52 tyg.; wystrzał tylko nad SMA200; CHOP poza TOP 5. Panika z dołkiem 52 tyg.: −2,1% / +0,8%, 16% / 6% strat >10%; bez dołka +0,8% / +1,0%. (Hipoteza 10 częściowo rozstrzygnięta.)
+- **Odporność planu:** koszt 0,8% → 13,6% rocznie, 1,2% → 8,4%; 10 miejsc po 10% → 10,2%, obsunięcie −13%; połowa miejsc przy rynku pod SMA200 → 19,3%, −23%. Najgorsza transakcja −45%, najgorszy miesiąc −10% (02.2022). Lata na minusie: 2019 (−8%), 2022 (−11%).
+- **Spółki podupadłe (zamiast wycofanych):** stooq zablokowany, Yahoo nie ma spółek wycofanych. Szeroka lista 366 spółek, w tym 73 spoza skanera po spadku >80%: plan 21,5% rocznie, obsunięcie −32%. Sztuczne bankructwa (−70%) ok. 2,5% rocznie na pozycję: bez zmian; 22% rocznie: 17%. Prawdziwego testu na wycofanych nadal brak.
+- **Na żywo (133 zamknięte od 12.11):** sygnały spełniające plan (kupno na otwarciu) 51 szt., 88% zyskownych, śr. +1,8%, najgorsza −8,5%; wszystkie 77%, +1,2%, najgorsza −41%. Mała próba, filtry dobrane po fakcie.
+- Dane: MOL w skanerze to węgierski koncern (Yahoo podaje ujemne ceny), nie Molecure (MOC) – usunięty.
+- W skanerze: plakietki „w planie / poza planem”, dopisek 🧹, strona docs/plan.html. **Agent niedzielny:** podawaj osobno wynik sygnałów w planie i poza planem.
+
 ## Kolejka hipotez do zbadania (agent badawczy bierze pierwszą niezbadaną)
 4. Reakcja na raporty kwartalne: luka po raporcie i dryf w kolejnych 5–10 sesjach. **29.11.2026: brak danych** – historii dat raportów nie da się pobrać z tego środowiska (Yahoo earnings_dates, bankier.pl, gpw.pl zablokowane przez proxy; t.calendar daje tylko najbliższą datę). Potrzebne źródło dat (np. plik CSV z kalendarzem raportów od Adama albo zbieranie dat na żywo przez skaner od teraz).
 9. Przełom roku: czy efekt 27.12→15.01 jest silniejszy dla małych spółek / przegranych roku po odjęciu rynku; jak wyglądał w latach 2005–2012.
@@ -174,6 +189,7 @@ Dane: yfinance dzienne 140 spółek z TICKERY 2013–12.2026 (trening 2013–21 
 15. 🩸 Luka paniki – wykonanie przed otwarciem: czy da się przewidzieć dzień luki paniki przed 9:00 (S&P/kontrakty < −2%, VIX, DAX rano, kurs ostatniej świecy) i czy zlecenia z limitem −4…−7% poniżej zamknięcia, złożone przed otwarciem na zmienne płynne spółki (wysoka beta do rynku), łapią efekt z badania 20.12 bez kupowania w zwykłe dni (wtedy luka ≤ −4% po otwarciu dalej traci).
 
 ## Dziennik prac (najnowsze na górze)
+- 2026-12-26: symulacja całego skanera jako portfela: stary TOP 5 11,5%/rok i −58% (gorzej niż rynek 14%), po filtrach i limitach 19,1% i −25%; filtry + plan.html w skanerze; MOL usunięty.
 - 2026-12-26: nowe taktyki – 🎯 limit −3% dla reguł odbicia działa (+2,8% / +2,3% na transakcję vs +0,9% / +0,7%), hipotezy 13 (nie) i 14 (tak) zamknięte; luka na wolumenie, IBS, SMA20 – odrzucone.
 - 2026-12-26: harmonogram – sesja.yml odświeża skaner 9:20–16:20 co godzinę i o 17:35 (cron GitHuba spóźniał się 5–7 h). Naprawione: 18 ze 133 zamkniętych transakcji w dzienniku miało kurs wyjścia ze środka sesji (skan ok. 16:00) zamiast z zamknięcia; stare wpisy bez zmian, średnia różnica ok. −0,5 pkt na tych 18.
 - 2026-12-23: debata agentów – MQR (TOP 5 #2, 🚀 wystrzał): poważne zastrzeżenia – aktywne ostrzeżenie dołka 52 tyg., niewyjaśniony wystrzał 22.12 (+25%), NWZ 12.01.2027 z uchwałą o „dalszym istnieniu Spółki”, emisja S przy free floacie ~9%; unieważnia kurs < 0,97 zł lub komunikat o emisji przed 12.01. CMP: z zastrzeżeniami (wystrzał = wejście do mWIG40).

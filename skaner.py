@@ -52,7 +52,7 @@ TICKERY = """
 11B 1AT ABE ACP ACT AGO ALE ALR AMC ANR APR APT ART ASB ASE AST ATC ATR ATT BCX BDF BDX
 BFT BHW BLO BMC BNP BRS CAR CBF CDR CIG CLD CLN CMP COG CPS CRI CRJ CRQ CTX DAD DAT DBC
 DIA DIG DNP DOM DVL EAT EBP ELT ENA ENG ENT EUR FRO GNS GPP GPW GRN GRX HUG ICE ING JSW
-KGH KGN KPL KRU KTY LBW LMU LPP LWB MBK MBR MDG MDI MDV MIL MOC MOL MQR MRB MRC MUR NEU
+KGH KGN KPL KRU KTY LBW LMU LPP LWB MBK MBR MDG MDI MDV MIL MOC MQR MRB MRC MUR NEU
 NWG ODL OML OPL OPN PAS PBX PCO PCR PEO PEP PGE PKN PKO PKP PLW PXM PZU QRS RBW ROB RVU
 S2B SCP SCW SEL SGN SLV SNT STX TEN TOA TOR TPE TRK TRN TXT UNT VGO VOT VOX VRC WAS WLT
 WPL XTB XTP ZAB ZRE NTT SEV APE
@@ -68,7 +68,7 @@ SEKTORY = {
     "IT sprzęt (AI, pamięci)": "ASB ABE ACT NTT",
     "IT i software": "ACP TXT CBF SEV ASE DAT ICE SGN WAS CMP 1AT",
     "Gry": "CDR TEN 11B PLW HUG CIG BLO CRJ",
-    "Biotech": "SLV RVU SCP MOL CLN GNS",
+    "Biotech": "SLV RVU SCP MOC CLN GNS",
     "Zdrowie i medtech": "NEU MRC SNT VOX MDG DIA",
     "Handel": "DNP ALE PCO EUR APR CAR AMC ZAB",
     "Odzież": "LPP CCC VRG ANR",
@@ -121,7 +121,7 @@ BANKIER_TICKER = {
     "GRENEVIA": "GRN", "GREENX": "GRX", "HUUUGE": "HUG", "ICECODE": "ICE", "INGBSK": "ING", "JSW": "JSW",
     "KGHM": "KGH", "KOGENERA": "KGN", "KINOPOL": "KPL", "KRUK": "KRU", "KETY": "KTY", "LUBAWA": "LBW",
     "LPP": "LPP", "BOGDANKA": "LWB", "MBANK": "MBK", "MOBRUK": "MBR", "MEDICALG": "MDG", "MDIENERGIA": "MDI",
-    "MILLENNIUM": "MIL", "MOLECURE": "MOL", "MIRBUD": "MRB", "MERCATOR": "MRC", "MURAPOL": "MUR",
+    "MILLENNIUM": "MIL", "MOLECURE": "MOC", "MIRBUD": "MRB", "MERCATOR": "MRC", "MURAPOL": "MUR",
     "NEUCA": "NEU", "NEWAG": "NWG", "ODLEWNIE": "ODL", "ORANGEPL": "OPL", "OPONEO.PL": "OPN", "PASSUS": "PAS",
     "PEKABEX": "PBX", "PEPCO": "PCO", "PCCROKITA": "PCR", "PEKAO": "PEO", "PEP": "PEP", "PGE": "PGE",
     "PKNORLEN": "PKN", "PKOBP": "PKO", "PKPCARGO": "PKP", "PLAYWAY": "PLW", "POLIMEXMS": "PXM", "PZU": "PZU",
@@ -457,10 +457,29 @@ def analiza(t, D, H, panika_rynku, r2_rynku=50.0, wymus=False):
             stop=f"awaryjny {zl(stop_awaryjny)}", slabe=blisko,
             opis=f"RSI2 = {r2:.1f}, kurs nad SMA200" + (f", {pct(od52)} od rocznego szczytu." if np.isfinite(od52) else ".")))
 
+    # 🧹 filtry z badania 26.12.2026 (portfel 2014–2026): takie sygnały robiły większość dużych strat
+    mom = MOMENT.get(t)
+    slaby_moment = mom is None or mom < 0.5
+    for m in mod:
+        pow = []
+        if m["typ"] in ("panika", "rsi2") and slaby_moment:
+            pow.append("spółka słabsza od połowy rynku przez ostatnie pół roku")
+        if m["typ"] in ("panika", "wystrzal") and dolek52:
+            pow.append("świeży dołek 52 tyg.")
+        if m["typ"] == "wystrzal" and not nad200:
+            pow.append("kurs pod SMA200")
+        if m["typ"] == "chop":
+            pow.append("ta reguła w 13-letniej symulacji portfela pogarszała wynik")
+        if pow:
+            m["slabe"] = m["poza"] = True
+            m["opis"] += f" 🧹 <b>Poza planem:</b> {', '.join(pow)}."
+        elif m["typ"] == "wybicie":
+            m["opis"] += " ℹ️ Wybicia są poza planem gry – to osobna, bardziej ryzykowna gra (zyskowna co druga transakcja)."
+
     # 🎯 wejście z limitem 3% poniżej zamknięcia (badanie 26.12.2026) – informacja przy regułach odbicia
     for m in mod:
         if m["typ"] in ("rsi2", "5spadkow", "cofniecie") and not SESJA.get("trwa"):
-            m["opis"] += (f" 🎯 <b>Wariant z limitem (w obserwacji):</b> zlecenie kupna {zl(close * 0.97)} (−3% od zamknięcia), ważne "
+            m["opis"] += (f" 🎯 <b>Według planu:</b> zlecenie kupna z limitem {zl(close * 0.97)} (−3% od zamknięcia), ważne "
                           f"tylko {nastepna_sesja(pd.Timestamp(D.index[-1]).date()):%d.%m}; niewypełnione – odpuść. W testach wchodzi ok. co "
                           "trzecie, ale średni zysk na transakcję jest 2–3× większy niż przy kupnie na otwarciu.")
 
@@ -606,6 +625,7 @@ NAZWA = {"panika": "Odbicie po panice na rynku", "wystrzal": "Wejście na korekc
 INSIDERZY = {}
 BRAK_POZ = []
 DEBATY = {}
+MOMENT = {}  # spółka -> miejsce (0–1) w rankingu siły z ostatnich ~6 miesięcy, ustawiane w main()
 SESJA = {"kup": "jutro na otwarciu"}  # ustawiane w main() wg daty danych
 
 # dni bez sesji na GPW (poza weekendami)
@@ -709,7 +729,7 @@ def ocena(r):
     kup = [m for m in r["mod"] if m.get("aktywny", True)]
     if not kup:
         return None, None
-    m = max(kup, key=lambda m: PRIORYTET[m["typ"]])
+    m = max(kup, key=lambda m: (not m.get("poza"), PRIORYTET[m["typ"]]))
     p = float(PRIORYTET[m["typ"]])
     if m.get("slabe"):          # wybicie nie na roczny szczyt / RSI2 tuż pod szczytem – w testach słabe
         p -= 18
@@ -753,6 +773,7 @@ def karta_top(i, r):
         bd.append(f'<span class="bd">historia tej spółki: {r["sr_hist"]:+.1f}% śr. z {r["n_hist"]}</span>'.replace(".", ",", 1))
     bd.append(f'<span class="bd">zmienność dzienna {r["atr"]:.1f}%</span>'.replace(".", ","))
     bd.insert(0, pozycja(r))
+    bd.insert(0, '<span class="bd y">poza planem gry</span>' if m["typ"] == "wybicie" else '<span class="bd g">✅ w planie gry</span>')
     ostrz = "".join(f'<div class="ost">{html.escape(x)}</div>' for x in r["ostrz"])
     return (f'<div class="top{" r1" if i == 0 else ""}"><div class="nr">{i + 1}</div><div class="tb">'
             f'<div class="th"><a href="{tv}" target="_blank">{r["spolka"]}</a><a class="wyk" href="wykresy.html#{r["spolka"]}" title="wykres z naszymi wskaźnikami">📈</a><span class="sila" title="siła sygnału">{kropki(p)}</span>'
@@ -903,7 +924,7 @@ def raport(wyniki, plik, rynek, sektory, panika, wyniki_html="", pozycje=()):
     wersja = int(dt.datetime.now().timestamp())
     strona = f"""<!doctype html><html lang="pl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Skaner GPW</title><style>{CSS}</style></head>
-<body><div class="wrap"><h1>Skaner GPW <a class="tabw" href="wykresy.html">📈 Wykresy</a></h1>
+<body><div class="wrap"><h1>Skaner GPW <a class="tabw" href="wykresy.html">📈 Wykresy</a> <a class="tabw" href="plan.html">📋 Plan gry</a></h1>
 <div class="sub">Stan na {teraz}<b id="wiek"></b> · {len(wyniki)} spółek · kliknij nazwę spółki, żeby otworzyć wykres</div>
 {dane_html}
 <div class="box {rk}">{rynek[1]}</div>{pan}{sezon}
@@ -1168,7 +1189,7 @@ def alerty(wyniki, panika, plik_stanu="docs/alerty.json", pozycje=()):
     czysc = lambda x: re.sub(r"<[^>]+>", "", x).replace("&gt;", ">").replace("&lt;", "<")
     nowe = []
     # w trakcie sesji świeca jest niepełna – sygnałów kupna nie wysyłamy (tylko alerty o posiadanych pozycjach)
-    kandydaci = [] if SESJA.get("trwa") else [r for r in wyniki if r.get("_p") is not None and r["_p"] >= 80]
+    kandydaci = [] if SESJA.get("trwa") else [r for r in wyniki if r.get("_p") is not None and r["_p"] >= 80 and not r["_m"].get("poza")]
     if SESJA.get("trwa"):
         print("alerty: sesja trwa – sygnały kupna wyślę po zamknięciu")
     for r in sorted(kandydaci, key=lambda r: -r["_p"]):
@@ -1264,6 +1285,14 @@ def main():
             mom.setdefault(SEKTOR_SPOLKI.get(t, "Inne"), []).append(m * 100)
     sektory = sorted(((k, float(np.median(v))) for k, v in mom.items() if k != "Inne"), key=lambda x: -x[1])
     msc = {k: i + 1 for i, (k, _) in enumerate(sektory)}
+
+    # siła spółki: zmiana z ~6 miesięcy bez ostatnich 2 tygodni, miejsce wśród płynnych spółek
+    sila = {}
+    for s, df in D.items():
+        c = df["Close"]
+        if len(c) > 131 and (c * df["Volume"]).tail(20).median() >= MIN_OBROT:
+            sila[s[:-3]] = float(c.iloc[-11] / c.iloc[-131] - 1)
+    MOMENT.update(pd.Series(sila).rank(pct=True).to_dict())
 
     ostatnia = max(df.index[-1] for df in D.values())
     from zoneinfo import ZoneInfo

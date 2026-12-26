@@ -1,0 +1,44 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Plan gry – Skaner GPW</title>
+<style>:root{--bg:#0f1115;--card:#171a21;--tx:#eef0f4;--mut:#9aa1b1;--ln:#2a2f3a;--acc:#3ddc97;--warn:#f5b84b;--bad:#f06a6a}
+@media (prefers-color-scheme: light){:root{--bg:#f4f5f7;--card:#fff;--tx:#12151c;--mut:#5d6474;--ln:#e0e3e9;--acc:#0e9a63;--warn:#b77c08;--bad:#d03f3f}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,Segoe UI,Arial,sans-serif}.wrap{max-width:820px;margin:0 auto;padding:18px 16px 40px}
+h1{margin:0 0 4px;font-size:22px}h1 a{font-size:.55em;margin-left:8px;padding:4px 10px;border:1px solid var(--ln);border-radius:8px;color:var(--acc);text-decoration:none;vertical-align:middle}
+h2{font-size:18px;margin:26px 0 10px}.mut{color:var(--mut);font-size:14px}ol,ul{padding-left:22px;margin:0}li{margin:7px 0}
+.tw{overflow-x:auto;background:var(--card);border:1px solid var(--ln);border-radius:12px}table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--ln);vertical-align:top}tr:last-child td{border-bottom:0}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{padding:12px 14px;border-radius:12px;border:1px solid var(--ln);background:var(--card);margin:10px 0}.box.w{border-color:var(--warn)}
+input{background:var(--bg);color:var(--tx);border:1px solid var(--ln);border-radius:8px;padding:9px 10px;font-size:16px;width:140px}#wyn{margin-top:10px}#wyn b{color:var(--acc)}</style></head><body><div class="wrap">
+<h1>📋 Plan gry <a href="index.html">← Skaner</a> <a href="wykresy.html">📈 Wykresy</a></h1>
+<div class="mut">Zasady z symulacji całego skanera na latach 2014–2026. Stan na 26.12.2026.</div>
+
+<h2>Wieczorem, po skanie o 17:35</h2>
+<ol><li>Bierzesz tylko sygnały z TOP 5 z zieloną plakietką „✅ w planie gry”.</li>
+<li>Najwyżej <b>5 pozycji naraz</b>, każda to 1/5 kapitału przeznaczonego na skaner. Przy zmienności dziennej ponad 5% – połowa tego.</li>
+<li>Gdy skaner pokazuje, że rynek jest pod SMA200, otwierasz najwyżej połowę pozycji.</li>
+<li>Brak sygnału to brak transakcji. W symulacji średnio pracowało tylko ok. 14% kapitału.</li></ol>
+
+<h2>Kupno i sprzedaż</h2>
+<div class="tw"><table><tr><th>Sygnał</th><th>Kupno</th><th>Sprzedaż</th></tr>
+<tr><td>📉 Mocne cofnięcie</td><td>limit 3% pod zamknięciem, tylko na następną sesję</td><td>limit +3%, najpóźniej na zamknięciu 10. sesji</td></tr>
+<tr><td>📉 RSI2<br>📉 5 spadków</td><td>limit 3% pod zamknięciem, tylko na następną sesję</td><td>gdy RSI2 &gt; 70, najpóźniej na zamknięciu 7. sesji</td></tr>
+<tr><td>🚀 Wystrzał</td><td>dwa limity po pół pozycji (38,2% i 61,8% korekty), ceny są na karcie</td><td>limit +2% od każdej ceny zakupu, najpóźniej 10. sesja</td></tr>
+<tr><td>🔥 Panika</td><td>na otwarciu następnej sesji, bez limitu</td><td>limit +3%, najpóźniej na zamknięciu 10. sesji</td></tr></table></div>
+
+<h2>Czego nie robisz</h2>
+<ul><li>Nie gonisz spółki, której limit się nie wypełnił.</li><li>Nie bierzesz sygnałów oznaczonych „🧹 Poza planem”.</li><li>Nie przedłużasz pozycji po ostatniej sesji z karty.</li><li>Nie dokładasz do stratnej pozycji.</li></ul>
+
+<h2>Ryzyko i hamulec</h2>
+<div class="box w">Plan gra <b>bez stopów</b>, bo w testach pogarszały wynik. Stratę ogranicza tylko wielkość pozycji. Najgorsza transakcja w symulacji straciła 45%, czyli przy pełnej pozycji 9% kapitału.</div>
+<ul><li>Kapitał spadł o <b>10%</b> od szczytu: następne pozycje o połowę mniejsze.</li><li>Kapitał spadł o <b>25%</b> od szczytu: przerwa i sprawdzenie, czy skaner jeszcze działa. Tyle wyniosło najgłębsze obsunięcie w symulacji.</li></ul>
+<p class="mut">Progi 10% i 25% to rozsądne zaokrąglenie wyników symulacji. Samego hamulca nie testowaliśmy.</p>
+
+<h2>Policz pozycję</h2>
+<div class="box">Kapitał na skaner (zł): <input id="k" type="number" inputmode="numeric" min="0" placeholder="np. 10000"><div id="wyn" class="mut">Kwota zostaje tylko na tym urządzeniu.</div></div>
+
+<h2>Skąd te liczby</h2>
+<div class="tw"><table><tr><th>2014–2026, koszt 0,4%</th><th>Rocznie</th><th>Najgłębsze obsunięcie</th><th>Zyskowne transakcje</th></tr>
+<tr><td><b>Ten plan</b></td><td>19%</td><td>−25%</td><td>85%</td></tr><tr><td>Skaner przed zmianami</td><td>11%</td><td>−58%</td><td>69%</td></tr><tr><td>139 spółek po równo, bez gry</td><td>14%</td><td>−48%</td><td>–</td></tr></table></div>
+<ul class="mut" style="margin-top:10px"><li>Przy koszcie 0,8% na transakcję zostaje ok. 14% rocznie, przy 1,2% – ok. 8%. Dlatego liczą się limity i płynne spółki.</li><li>Lata na minusie: 2019 (−8%) i 2022 (−11%).</li><li>Spółek wycofanych z giełdy nie ma w danych, więc wynik może być zawyżony.</li><li>Zasady wybraliśmy, znając historię. Na żywo zwykle wychodzi słabiej.</li></ul>
+<p class="mut">To opis reguł i wyników testów, nie porada inwestycyjna.</p></div>
+<script>const k=document.getElementById('k'),w=document.getElementById('wyn');const f=x=>Math.floor(x).toLocaleString('pl-PL')+' zł';
+const l=()=>{const v=+k.value;if(!(v>0)){w.textContent='Kwota zostaje tylko na tym urządzeniu.';return}w.innerHTML=`Pełna pozycja: <b>${f(v/5)}</b> · połówka (zmienność ponad 5%): <b>${f(v/10)}</b> · wystrzał, każdy z dwóch limitów: <b>${f(v/10)}</b> lub <b>${f(v/20)}</b> przy połówce`;try{localStorage.setItem('plan_k',v)}catch(e){}};
+try{k.value=localStorage.getItem('plan_k')||''}catch(e){}k.oninput=l;l()</script></body></html>
