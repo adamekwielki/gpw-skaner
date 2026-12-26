@@ -1,8 +1,9 @@
 import warnings; warnings.filterwarnings('ignore')
 import pandas as pd,numpy as np,os
 FX=dict(pl='PLN=X',ro='RON=X',hu='HUF=X',cz='CZK=X',tr='TRY=X',se='SEK=X',no='NOK=X',dk='DKK=X',ch='CHF=X',id='IDR=X',th='THB=X',my='MYR=X',sa='SAR=X',kw='KWD=X',qa='QAR=X',eg='EGP=X',za='ZAR=X',br='BRL=X',mx='MXN=X',cl='CLP=X',kr='KRW=X',tw='TWD=X'); FX['in']='INR=X'
-SUB=dict(gb=100,za=100,kw=1000)
-NAZ=dict(pl='Polska',ro='Rumunia',hu='Węgry',cz='Czechy',ee='Estonia',lv='Łotwa',lt='Litwa',gr='Grecja',tr='Turcja',fi='Finlandia',se='Szwecja',no='Norwegia',dk='Dania',es='Hiszpania',pt='Portugalia',it='Włochy',fr='Francja',be='Belgia',nl='Holandia',de='Niemcy',gb='W.Brytania',at='Austria',ch='Szwajcaria',id='Indonezja',th='Tajlandia',my='Malezja',sa='Arabia S.',kw='Kuwejt',qa='Katar',eg='Egipt',za='RPA',br='Brazylia',mx='Meksyk',cl='Chile',kr='Korea',tw='Tajwan',ba='Bałtyckie'); NAZ['in']='Indie'
+FX.update(us='USD',jp='JPY=X',hk='HKD=X',au='AUDUSD=X',ca='CAD=X',il='ILS=X',nz='NZDUSD=X',sg='SGD=X',cn='CNY=X')
+SUB=dict(il=100,gb=100,za=100,kw=1000)
+NAZ=dict(pl='Polska',ro='Rumunia',hu='Węgry',cz='Czechy',ee='Estonia',lv='Łotwa',lt='Litwa',gr='Grecja',tr='Turcja',fi='Finlandia',se='Szwecja',no='Norwegia',dk='Dania',es='Hiszpania',pt='Portugalia',it='Włochy',fr='Francja',be='Belgia',nl='Holandia',de='Niemcy',gb='W.Brytania',at='Austria',ch='Szwajcaria',id='Indonezja',th='Tajlandia',my='Malezja',sa='Arabia S.',kw='Kuwejt',qa='Katar',eg='Egipt',za='RPA',br='Brazylia',mx='Meksyk',cl='Chile',kr='Korea',tw='Tajwan',ba='Bałtyckie'); NAZ['in']='Indie'; NAZ.update(us='USA',jp='Japonia',hk='Hongkong',au='Australia',ca='Kanada',il='Izrael',nz='N.Zelandia',sg='Singapur',cn='Chiny')
 def rsi(C,n):
     d=C.diff(); e=lambda x:x.ewm(alpha=1/n,adjust=False,min_periods=n).mean(); return 100-100/(1+e(d.clip(lower=0))/e(-d.clip(upper=0)).replace(0,1e-9))
 class M: pass

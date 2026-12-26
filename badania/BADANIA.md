@@ -218,6 +218,16 @@ Skrypty: `badania/skrypty/2026-12-26_bot_*.py`.
 - **Geopolityka:** 17 naruszeń polskiego nieba (lista Wikipedii + 11.2026): ETF WIG20 w dniu zdarzenia −0,5% (5/17 na plus), 8 głośnych −1,3% (1/8); po 5 sesjach +0,8% (norma +0,6%). Lubawa po 5 sesjach +3,8% (11/17), głośne +5,5% (8/8). Koszyk 7 zbrojeniówek z Europy +4,9% w 5 sesji (14/17), ale po 39 naruszeniach w innych krajach NATO −0,2% → może być przypadkiem.
 - Alerty ręczne: uwagi.json (znikają po dacie „do”). Skrypty: badania/skrypty/2026-12-27_*.
 
+## 2026-12-27 (noc) – szukanie przewag na świecie, część 2
+- **Potwierdzenie wybić poza próbą:** ta sama reguła (szczyt 52 tyg., obrót ≥3× mediany, wyjście pod SMA100, 20 miejsc, tylko dojrzałe) na 9 niewidzianych giełdach (USA, Japonia, Hongkong, Australia, Kanada, Izrael, N. Zelandia, Singapur, Chiny): 23% / 24% rocznie (15–20 / 21–26) vs rynek 15% / 17%. W pojedynczych krajach często przegrywa z rynkiem – działa dopiero jako jeden portfel.
+- **Świat, 29 giełd, ok. 2,9 tys. płynnych spółek (USD, koszt 0,5%):** 28% / 18%, obs. −27/−28%, rynek 13% / 13,5%. Próby zepsucia: inne progi/okna 16–34% / 12–24%; losowa kolejność 21–25% / 13–15%; koszt 1,5% 25% / 15%; dojrzałe 3 lata 19% / 18%; bankructwa 6%/rok 22% / 13%; zysk ≤+100% 18% / 12%; losowe spółki w trendzie śr. 13% / 12%.
+- **Płynność:** przy obrocie >5 mln $ dziennie przewaga znika (9–14%). To efekt małych/średnich spółek.
+- **Jakość wybicia (ridge, model_wybic_swiat.json):** najlepsze 20% daje +3,5% / +3,4% ponad rynek w 40 sesji, najgorsze +0,1% / +0,3%. Decyduje siła z 1 i 6 mies. i zmienność; filtr „kraj w trendzie” szkodzi. GPW: wszystkie wybicia +2,5% / +2,1% w 40 sesji (n=271/530) – dotychczasowe 10 sesji to za krótko.
+- Same giełdy z XTB (bez PL): wybicia 17% / 11% vs rynek 10% / 8%, obs. −40%.
+- **Krypto (BTC+ETH, bez problemu zwycięzców):** średnia z 4 filtrów SMA 20/50/100/200, koszt 0,25%: 59% / 36% / 18% rocznie (18–20 / 21–23 / 24–26) vs trzymanie 16% / 32% / −2%; obs. do −48% vs −88%. W latach 24–26 11 z 12 długości SMA bije trzymanie.
+- **Portfel łączony 50% wybicia świat, 40% plan GPW (ostrożny), 10% krypto:** 30% / 20%, obs. −19%, Sharpe 1,86; korelacje tygodniowe 0,03–0,19. Po części w próbie (wybór ridge uczony do 2020).
+- **Odrzucone:** surowce/obligacje/waluty pod trendem (0–5%), rewers walut, kupno po otwarciu po dobrej sesji w USA (wszystko w luce), dni tygodnia, przełom miesiąca (słabnie po 2014), rotacja krajów; noc po mocnym zamknięciu działa tylko tam, gdzie są limity wahań (Turcja, Tajwan, Katar, Arabia S.) – nie do kupienia.
+
 ## Kolejka hipotez do zbadania (agent badawczy bierze pierwszą niezbadaną)
 4. Reakcja na raporty kwartalne: luka po raporcie i dryf w kolejnych 5–10 sesjach. **29.11.2026: brak danych** – historii dat raportów nie da się pobrać z tego środowiska (Yahoo earnings_dates, bankier.pl, gpw.pl zablokowane przez proxy; t.calendar daje tylko najbliższą datę). Potrzebne źródło dat (np. plik CSV z kalendarzem raportów od Adama albo zbieranie dat na żywo przez skaner od teraz).
 9. Przełom roku: czy efekt 27.12→15.01 jest silniejszy dla małych spółek / przegranych roku po odjęciu rynku; jak wyglądał w latach 2005–2012.
