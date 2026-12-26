@@ -29,6 +29,9 @@ import numpy as np
 import pandas as pd
 import yfinance as yf
 
+import rynek as termo
+from rynek import CSS as CSS_RYNEK
+
 warnings.filterwarnings("ignore")
 
 # ======================= USTAWIENIA =======================
@@ -977,7 +980,7 @@ def karta(r, z_werdyktem=False):
             f'{"nad" if r["nad200"] else "pod"} SMA200{hist}</div></div>')
 
 
-def raport(wyniki, plik, rynek, sektory, panika, wyniki_html="", pozycje=()):
+def raport(wyniki, plik, rynek, sektory, panika, wyniki_html="", pozycje=(), termometr=""):
     from zoneinfo import ZoneInfo
     teraz = dt.datetime.now(ZoneInfo("Europe/Warsaw")).strftime("%d.%m.%Y, godz. %H:%M")
     for r in wyniki:
@@ -1057,11 +1060,11 @@ def raport(wyniki, plik, rynek, sektory, panika, wyniki_html="", pozycje=()):
                   f'<small>sygnały z sesji {d_dane:%d.%m}, najmocniejsze wg testów</small></h2>')
     wersja = int(dt.datetime.now().timestamp())
     strona = f"""<!doctype html><html lang="pl"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Skaner GPW</title><style>{CSS}</style></head>
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Skaner GPW</title><style>{CSS}{CSS_RYNEK}</style></head>
 <body><div class="wrap"><h1>Skaner GPW <a class="tabw" href="wykresy.html">📈 Wykresy</a> <a class="tabw" href="plan.html">📋 Plan gry</a> <a class="tabw" href="wybory.html">👍 Moje wybory</a></h1>
 <div class="sub">Stan na {teraz}<b id="wiek"></b> · {len(wyniki)} spółek · kliknij nazwę spółki, żeby otworzyć wykres</div>
 {dane_html}
-<div class="box {rk}">{rynek[1]}</div>{pan}{sezon}
+<div class="box {rk}">{rynek[1]}</div>{termometr}{pan}{sezon}
 {poz_html}
 <h2>🔎 Moje spółki <small>wpisz skróty lub nazwy – zapamiętam je na tym urządzeniu</small></h2>
 <div class="szuk"><input id="q" type="text" inputmode="text" placeholder="np. PKN, CDR, Allegro" autocomplete="off" autocapitalize="characters"><button id="qx" title="Wyczyść">✕</button></div>
@@ -1370,6 +1373,28 @@ def alerty(wyniki, panika, plik_stanu="docs/alerty.json", pozycje=()):
 
 
 # ---------------------- start ----------------------
+def zrob_termometr(D):
+    """Pasek „Temperatura rynku” na górę raportu; bez niego raport i tak powstanie."""
+    from zoneinfo import ZoneInfo
+    try:
+        def kol(k):
+            T = pd.DataFrame({s: df[k] for s, df in D.items() if len(df) > 60})
+            T.index = pd.to_datetime(T.index).tz_localize(None).normalize()
+            return T.sort_index()
+        try:
+            U = yf.download(["^VIX", "^GSPC"], period="6mo", auto_adjust=True, progress=False)["Close"]
+            vix, sp = U["^VIX"], U["^GSPC"]
+        except Exception as ex:
+            print("termometr: brak danych z USA:", ex)
+            vix = sp = None
+        F = termo.wskazniki(kol("Close"), kol("Volume"), vix, sp)
+        print("termometr:", F.iloc[-1].round(1).to_dict())
+        return termo.sekcja(F, dt.datetime.now(ZoneInfo("Europe/Warsaw")).date())
+    except Exception as ex:
+        print("błąd termometru rynku:", ex)
+        return ""
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default="raport_gpw.html")
@@ -1415,6 +1440,7 @@ def main():
     else:
         rynek = ("bad", "🔴 Rynek pod SMA200 i SMA50 spada – ostrożnie, połowa stawki. (Wyjątek: tryb 🔥 paniki.)")
     rynek = (rynek[0], rynek[1] + f" RSI2 rynku: {idx_r2:.0f}.")
+    termometr = zrob_termometr(D)
 
     # sektory
     mom = {}
@@ -1498,7 +1524,7 @@ def main():
         else:
             BRAK_POZ.append(t)
             print(f"  pozycja {t}: brak danych")
-    raport(wyniki, args.out, rynek, sektory, panika, sekcja_wynikow(J), pozycje)
+    raport(wyniki, args.out, rynek, sektory, panika, sekcja_wynikow(J), pozycje, termometr)
     try:
         if SESJA.get("stale"):
             print("dziennik: dane nieaktualne – nie zapisuję nowych sygnałów")

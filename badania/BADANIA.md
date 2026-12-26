@@ -272,3 +272,11 @@ Skrypty: `badania/skrypty/2026-12-26_bot_*.py`.
 - 2026-11-13: po sesji – cron 17:20 się nie uruchomił (był tylko skan 16:37 sprzed zamknięcia), ręczny skan 18:16 OK; 0 zamkniętych, 7 otwartych wybić (śr. ~0%); RSI2 rynku 88.
 - 2026-11-12: po sesji – skan 17:09 OK, 8 sygnałów w dzienniku (4 wystrzał, 4 wybicie), 0 zamkniętych; RSI2 rynku 95.
 - 2026-11-12: utworzono plik; dziennik sygnałów na żywo w `docs/dziennik_sygnalow.csv`.
+
+## 2026-12-26 – termometr rynku (ostrzeżenia dla całego rynku)
+- Indeks średniej płynnej spółki, 2014–12.2026, wynik po 20 sesjach; zwykły dzień: +1,3%, 62% na plus, spadek ≥5% po drodze 17%.
+- Przegrzanie NIE zapowiadało spadków: RSI2 >95 +1,7%, RSI14 >70 +1,5%, >80% spółek nad SMA50 +3,1%.
+- Panika była okazją: VIX >30 +8,5% (89%, 18 okresów), <20% spółek nad SMA50 +6,8% (92%, 23 okresy). VIX 25–30: +3,0%, ale spadek ≥5% po drodze w 30%.
+- Słabszy okres: VIX <13 (+0,3%, 52%). Trzy wiedźmy: tydzień wygaśnięcia +0,34% vs zwykły +0,29% (nic).
+- Model prawdopodobieństwa spadku ≥5% (regresja, krocząco 2018–26, 6 zestawów cech): AUC 0,42–0,49, czyli gorzej niż rzut monetą. Nie pokazywać „szansy krachu”.
+- Kod: rynek.py, rynek_statystyki.json, wydarzenia.json (terminy na 2027; w grudniu 2027 trzeba dopisać 2028). Skrypty: badania/skrypty/2026-12-26_termometr*.py
