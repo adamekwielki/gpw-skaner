@@ -198,6 +198,15 @@ Skrypty: `badania/skrypty/2026-12-26_xtb_*.py`. Prowizja XTB na GPW: 0% do 100 t
 - **Szybkie zamykanie (świece 1h, 545 wejść planu 01.2024–12.2026, bez kosztów):** po 1–2 h +0,93% (67% zyskownych); koniec dnia +1,12%; otwarcie następnej sesji +1,43%; „zysk po 1–2 h bierz, reszta TP +3%” +1,74% (93%); TP +1% +1,21% (97%); TP +2% +1,67%; **TP +3% +2,17% (89%)**; TP +5% +2,71% (80%, najgorsza −50%). Kolejność taka sama w 2024, 2025 i 2026. Okres był hossą, więc wyższe TP wyglądają zbyt dobrze – nie zmieniać +3%.
 - Wystrzał: TP +3% (+2,08%) nieco lepszy niż +2% (+1,86%) – za mała różnica na zmianę.
 
+## 🤖 Bot przez API, FTMO i inne rynki – badanie 26.12.2026
+Skrypty: `badania/skrypty/2026-12-26_bot_*.py`.
+- **API do akcji GPW:** Interactive Brokers (konto Pro, TWS API / Web API, konto papierowe po zasileniu żywego). Prowizja GPW w planie Tiered 0,05%, min. 5 zł za zlecenie + opłata giełdowa 0,07%. XTB: brak API. Saxo ma OpenAPI (dostęp do GPW i prowizje niesprawdzone).
+- **Plan przy kosztach IBKR (+0,1% poślizgu), 2014–26:** kapitał 5 tys. zł 0,6% rocznie; 10 tys. 10,5%; 20 tys. 15,8%; 50 tys. 19,1%; 100 tys. 19,9%. Sens od ok. 20 tys. zł – poniżej zabija minimum 5 zł.
+- **FTMO:** wg list instrumentów brak WIG20 i polskich akcji (14 indeksów, 59 akcji US/UE, waluty, surowce, krypto). Boty dozwolone, 2-Step: cel 10% + 5%, dzienna strata 5%, łączna 10%; trzymanie przez noc i weekend tylko na koncie Swing.
+- **Nasze odbicia na rynkach FTMO (2006–26, z finansowaniem overnight):** 12 indeksów Sharpe 0,1–0,4, od 2016 0,0–0,3; waluty i surowce ≈ 0 lub ujemnie; trend-following ujemny. 38 dużych akcji Sharpe 0,5–0,9, ale to dzisiejsi zwycięzcy. IBS na walutach (Sharpe 4–9) i surowcach = błąd danych Yahoo (zamknięcie z innej godziny niż max/min) – nie używać.
+- **Symulacja wyzwania 2-Step (4000 losowań blokowych):** indeksy 16–27% zaliczeń, tyle co strategia bez żadnej przewagi (17–31%); gdyby FTMO miało GPW, plan zaliczałby 53–86%.
+- **Ten sam plan (5 miejsc, filtry, limit −3%) na innych giełdach, koszt 0,4%, 2014–26:** Norwegia 8,1% rocznie, Szwecja 4,2%, Dania 2,8%, Grecja 2,6%, Niemcy MDAX/SDAX 2,2%, Włochy 0,3%, Turcja −4,1% – wszędzie gorzej niż rynek (listy dzisiejszych spółek). 📉 Mocne cofnięcie dodatnie w 7 z 8 krajów (+0,4…+2,2% na transakcję) → najbardziej uniwersalna reguła; 🚀 wystrzał działa tylko na GPW, w Norwegii i słabo w Danii/Grecji. **Ostrzeżenie: część wyniku GPW może być dopasowaniem do historii.**
+
 ## Kolejka hipotez do zbadania (agent badawczy bierze pierwszą niezbadaną)
 4. Reakcja na raporty kwartalne: luka po raporcie i dryf w kolejnych 5–10 sesjach. **29.11.2026: brak danych** – historii dat raportów nie da się pobrać z tego środowiska (Yahoo earnings_dates, bankier.pl, gpw.pl zablokowane przez proxy; t.calendar daje tylko najbliższą datę). Potrzebne źródło dat (np. plik CSV z kalendarzem raportów od Adama albo zbieranie dat na żywo przez skaner od teraz).
 9. Przełom roku: czy efekt 27.12→15.01 jest silniejszy dla małych spółek / przegranych roku po odjęciu rynku; jak wyglądał w latach 2005–2012.
@@ -207,6 +216,7 @@ Skrypty: `badania/skrypty/2026-12-26_xtb_*.py`. Prowizja XTB na GPW: 0% do 100 t
 15. 🩸 Luka paniki – wykonanie przed otwarciem: czy da się przewidzieć dzień luki paniki przed 9:00 (S&P/kontrakty < −2%, VIX, DAX rano, kurs ostatniej świecy) i czy zlecenia z limitem −4…−7% poniżej zamknięcia, złożone przed otwarciem na zmienne płynne spółki (wysoka beta do rynku), łapią efekt z badania 20.12 bez kupowania w zwykłe dni (wtedy luka ≤ −4% po otwarciu dalej traci).
 
 ## Dziennik prac (najnowsze na górze)
+- 2026-12-26: bot – jedyna sprawdzona droga do GPW przez API to Interactive Brokers (od ok. 20 tys. zł); FTMO bez GPW i bez naszej przewagi; plan na 7 innych giełdach dużo słabszy.
 - 2026-12-26: koszty XTB (prowizja 0%, spread mierzony i pokazywany na kartach) i test szybkiego zamykania: TP +3% +2,2% vs +0,9% po 1–2 h.
 - 2026-12-26: przycisk „👍 biorę” i strona docs/wybory.html (wybory Adama vs wszystkie sygnały; dane tylko w jego przeglądarce – agent ich nie widzi).
 - 2026-12-26: wygląd wykresu – układy i wolumen osobno nie działają, razem z oceną wykresu tak (+2,2% w 20 sesji, w obserwacji); ocena 1–10 i sekcja „Ładne wykresy” w skanerze.
