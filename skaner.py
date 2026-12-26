@@ -630,6 +630,7 @@ NAZWA = {"panika": "Odbicie po panice na rynku", "wystrzal": "Wejście na korekc
 INSIDERZY = {}
 BRAK_POZ = []
 DEBATY = {}
+SPREAD = {}  # spółka -> typowy spread w % (mediana z ostatnich 20 pomiarów w trakcie sesji)
 WYK = {}     # spółka -> ocena wyglądu wykresu (ocena_wykresu.py), ustawiane w main()
 MOMENT = {}  # spółka -> miejsce (0–1) w rankingu siły z ostatnich ~6 miesięcy, ustawiane w main()
 SESJA = {"kup": "jutro na otwarciu"}  # ustawiane w main() wg daty danych
@@ -742,6 +743,50 @@ def zapisz_kursy(D, plik, n=90):
     Path(plik).write_text(json.dumps(dict(dni=[f"{pd.Timestamp(d):%Y-%m-%d}" for d in dni], k=out), separators=(",", ":")), encoding="utf-8")
 
 
+def zmierz_spready(tickery, plik):
+    """Spread = główny koszt w XTB (prowizja 0%). Pomiar tylko w trakcie sesji, trzymamy 20 ostatnich."""
+    import json
+    from zoneinfo import ZoneInfo
+    p = Path(plik)
+    try:
+        S = json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        S = {}
+    t = dt.datetime.now(ZoneInfo("Europe/Warsaw"))
+    if sesja_trwa(t) and (9, 30) <= (t.hour, t.minute) <= (17, 5):
+        try:
+            from yfinance.data import YfData
+            n = 0
+            for i in range(0, len(tickery), 50):
+                j = YfData().get_raw_json("https://query1.finance.yahoo.com/v7/finance/quote",
+                                          params={"symbols": ",".join(f"{x}.WA" for x in tickery[i:i + 50]), "formatted": "false"})
+                for q in j["quoteResponse"]["result"]:
+                    b, a = q.get("bid") or 0, q.get("ask") or 0
+                    swieze = dt.datetime.fromtimestamp(q.get("regularMarketTime", 0), ZoneInfo("Europe/Warsaw")).date() == t.date()
+                    if swieze and 0 < b <= a < b * 1.2:
+                        k = q["symbol"][:-3]
+                        S[k] = (S.get(k, []) + [round((a / b - 1) * 100, 2)])[-20:]
+                        n += 1
+            p.write_text(json.dumps(S, separators=(",", ":")), encoding="utf-8")
+            print(f"spready: {n} pomiarów")
+        except Exception as ex:
+            print("spready: błąd pomiaru", ex)
+    SPREAD.update({k: float(np.median(v)) for k, v in S.items() if v})
+
+
+def linia_spreadu(t):
+    x = SPREAD.get(t)
+    if x is None:
+        return ""
+    ile = f"{x:.1f}".replace(".", ",") if x >= 0.1 else "poniżej 0,1"
+    if x < 0.4:
+        return f'<div class="wer neu">💸 Spread ok. {ile}% – tanio wejść i wyjść</div>'
+    if x < 1:
+        return f'<div class="wer neu">💸 Spread ok. {ile}% – kupuj i sprzedawaj zleceniem z limitem</div>'
+    return (f'<div class="wer ex">💸 Spread ok. {ile}% – drogo. Wejście i wyjście „od ręki” zjada tyle z zysku. '
+            'Tylko zlecenia z limitem, bez podbijania ceny.</div>')
+
+
 def linia_wykresu(t):
     """Krótka linia wysoko na karcie: ocena wykresu, układ, wolumen i werdykt debaty."""
     w, cz = WYK.get(t), []
@@ -762,7 +807,7 @@ def linia_wykresu(t):
     if v and v.get("werdykt"):
         kl = {"bez zastrzeżeń": "okb", "poważne zastrzeżenia": "ost"}.get(v["werdykt"], "ex")
         cz.append(f'<div class="wer {kl}">🗣️ Debata {v["data"][8:10]}.{v["data"][5:7]}: <b>{html.escape(v["werdykt"])}</b></div>')
-    return "".join(cz)
+    return "".join(cz) + linia_spreadu(t)
 
 
 def sekcja_ladne(wyniki):
@@ -789,7 +834,7 @@ def sekcja_ladne(wyniki):
             tr = (f'Czekaj na zamknięcie powyżej <b>{zl(u["poziom"])}</b> i obrót ponad {ile} akcji (2× średniej).')
         h += (f'<div class="k"><div class="kh"><a href="wykresy.html#{t}">{t}</a><span class="nazwa">{naz}</span>'
               f'<span class="tag">📐 {w["ocena"]}/10</span><span class="kurs">{zl(kurs[t])}</span></div>'
-              f'<div class="wer {kl}">{st}</div><div class="info">{u["opis"][0].upper() + u["opis"][1:]}. {tr}</div>{przycisk(t, kurs[t], "wykres")}</div>')
+              f'<div class="wer {kl}">{st}</div>{linia_spreadu(t)}<div class="info">{u["opis"][0].upper() + u["opis"][1:]}. {tr}</div>{przycisk(t, kurs[t], "wykres")}</div>')
     return ('<h2>👀 Ładne wykresy <small>układ tuż przed wybiciem albo świeże wybicie – w obserwacji</small></h2>'
             '<div class="box">W testach 2017–2026 wybicie z układu przy ocenie wykresu 9–10 i wolumenie ponad 2× dawało średnio ok. +2,2% '
             'w 20 sesji, ale zyskowna była tylko co druga transakcja. To dłuższa gra niż plan i osobna pula pieniędzy.</div>' + h)
@@ -1381,6 +1426,8 @@ def main():
             mom.setdefault(SEKTOR_SPOLKI.get(t, "Inne"), []).append(m * 100)
     sektory = sorted(((k, float(np.median(v))) for k, v in mom.items() if k != "Inne"), key=lambda x: -x[1])
     msc = {k: i + 1 for i, (k, _) in enumerate(sektory)}
+
+    zmierz_spready([s[:-3] for s in symbole], Path(args.out).parent / "spready.json")
 
     # siła spółki: zmiana z ~6 miesięcy bez ostatnich 2 tygodni, miejsce wśród płynnych spółek
     sila = {}

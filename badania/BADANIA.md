@@ -191,6 +191,13 @@ Lista skanera i 366 spółek, 2013–2026, koszt 0,4%. Skrypty: `badania/skrypty
 - W skanerze: 📐 ocena 1–10 wysoko na każdej karcie, sekcja „👀 Ładne wykresy”, docs/uklady.csv (dziennik wybić). Wagi: model_wykresu.json (`ocena_wykresu.py`).
 - **Agent niedzielny:** oceń wybicia z docs/uklady.csv (kupno na otwarciu następnej sesji, 20 sesji) osobno dla wolumenu >2× i oceny ≥9; sprawdź też, czy spółki z oceną 1–2 dalej przegrywają. Wniosek dopiero po ok. 30 wybiciach.
 
+## 💸 Koszty w XTB i szybkie zamykanie – badanie 26.12.2026
+Skrypty: `badania/skrypty/2026-12-26_xtb_*.py`. Prowizja XTB na GPW: 0% do 100 tys. EUR obrotu miesięcznie, potem 0,2% min. 10 EUR (tabela opłat 2026). Kosztem jest spread.
+- **Spread na liście skanera (Yahoo bid/ask, zamknięcie 23.12, jeden pomiar):** mediana 0,35%, co czwarta spółka >0,74%, co dziesiąta >1,1%. Obrót >10 mln zł: 0,07%; poniżej 1 mln zł: 0,5–0,8%. ICE 2,1%, KGH 0,02%, TXT 0,2%. Skaner mierzy go odtąd w trakcie sesji (docs/spready.json, mediana z 20 pomiarów).
+- Wejście limitem poniżej rynku i wyjście limitem powyżej nie płacą spreadu → dla 📉 cofnięcia i 🚀 wystrzału założone 0,4% jest ostrożne; dla 🔥 paniki i wyjść „RSI2 > 70” realny koszt to mniej więcej pół spreadu na stronę.
+- **Szybkie zamykanie (świece 1h, 545 wejść planu 01.2024–12.2026, bez kosztów):** po 1–2 h +0,93% (67% zyskownych); koniec dnia +1,12%; otwarcie następnej sesji +1,43%; „zysk po 1–2 h bierz, reszta TP +3%” +1,74% (93%); TP +1% +1,21% (97%); TP +2% +1,67%; **TP +3% +2,17% (89%)**; TP +5% +2,71% (80%, najgorsza −50%). Kolejność taka sama w 2024, 2025 i 2026. Okres był hossą, więc wyższe TP wyglądają zbyt dobrze – nie zmieniać +3%.
+- Wystrzał: TP +3% (+2,08%) nieco lepszy niż +2% (+1,86%) – za mała różnica na zmianę.
+
 ## Kolejka hipotez do zbadania (agent badawczy bierze pierwszą niezbadaną)
 4. Reakcja na raporty kwartalne: luka po raporcie i dryf w kolejnych 5–10 sesjach. **29.11.2026: brak danych** – historii dat raportów nie da się pobrać z tego środowiska (Yahoo earnings_dates, bankier.pl, gpw.pl zablokowane przez proxy; t.calendar daje tylko najbliższą datę). Potrzebne źródło dat (np. plik CSV z kalendarzem raportów od Adama albo zbieranie dat na żywo przez skaner od teraz).
 9. Przełom roku: czy efekt 27.12→15.01 jest silniejszy dla małych spółek / przegranych roku po odjęciu rynku; jak wyglądał w latach 2005–2012.
@@ -200,6 +207,7 @@ Lista skanera i 366 spółek, 2013–2026, koszt 0,4%. Skrypty: `badania/skrypty
 15. 🩸 Luka paniki – wykonanie przed otwarciem: czy da się przewidzieć dzień luki paniki przed 9:00 (S&P/kontrakty < −2%, VIX, DAX rano, kurs ostatniej świecy) i czy zlecenia z limitem −4…−7% poniżej zamknięcia, złożone przed otwarciem na zmienne płynne spółki (wysoka beta do rynku), łapią efekt z badania 20.12 bez kupowania w zwykłe dni (wtedy luka ≤ −4% po otwarciu dalej traci).
 
 ## Dziennik prac (najnowsze na górze)
+- 2026-12-26: koszty XTB (prowizja 0%, spread mierzony i pokazywany na kartach) i test szybkiego zamykania: TP +3% +2,2% vs +0,9% po 1–2 h.
 - 2026-12-26: przycisk „👍 biorę” i strona docs/wybory.html (wybory Adama vs wszystkie sygnały; dane tylko w jego przeglądarce – agent ich nie widzi).
 - 2026-12-26: wygląd wykresu – układy i wolumen osobno nie działają, razem z oceną wykresu tak (+2,2% w 20 sesji, w obserwacji); ocena 1–10 i sekcja „Ładne wykresy” w skanerze.
 - 2026-12-26: symulacja całego skanera jako portfela: stary TOP 5 11,5%/rok i −58% (gorzej niż rynek 14%), po filtrach i limitach 19,1% i −25%; filtry + plan.html w skanerze; MOL usunięty.
