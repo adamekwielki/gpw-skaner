@@ -81,6 +81,16 @@ def wydarzenia(dzis, dni=14):
             if 0 <= (dt.date.fromisoformat(d) - dzis).days <= dni]
 
 
+def uwagi(dzis):
+    """Ręcznie wpisane alerty (uwagi.json) – znikają same po dacie „do”."""
+    try:
+        U = json.loads((TU / "uwagi.json").read_text(encoding="utf-8"))
+    except Exception:
+        return ""
+    return "".join(f'<div class="box warnb"><b>{html.escape(u["tytul"])}</b><br>{html.escape(u["tekst"])}</div>'
+                   for u in U if u["od"] <= dzis.isoformat() <= u["do"])
+
+
 def sekcja(F, dzis):
     S = json.loads((TU / "rynek_statystyki.json").read_text(encoding="utf-8"))
     T = temperatura(F, S["progi"])
@@ -98,7 +108,7 @@ def sekcja(F, dzis):
                 akt.append((s["sr"] - b["sr"], op.format(**f).replace(".", ","), s))
         except (AttributeError, KeyError, ValueError):
             continue
-    h = (f'<div class="box ryn"><div class="rh"><b>🌡️ Temperatura rynku: {t:.0f}/100</b> <span>{nazwa}</span></div>'
+    h = uwagi(dzis) + (f'<div class="box ryn"><div class="rh"><b>🌡️ Temperatura rynku: {t:.0f}/100</b> <span>{nazwa}</span></div>'
          f'<div class="skala"><i style="left:{min(98, max(2, t)):.0f}%"></i></div><div class="rs"><span>strach</span><span>euforia</span></div>'
          f'<p>Przy podobnej temperaturze rynek po 4 tygodniach był wyżej w <b>{kat["plus"]:.0f}%</b> przypadków, średnio <b>{pl(kat["sr"])}</b> '
          f'(zwykle {b["plus"]:.0f}%, {pl(b["sr"])}). Spadek o co najmniej 5% po drodze: <b>{kat["dd"]:.0f}%</b> (zwykle {b["dd"]:.0f}%).</p>')
