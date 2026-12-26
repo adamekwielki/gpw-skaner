@@ -291,7 +291,7 @@ def zapisz_dane_wykresow(D, H, outdir, n_d=520, n_4h=420, M15=None):
         except Exception as ex:
             print("wykres – pominięto", t, ex)
     lista.sort(key=lambda x: x["t"])
-    (od / "lista.json").write_text(json.dumps({"stan": dt.datetime.now().strftime("%Y-%m-%d %H:%M"), "spolki": lista},
+    (od / "lista.json").write_text(json.dumps({"stan": dt.datetime.now(ZoneInfo("Europe/Warsaw")).strftime("%Y-%m-%d %H:%M"), "spolki": lista},
                                               ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"dane wykresów: {len(lista)} spółek")
 
@@ -457,6 +457,13 @@ def analiza(t, D, H, panika_rynku, r2_rynku=50.0, wymus=False):
             stop=f"awaryjny {zl(stop_awaryjny)}", slabe=blisko,
             opis=f"RSI2 = {r2:.1f}, kurs nad SMA200" + (f", {pct(od52)} od rocznego szczytu." if np.isfinite(od52) else ".")))
 
+    # 🎯 wejście z limitem 3% poniżej zamknięcia (badanie 26.12.2026) – informacja przy regułach odbicia
+    for m in mod:
+        if m["typ"] in ("rsi2", "5spadkow", "cofniecie") and not SESJA.get("trwa"):
+            m["opis"] += (f" 🎯 <b>Wariant z limitem (w obserwacji):</b> zlecenie kupna {zl(close * 0.97)} (−3% od zamknięcia), ważne "
+                          f"tylko {nastepna_sesja(pd.Timestamp(D.index[-1]).date()):%d.%m}; niewypełnione – odpuść. W testach wchodzi ok. co "
+                          "trzecie, ale średni zysk na transakcję jest 2–3× większy niż przy kupnie na otwarciu.")
+
     # 📈 WYBICIE na szczyt 120 sesji
     hh = float(c.iloc[-121:-1].max())
     if close > hh and v.iloc[-1] >= 1.5 * vmed.iloc[-1] and nad200:
@@ -604,6 +611,11 @@ SESJA = {"kup": "jutro na otwarciu"}  # ustawiane w main() wg daty danych
 # dni bez sesji na GPW (poza weekendami)
 SWIETA_GPW = {"2026-12-24", "2026-12-25", "2026-12-31", "2027-01-01", "2027-01-06", "2027-03-26", "2027-03-29",
               "2027-05-03", "2027-05-27", "2027-11-01", "2027-11-11", "2027-12-24"}
+
+
+def sesja_trwa(t):
+    """True od 9:00 do 17:20 w dniu sesji (Yahoo podaje kursy z ok. 15-min opóźnieniem, fixing kończy się po 17:00)"""
+    return czy_sesja(t.date()) and (9, 0) <= (t.hour, t.minute) < (17, 20)
 
 
 def czy_sesja(d):
@@ -882,16 +894,17 @@ def raport(wyniki, plik, rynek, sektory, panika, wyniki_html="", pozycje=()):
                if luki else "")
         if SESJA.get("trwa"):
             dane_html = (f'<div class="box warnb">⏳ <b>Sesja {d_dane:%d.%m} jeszcze trwa</b> – sygnały są wstępne (z niepełnej świecy), '
-                         f'ostateczne po skanie ok. 17:20. Kupno najwcześniej na otwarciu {DNI[nast.weekday()]} {nast:%d.%m}{dop}.</div>')
+                         f'ostateczne po skanie ok. 17:35. Kupno najwcześniej na otwarciu {DNI[nast.weekday()]} {nast:%d.%m}{dop}.</div>')
         else:
             dane_html = (f'<div class="box ok">📅 <b>Dane z sesji {DNI[d_dane.weekday()]} {d_dane:%d.%m}</b> → '
                          f'kupno na otwarciu {DNI[nast.weekday()]} {nast:%d.%m}{dop}</div>')
         top_h2 = (f'<h2>🏆 TOP 5 na {DNI[nast.weekday()]} {nast:%d.%m} '
                   f'<small>sygnały z sesji {d_dane:%d.%m}, najmocniejsze wg testów</small></h2>')
+    wersja = int(dt.datetime.now().timestamp())
     strona = f"""<!doctype html><html lang="pl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Skaner GPW</title><style>{CSS}</style></head>
 <body><div class="wrap"><h1>Skaner GPW <a class="tabw" href="wykresy.html">📈 Wykresy</a></h1>
-<div class="sub">Stan na {teraz} · {len(wyniki)} spółek · kliknij nazwę spółki, żeby otworzyć wykres</div>
+<div class="sub">Stan na {teraz}<b id="wiek"></b> · {len(wyniki)} spółek · kliknij nazwę spółki, żeby otworzyć wykres</div>
 {dane_html}
 <div class="box {rk}">{rynek[1]}</div>{pan}{sezon}
 {poz_html}
@@ -945,9 +958,17 @@ let t;q.addEventListener('input',()=>{{clearTimeout(t);t=setTimeout(pokaz,250);}
 document.getElementById('qx').onclick=()=>{{q.value='';pokaz();q.focus();}};
 try{{const z=localStorage.getItem('moje');if(z){{q.value=z;pokaz();}}}}catch(e){{}}
 }})();
+
+// świeżość: wiek raportu + automatyczne przeładowanie, gdy na serwerze jest nowszy
+(()=>{{const W={wersja};const el=document.getElementById('wiek');
+const pokaz=()=>{{const m=Math.max(0,Math.round((Date.now()/1000-W)/60));el.textContent=m<60?` · ${{m}} min temu`:m<2880?` · ${{Math.round(m/60)}} godz. temu`:` · ${{Math.round(m/1440)}} dni temu`}};
+const spr=async()=>{{pokaz();try{{const r=await fetch('wersja.json?'+Date.now(),{{cache:'no-store'}});const w=(await r.json()).w;
+if(w>W&&sessionStorage.getItem('odsw')!==String(w)){{sessionStorage.setItem('odsw',String(w));location.replace(location.pathname+'?v='+w+location.hash)}}}}catch(e){{}}}};
+spr();setInterval(spr,300000);document.addEventListener('visibilitychange',()=>{{if(!document.hidden)spr()}})}})();
 </script></body></html>"""
     Path(plik).parent.mkdir(parents=True, exist_ok=True)
     Path(plik).write_text(strona, encoding="utf-8")
+    (Path(plik).parent / "wersja.json").write_text(f'{{"w":{wersja}}}', encoding="utf-8")
 
 
 # ---------------------- dziennik sygnałów (śledzenie wyników na żywo) ----------------------
@@ -961,7 +982,7 @@ def zapisz_sygnaly(wyniki, plik):
     """Dopisuje dzisiejsze sygnały kupna (tylko po sesji / przed otwarciem, bez duplikatów)."""
     from zoneinfo import ZoneInfo
     teraz = dt.datetime.now(ZoneInfo("Europe/Warsaw"))
-    if 9 <= teraz.hour < 17 and teraz.weekday() < 5:
+    if sesja_trwa(teraz):
         print("dziennik: sesja trwa – nie zapisuję sygnałów z niepełnej świecy")
         return
     p = Path(plik)
@@ -1249,7 +1270,7 @@ def main():
     dane = pd.Timestamp(ostatnia).date()
     _t = dt.datetime.now(ZoneInfo("Europe/Warsaw"))
     ocz = oczekiwana_sesja(_t)
-    SESJA.update(dane=dane, oczekiwana=ocz, stale=dane < ocz, trwa=dane == _t.date() and _t.hour < 17,
+    SESJA.update(dane=dane, oczekiwana=ocz, stale=dane < ocz, trwa=dane == _t.date() and sesja_trwa(_t),
                  kup=f"na otwarciu {nastepna_sesja(dane):%d.%m}")
     print(f"dane z sesji {dane}, oczekiwana {ocz}{' – NIEAKTUALNE' if dane < ocz else ''}")
     wyniki = []
@@ -1278,7 +1299,9 @@ def main():
             print(f"  {r['spolka']:>4} {'⭐' if r.get('gwiazda') else '  '} " + " | ".join(m['tytul'] for m in r['mod']))
     plik_dz = str(Path(args.out).parent / "dziennik_sygnalow.csv")
     try:
-        J = ocen_sygnaly(D, plik_dz)
+        # w trakcie sesji oceniamy tylko pełne świece – inaczej transakcja zamykałaby się po kursie ze środka dnia
+        Dz = {s: df[df.index < ostatnia] for s, df in D.items()} if SESJA.get("trwa") else D
+        J = ocen_sygnaly(Dz, plik_dz)
     except Exception as e:
         print("dziennik: błąd oceny", e); J = None
     pozycje = []

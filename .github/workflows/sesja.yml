@@ -1,0 +1,50 @@
+name: Odświeżanie w trakcie sesji
+
+# Startuje po porannym skanie (workflow_run) i sam odlicza godziny: 9:20, 10:20 … 16:20 i 17:35 czasu polskiego.
+# Kolejne uruchomienia tego samego dnia czekają w kolejce i kończą się od razu, jeśli nie ma nic do zrobienia.
+on:
+  workflow_run:
+    workflows: ["Skaner GPW"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sesja
+  cancel-in-progress: false
+
+jobs:
+  rano:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - run: python sesja.py 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC || 'gpw-adam-90fff5f59c' }}
+  popoludnie:
+    needs: rano
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - run: python sesja.py 2
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC || 'gpw-adam-90fff5f59c' }}

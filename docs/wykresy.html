@@ -41,9 +41,10 @@ details{margin:6px 0 10px}summary{cursor:pointer;color:var(--mut)}
 <div class="stan" id="stan"></div>
 <div id="panes"></div>
 <p class="mut" id="info"></p>
-<p class="mut">Dane z Yahoo Finance, odświeżane razem ze skanerem (rano i po sesji). Wskaźniki liczone w przeglądarce. To narzędzie pomocnicze, nie porada inwestycyjna. Wykresy: <a href="https://www.tradingview.com/" style="color:var(--mut)">TradingView Lightweight Charts™</a>.</p>
+<p class="mut">Dane z Yahoo Finance, odświeżane razem ze skanerem (w dni sesji mniej więcej co godzinę, notowania opóźnione ok. 15 min). Wskaźniki liczone w przeglądarce. To narzędzie pomocnicze, nie porada inwestycyjna. Wykresy: <a href="https://www.tradingview.com/" style="color:var(--mut)">TradingView Lightweight Charts™</a>.</p>
 </div>
 <script>
+const DANE=location.hostname==='localhost'?'dane/':'https://raw.githubusercontent.com/adamekwielki/gpw-skaner/dane/dane/';
 const LS={get(k,d){try{const v=localStorage.getItem('wyk_'+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('wyk_'+k,JSON.stringify(v))}catch(e){}}};
 const IND=[
  ['sma','Średnie (SMA)',true],['ema','EMA',false],['bb','Bollinger',false],['hi52','Szczyt 52 tyg.',true],
@@ -82,7 +83,7 @@ window.addEventListener('hashchange',()=>{const t=location.hash.slice(1).toUpper
 
 async function otworz(t){cur=t;LS.set('cur',t);if(location.hash.slice(1)!==t)history.replaceState(null,'','#'+t);favUI();
  const s=LISTA.find(x=>x.t===t);document.getElementById('nm').innerHTML=`${t} <small>${s?s.n:''}</small>`;
- if(!CACHE[t]){try{const r=await fetch('dane/'+t+'.json?v='+(window.STAN||''));if(!r.ok)throw 0;CACHE[t]=await r.json()}catch(e){document.getElementById('panes').innerHTML='<p class="mut">Brak danych dla '+t+'. Spółki spoza listy skanera pojawią się po dodaniu ich do skanera.</p>';document.getElementById('stan').innerHTML='';return}}
+ if(!CACHE[t]){try{const r=await fetch(DANE+t+'.json?v='+encodeURIComponent(window.STAN||''));if(!r.ok)throw 0;CACHE[t]=await r.json()}catch(e){document.getElementById('panes').innerHTML='<p class="mut">Brak danych dla '+t+'. Spółki spoza listy skanera pojawią się po dodaniu ich do skanera.</p>';document.getElementById('stan').innerHTML='';return}}
  rysuj()}
 
 function nowyChart(h,label,priceScale){const box=document.createElement('div');box.className='pane';box.style.height=h+'px';const lab=document.createElement('div');lab.className='lab';lab.innerHTML=label;box.appendChild(lab);document.getElementById('panes').appendChild(box);
@@ -135,11 +136,12 @@ function rysuj(){if(!cur||!CACHE[cur])return;charts.forEach(c=>c.remove());chart
  // stan
  const ch1=(Cc[last]/Cc[last-1]-1)*100;stan.unshift([ch1>=0?'g':'r',`${ch1>=0?'+':''}${ch1.toFixed(2)}% ostatnia świeca`]);
  document.getElementById('stan').innerHTML=stan.map(([c,t])=>`<span class="st ${c}">${t}</span>`).join('');
- const tl=T[last];document.getElementById('info').textContent='Ostatnia świeca: '+(typeof tl==='number'?new Date(tl*1000).toISOString().slice(0,16).replace('T',' '):tl)+(zast?' (brak danych '+IVN[iv]+' – pokazuję 1D; dane intraday pojawią się po najbliższym uruchomieniu skanera)':'');
+ const tl=T[last];document.getElementById('info').textContent='Dane pobrane: '+(window.STAN||'?')+' · ostatnia świeca: '+(typeof tl==='number'?new Date(tl*1000).toISOString().slice(0,16).replace('T',' '):tl)+(zast?' (brak danych '+IVN[iv]+' – pokazuję 1D; dane intraday pojawią się po najbliższym uruchomieniu skanera)':'');
 }
+document.addEventListener('visibilitychange',async()=>{if(document.hidden)return;try{const j=await (await fetch(DANE+'lista.json?'+Date.now())).json();if(j.stan!==window.STAN){window.STAN=j.stan;LISTA=j.spolki;CACHE={};otworz(cur)}}catch(e){}});
 window.addEventListener('resize',()=>{clearTimeout(window._rt);window._rt=setTimeout(rysuj,250)});
 
 (async()=>{chipsUI();ivUI();
- try{const r=await fetch('dane/lista.json?'+Date.now());const j=await r.json();LISTA=j.spolki;window.STAN=j.stan;document.getElementById('ls').innerHTML=LISTA.map(s=>`<option value="${s.t}">${s.n}</option>`).join('')}catch(e){document.getElementById('nm').textContent='Dane jeszcze się nie wygenerowały – uruchom skaner.'}
+ try{const r=await fetch(DANE+'lista.json?'+Date.now());const j=await r.json();LISTA=j.spolki;window.STAN=j.stan;document.getElementById('ls').innerHTML=LISTA.map(s=>`<option value="${s.t}">${s.n}</option>`).join('')}catch(e){document.getElementById('nm').textContent='Dane jeszcze się nie wygenerowały – uruchom skaner.'}
  otworz((location.hash.slice(1)||LS.get('cur','PKN')).toUpperCase())})();
 </script></body></html>

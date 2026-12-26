@@ -2,7 +2,7 @@ name: Skaner GPW
 
 on:
   schedule:
-    # godziny w UTC: 07:30 i 16:20 = 8:30 i 17:20 czasu polskiego zimą (latem 9:30 i 18:20), pon-pt
+    # tylko zapas – cron GitHuba spóźnia się o 5–7 h; właściwe godziny: skan 8:46 (agent) + sesja.yml co godzinę
     - cron: "30 7 * * 1-5"
     - cron: "20 16 * * 1-5"
   workflow_dispatch:   # przycisk "Run workflow" do ręcznego uruchomienia
@@ -30,9 +30,6 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC || 'gpw-adam-90fff5f59c' }}
           NTFY_TEST: ${{ inputs.test_alert }}
       - name: Zapisz raport
-        run: |
-          git config user.name "skaner-bot"
-          git config user.email "skaner-bot@users.noreply.github.com"
-          git add docs/
-          git commit -m "Raport $(date -u +'%Y-%m-%d %H:%M')" || echo "brak zmian"
-          for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done
+        run: bash publikuj.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
