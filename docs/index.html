@@ -71,11 +71,17 @@ details.deb summary{font-size:14.5px;font-weight:600} details.deb[open] summary{
 .tw2{width:100%;border-collapse:collapse;font-size:14px} .tw2 td,.tw2 th{padding:5px 6px;border-bottom:1px solid var(--ln);text-align:left}
 .tw2 th{color:var(--mut);font-weight:600;font-size:12.5px}
 @media (max-width:560px){.top{padding:12px;gap:9px}.nr{width:30px;height:30px;font-size:16px}.tg span{display:block;min-width:0}.th a{font-size:21px}}
+
+.ryn p{margin:8px 0 0;font-size:14.5px}.ryn ul{margin:8px 0 0;padding-left:18px;font-size:14.5px}.ryn li{margin:6px 0}.ryn small{color:var(--mut);font-size:13px}
+.rh{display:flex;justify-content:space-between;gap:10px;font-size:16px}.rh span{color:var(--mut)}
+.skala{position:relative;height:10px;border-radius:6px;margin:10px 0 3px;background:linear-gradient(90deg,#4f8dff,#58c7c0 30%,#9aa1b1 50%,#f5b84b 72%,#f06a6a)}
+.skala i{position:absolute;top:-4px;width:6px;height:18px;border-radius:3px;background:var(--tx);border:1px solid var(--card);transform:translateX(-3px)}
+.rs{display:flex;justify-content:space-between;color:var(--mut);font-size:12.5px}.ryn details{margin-top:10px}.ryn summary{cursor:pointer;font-weight:600;font-size:14.5px}.waz b,.ryz{color:var(--warn)}
 </style></head>
 <body><div class="wrap"><h1>Skaner GPW <a class="tabw" href="wykresy.html">📈 Wykresy</a> <a class="tabw" href="plan.html">📋 Plan gry</a> <a class="tabw" href="wybory.html">👍 Moje wybory</a></h1>
-<div class="sub">Stan na 26.12.2026, godz. 22:09<b id="wiek"></b> · 123 spółek · kliknij nazwę spółki, żeby otworzyć wykres</div>
+<div class="sub">Stan na 26.12.2026, godz. 22:50<b id="wiek"></b> · 123 spółek · kliknij nazwę spółki, żeby otworzyć wykres</div>
 <div class="box ok">📅 <b>Dane z sesji śr. 23.12</b> → kupno na otwarciu pon. 28.12</div>
-<div class="box ok">🟢 Rynek (średnia płynnych spółek) nad SMA200 – gramy normalnie. RSI2 rynku: 99.</div><div class="box ok">📅 <b>Sezon:</b> 27.12 → 15.01 bywał mocny: płynne spółki średnio +3,5% (10 z 13 lat), a najsłabsze spółki mijającego roku +4,6% (12 z 13 lat).</div>
+<div class="box ok">🟢 Rynek (średnia płynnych spółek) nad SMA200 – gramy normalnie. RSI2 rynku: 99.</div><div class="box ryn"><div class="rh"><b>🌡️ Temperatura rynku: 71/100</b> <span>ciepło</span></div><div class="skala"><i style="left:71%"></i></div><div class="rs"><span>strach</span><span>euforia</span></div><p>Przy podobnej temperaturze rynek po 4 tygodniach był wyżej w <b>66%</b> przypadków, średnio <b>+1,5%</b> (zwykle 62%, +1,3%). Spadek o co najmniej 5% po drodze: <b>13%</b> (zwykle 17%).</p><ul><li>🔥 Rynek krótkoterminowo wykupiony (RSI2 99)<br><small>historycznie bez większego znaczenia: po 4 tyg. średnio +1,7%, wyżej w 67% · spadek ≥5% po drodze: 11% · takich okresów: 99</small></li></ul><p class="rm">📅 Grudzień od 2014: średnio +2,0%, na plus 10 z 13 lat · styczeń: +3,7%, 11 z 13.</p><details><summary>🗓️ Ważne wydarzenia w 2 tygodnie (6)</summary><ul><li class=waz><b>śr. 30.12</b> Ostatnia sesja 2026 roku<br><small>Po sesji GPW kasuje niezrealizowane zlecenia – limity trzeba złożyć od nowa.</small></li><li><b>czw. 31.12</b> GPW nieczynna: Sylwester</li><li><b>pt. 01.01</b> GPW nieczynna: Nowy Rok</li><li class=waz><b>pon. 04.01</b> Pierwsza sesja 2027 i start kont OKI<br><small>Możliwe zakupy pod nowe konta. Efektu nie da się sprawdzić na historii.</small></li><li><b>śr. 06.01</b> GPW nieczynna: Trzech Króli</li><li><b>pt. 08.01</b> 🇺🇸 Rynek pracy w USA (NFP)<br><small>Ok. 14:30, w trakcie sesji.</small></li></ul></details><details><summary>ℹ️ Jak to czytać</summary><p>Temperatura to nastrój, a nie prognoza. Sprawdziliśmy na latach 2014–2026: nawet wszystkie wskaźniki razem nie pozwalały przewidzieć większego spadku. Mocno wykupiony rynek zwykle rósł dalej, a panika częściej była okazją niż początkiem krachu. Dlatego traktuj to jako tło, a o wejściu niech decyduje plan gry.</p></details></div><div class="box ok">📅 <b>Sezon:</b> 27.12 → 15.01 bywał mocny: płynne spółki średnio +3,5% (10 z 13 lat), a najsłabsze spółki mijającego roku +4,6% (12 z 13 lat).</div>
 
 <h2>🔎 Moje spółki <small>wpisz skróty lub nazwy – zapamiętam je na tym urządzeniu</small></h2>
 <div class="szuk"><input id="q" type="text" inputmode="text" placeholder="np. PKN, CDR, Allegro" autocomplete="off" autocapitalize="characters"><button id="qx" title="Wyczyść">✕</button></div>
@@ -136,7 +142,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('.biore');if(!b)r
 if(i>=0)w.splice(i,1);else w.push({t:b.dataset.b,d:b.dataset.d,c:+b.dataset.c,y:b.dataset.y});try{localStorage.setItem(K,JSON.stringify(w))}catch(e){}mal()});mal();
 new MutationObserver(m=>{if(m.some(x=>[...x.addedNodes].some(n=>n.querySelector&&n.querySelector('.biore'))))mal()}).observe(document.body,{childList:true,subtree:true})})();
 // świeżość: wiek raportu + automatyczne przeładowanie, gdy na serwerze jest nowszy
-(()=>{const W=1798319393;const el=document.getElementById('wiek');
+(()=>{const W=1798321843;const el=document.getElementById('wiek');
 const pokaz=()=>{const m=Math.max(0,Math.round((Date.now()/1000-W)/60));el.textContent=m<60?` · ${m} min temu`:m<2880?` · ${Math.round(m/60)} godz. temu`:` · ${Math.round(m/1440)} dni temu`};
 const spr=async()=>{pokaz();try{const r=await fetch('wersja.json?'+Date.now(),{cache:'no-store'});const w=(await r.json()).w;
 if(w>W&&sessionStorage.getItem('odsw')!==String(w)){sessionStorage.setItem('odsw',String(w));location.replace(location.pathname+'?v='+w+location.hash)}}catch(e){}};
