@@ -238,6 +238,13 @@ Skrypty: `badania/skrypty/2026-12-26_bot_*.py`.
 - Portfel po równo z 17 krajów Europy i Ameryki Łac.: rynek 10% | 9% (obs. −42/−32), momentum 13% | 12% (−44/−33), wybicia 7% | 7% (−13/−18), pół na pół 10% | 9% (−30/−25).
 - Latynoskie spółki notowane w USA (66, dostępne typowo w XTB): momentum 16% | 11% vs rynek 8% | 18% – brak przewagi. Argentyna, Rumunia, Czechy, Węgry, Bałtyki osobno: za mało płynnych spółek z historią. Kolumbia i Peru: tylko przez spółki w USA.
 
+## 2026-12-27 – BOT NA SUCHO (start)
+- Pliki: bot.py, bot_gpw.py (silnik = portfel_sim.py), bot_spolki.json (3 019 spółek, 29 giełd; odświeżać co kwartał), docs/bot.html, docs/bot.json (stan), workflow bot.yml.
+- 4 portfele po 10 000 zł wirtualnie: GPW odbicia (plan), wybicia świat (52t, 3×, SMA100, wybór ridge, 20 miejsc), momentum (6+12 mies., top 5 z 16 krajów, co miesiąc), krypto BTC+ETH (SMA 20/50/100/200).
+- Test przed startem: wybicia z kupnem na OTWARCIU t+1: 25% / 25% (obs. −38%); momentum top 5 na kraj 15,5% / 11% vs rynek 10,5% / 8,6% (obs. −41%).
+- Odtworzenie 110 sesji GPW: 74 dopasowane wejścia, mediana różnicy 0,01 pp względem symulatora. Zagranica zgodna z ręcznym liczeniem do 0,005 pp.
+- Oceniać po ok. 50 zamkniętych transakcjach na portfel, zawsze względem „średniej spółki” (pole por).
+
 ## Kolejka hipotez do zbadania (agent badawczy bierze pierwszą niezbadaną)
 4. Reakcja na raporty kwartalne: luka po raporcie i dryf w kolejnych 5–10 sesjach. **29.11.2026: brak danych** – historii dat raportów nie da się pobrać z tego środowiska (Yahoo earnings_dates, bankier.pl, gpw.pl zablokowane przez proxy; t.calendar daje tylko najbliższą datę). Potrzebne źródło dat (np. plik CSV z kalendarzem raportów od Adama albo zbieranie dat na żywo przez skaner od teraz).
 9. Przełom roku: czy efekt 27.12→15.01 jest silniejszy dla małych spółek / przegranych roku po odjęciu rynku; jak wyglądał w latach 2005–2012.

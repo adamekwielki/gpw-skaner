@@ -1,0 +1,51 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bot na sucho – Skaner GPW</title>
+<style>:root{--bg:#0f1115;--card:#171a21;--tx:#eef0f4;--mut:#9aa1b1;--ln:#2a2f3a;--acc:#3ddc97;--warn:#f5b84b;--bad:#f06a6a}
+@media (prefers-color-scheme: light){:root{--bg:#f4f5f7;--card:#fff;--tx:#12151c;--mut:#5d6474;--ln:#e0e3e9;--acc:#0e9a63;--warn:#b77c08;--bad:#d03f3f}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,Segoe UI,Arial,sans-serif}.wrap{max-width:820px;margin:0 auto;padding:18px 16px 40px}
+h1{margin:0 0 4px;font-size:22px}h1 a{font-size:.55em;margin-left:8px;padding:4px 10px;border:1px solid var(--ln);border-radius:8px;color:var(--acc);text-decoration:none;vertical-align:middle}
+h2{font-size:18px;margin:26px 0 10px}.mut{color:var(--mut);font-size:14px}ol,ul{padding-left:22px;margin:0}li{margin:7px 0}
+.tw{overflow-x:auto;background:var(--card);border:1px solid var(--ln);border-radius:12px}table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--ln);vertical-align:top}tr:last-child td{border-bottom:0}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{padding:12px 14px;border-radius:12px;border:1px solid var(--ln);background:var(--card);margin:10px 0}.box.w{border-color:var(--warn)}
+input{background:var(--bg);color:var(--tx);border:1px solid var(--ln);border-radius:8px;padding:9px 10px;font-size:16px;width:140px}#wyn{margin-top:10px}#wyn b{color:var(--acc)}
+.pf{padding:14px;border-radius:14px;border:1px solid var(--ln);background:var(--card);margin:12px 0}.pf h2{margin:0;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.pl{color:var(--acc)}.mi{color:var(--bad)}.pf p{margin:6px 0 0}.pf details{margin-top:10px}.pf summary{cursor:pointer;font-weight:600}.pf .tw{margin-top:8px}.pf td,.pf th{padding:8px 10px}.pf small{color:var(--mut)}
+.kf{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin-top:10px}.kf div{background:var(--bg);border-radius:10px;padding:8px 10px;font-size:15px}.kf span{display:block;color:var(--mut);font-size:12.5px}
+svg{width:100%;height:auto;display:block}.leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;margin-top:6px}.leg i{display:inline-block;width:12px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}td.n{text-align:right;white-space:nowrap}</style></head><body><div class="wrap">
+<h1>🤖 Bot na sucho <a href="index.html">← Skaner</a> <a href="plan.html">📋 Plan gry</a></h1>
+<div class="mut" id="stan">Wczytuję…</div>
+<div class="box">Cztery portfele po 10 000 zł <b>na niby</b>. Bot nie jest połączony z żadnym kontem. Zlecenie zapisuje po zamknięciu sesji, a cenę dostaje dopiero z następnej, więc nie może podglądać przyszłości.</div>
+<div id="blad"></div><div class="box" id="wyk"></div><div id="pf"></div>
+<h2>Jak to czytać</h2><ul><li><b>Średnia spółka</b> to wynik, gdyby kupić po równo wszystkie płynne spółki z tej samej listy. Bot ma sens dopiero, gdy ją wyprzedza albo wyraźnie mniej spada.</li>
+<li>Koszty kupna i sprzedaży razem: GPW 0,4%, zagranica 0,5%, krypto 0,25%. Zmiany kursów walut są wliczone.</li><li>Nie liczymy podatku ani tego, że duże zlecenie samo rusza kurs.</li>
+<li>Pierwsze wnioski po ok. 50 zamkniętych transakcjach w portfelu. Wcześniej to głównie przypadek.</li></ul>
+<p class="mut">To nie jest porada inwestycyjna.</p></div>
+<script>
+const O={gpw:["📉 Odbicia na GPW","#3ddc97","Zasady z „Planu gry”: najwyżej 5 pozycji, kupno z limitem, szybka sprzedaż.","9–19% rocznie, spadek do 25%"],
+wybicia:["🌍 Wybicia na świecie","#7aa2ff","29 giełd. Kupno na rocznym szczycie przy obrocie co najmniej 3 razy większym niż zwykle, sprzedaż pod średnią ze 100 sesji. Najwyżej 20 spółek.","ok. 25% rocznie, spadek do 38%"],
+momentum:["💪 Najsilniejsze spółki","#f5b84b","Raz w miesiącu po 5 najsilniejszych spółek z 14 krajów Europy, Brazylii i Meksyku.","11–15% rocznie, spadek do 41%"],
+krypto:["₿ Krypto z trendem","#d68cff","Bitcoin i Ethereum. Im więcej średnich (20, 50, 100, 200 dni) kurs ma pod sobą, tym większy udział.","od 18% do 59% rocznie zależnie od okresu, spadek do 48%"]};
+const T={panika:"🔥 panika",wystrzal:"🚀 wystrzał",cofniecie:"📉 mocne cofnięcie",rsi2:"📉 RSI2","5spadkow":"📉 5 spadków",wybicie:"szczyt + obrót","siła":"siła",trend:"trend","zmiana udziału":"zmiana udziału"};
+const e=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const zl=x=>x.toLocaleString("pl-PL",{maximumFractionDigits:0})+" zł",pr=(x,d=1)=>(x>0?"+":x<0?"−":"")+Math.abs(x).toLocaleString("pl-PL",{minimumFractionDigits:d,maximumFractionDigits:d})+"%",kl=x=>x>0?"pl":x<0?"mi":"",kr=x=>x==null?"":x.toLocaleString("pl-PL",{maximumFractionDigits:x<10?3:2}),da=d=>d?d.slice(8,10)+"."+d.slice(5,7):"";
+const tab=(g,w)=>'<div class="tw"><table><tr>'+g.map(x=>"<th>"+x+"</th>").join("")+"</tr>"+w.map(r=>"<tr>"+r.join("")+"</tr>").join("")+"</table></div>";
+const sp=x=>`<td><b>${e(x.n)}</b><br><small>${e(x.s)}${x.r=="krypto"||x.r=="pl"?"":" · "+e(KR[x.r]||x.r)}</small></td>`;
+const KR={"pl": "Polska", "ro": "Rumunia", "se": "Szwecja", "no": "Norwegia", "dk": "Dania", "fi": "Finlandia", "es": "Hiszpania", "pt": "Portugalia", "it": "Włochy", "fr": "Francja", "be": "Belgia", "nl": "Holandia", "de": "Niemcy", "gb": "W. Brytania", "at": "Austria", "ch": "Szwajcaria", "my": "Malezja", "sa": "Arabia S.", "br": "Brazylia", "mx": "Meksyk", "kr": "Korea", "tw": "Tajwan", "us": "USA", "jp": "Japonia", "hk": "Hongkong", "au": "Australia", "ca": "Kanada", "il": "Izrael", "sg": "Singapur"};
+fetch("bot.json?"+Date.now()).then(r=>r.json()).then(B=>{
+ document.getElementById("stan").textContent=`Start ${B.start.split("-").reverse().join(".")} · ostatnia aktualizacja ${B.stan}`;
+ if(B.bledy&&B.bledy.length)document.getElementById("blad").innerHTML='<div class="box w">⚠️ Ostatnio nie udało się odświeżyć części danych: '+e(B.bledy.join(", "))+". Bot spróbuje ponownie przy następnym uruchomieniu.</div>";
+ let D=Object.keys(O).map(k=>[k,B.portfele[k].krzywa.map(x=>[x[0],(x[1]/1e4-1)*100])]),dn=[...new Set(D.flatMap(x=>x[1].map(y=>y[0])))].sort(),W=document.getElementById("wyk");
+ if(dn.length<3)W.innerHTML="📈 Wykres pojawi się po kilku dniach działania.";
+ else{let v=D.flatMap(x=>x[1].map(y=>y[1])).concat(0),a=Math.min(...v),b=Math.max(...v);if(b-a<2){a-=1;b+=1}const X=d=>70+dn.indexOf(d)/(dn.length-1)*614,Y=y=>12+(b-y)/(b-a)*216;
+  let s='<svg viewBox="0 0 700 256" role="img" aria-label="Wynik portfeli w procentach">';for(let i=0;i<=4;i++){let y=a+(b-a)*i/4;s+=`<line x1="70" x2="684" y1="${Y(y)}" y2="${Y(y)}" stroke="var(--ln)"/><text x="64" y="${Y(y)+6}" text-anchor="end" font-size="19" fill="var(--mut)">${y.toFixed(1).replace(".",",").replace("-","−")}%</text>`}
+  D.forEach(([k,p])=>s+=`<polyline fill="none" stroke="${O[k][1]}" stroke-width="2.5" stroke-linejoin="round" points="${p.map(q=>X(q[0])+","+Y(q[1])).join(" ")}"/>`);
+  s+=`<text x="70" y="250" font-size="19" fill="var(--mut)">${da(dn[0])}</text><text x="684" y="250" text-anchor="end" font-size="19" fill="var(--mut)">${da(dn[dn.length-1])}</text></svg>`;W.innerHTML=s+'<div class="leg">'+D.map(([k])=>`<span><i style="background:${O[k][1]}"></i>${O[k][0]}</span>`).join("")+"</div>"}
+ document.getElementById("pf").innerHTML=Object.keys(O).map(k=>{const P=B.portfele[k],w=P.krzywa[P.krzywa.length-1],r=(w[1]/1e4-1)*100,b=(w[2]/1e4-1)*100;let m=0,dd=0;P.krzywa.forEach(x=>{m=Math.max(m,x[1]);dd=Math.min(dd,x[1]/m-1)});
+  const Z=P.hist.filter(h=>h.wyn!=null),wg=Z.filter(h=>h.wyn>0).length;
+  let h=`<div class="pf" style="border-left:4px solid ${O[k][1]}"><h2><span>${O[k][0]}</span><span class="${kl(r)}">${pr(r)}</span></h2><p class="mut">${O[k][2]}</p><div class="kf"><div><span>Wartość</span>${zl(w[1])}</div><div><span>${k=="krypto"?"Zwykłe trzymanie":"Średnia spółka"}</span>${pr(b)}</div><div><span>Najgłębszy spadek</span>${pr(dd*100)}</div><div><span>${k=="krypto"?"Zmiany udziału":"Zamknięte transakcje"}</span>${k=="krypto"?P.hist.length:Z.length+(Z.length?` · ${Math.round(wg/Z.length*100)}% na plus`:"")}</div></div><p class="mut">W teście na historii: ${O[k][3]}.</p>`;
+  if(P.zlec.length)h+=`<details open><summary>Zlecenia na następną sesję (${P.zlec.length})</summary>`+tab(["Spółka","Powód","Kupno"],P.zlec.map(z=>[sp(z),`<td>${e(T[z.typ]||z.typ)}${z.opis?`<br><small>${e(z.opis)}</small>`:""}</td>`,`<td class="n">${z.cena?"limit "+kr(z.cena):"na otwarciu"}<br><small>kurs ${kr(z.kurs)}</small></td>`]))+"</details>";
+  if(P.poz.length)h+=`<details><summary>Otwarte pozycje (${P.poz.length})</summary>`+tab(["Spółka","Od","Wynik"],[...P.poz].sort((a,b)=>b.wart/(b.kw||1)-a.wart/(a.kw||1)).map(q=>[sp(q),`<td>${da(q.we)||"–"}<br><small>${e(T[q.typ]||q.typ)}</small></td>`,q.kw?`<td class="n ${kl(q.wart/q.kw-1)}">${pr((q.wart/q.kw-1)*100)}<br><small>${q.sprzedaj?"sprzedaż na otwarciu":zl(q.wart)}</small></td>`:`<td class="n">${zl(q.wart)}<br><small>udział ${Math.round(q.wart/w[1]*100)}%</small></td>`]))+"</details>";
+  if(P.hist.length)h+=`<details><summary>Historia (${P.hist.length})</summary>`+tab(["Spółka","Kiedy","Wynik"],[...P.hist].reverse().slice(0,60).map(q=>[sp(q),`<td>${da(q.we)}${q.wy!=q.we?" → "+da(q.wy):""}<br><small>${e(q.powod)}</small></td>`,`<td class="n ${kl(q.wyn||0)}">${q.wyn==null?"":pr(q.wyn)}</td>`]))+"</details>";
+  if(!P.poz.length&&!P.zlec.length)h+=`<p>${k=="momentum"?"Pierwszy zakup na początku stycznia, potem zmiany raz w miesiącu.":"Na razie brak pozycji i zleceń. Bot czeka na sygnał."}</p>`;
+  return h+"</div>"}).join("");
+}).catch(()=>document.getElementById("stan").textContent="Nie udało się wczytać danych bota. Odśwież stronę za chwilę.");
+</script></body></html>

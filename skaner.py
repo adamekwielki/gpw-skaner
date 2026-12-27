@@ -1061,7 +1061,7 @@ def raport(wyniki, plik, rynek, sektory, panika, wyniki_html="", pozycje=(), ter
     wersja = int(dt.datetime.now().timestamp())
     strona = f"""<!doctype html><html lang="pl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Skaner GPW</title><style>{CSS}{CSS_RYNEK}</style></head>
-<body><div class="wrap"><h1>Skaner GPW <a class="tabw" href="wykresy.html">📈 Wykresy</a> <a class="tabw" href="plan.html">📋 Plan gry</a> <a class="tabw" href="wybory.html">👍 Moje wybory</a></h1>
+<body><div class="wrap"><h1>Skaner GPW <a class="tabw" href="wykresy.html">📈 Wykresy</a> <a class="tabw" href="plan.html">📋 Plan gry</a> <a class="tabw" href="wybory.html">👍 Moje wybory</a> <a class="tabw" href="bot.html">🤖 Bot</a></h1>
 <div class="sub">Stan na {teraz}<b id="wiek"></b> · {len(wyniki)} spółek · kliknij nazwę spółki, żeby otworzyć wykres</div>
 {dane_html}
 <div class="box {rk}">{rynek[1]}</div>{termometr}{pan}{sezon}
