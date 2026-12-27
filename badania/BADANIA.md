@@ -245,15 +245,33 @@ Skrypty: `badania/skrypty/2026-12-26_bot_*.py`.
 - Odtworzenie 110 sesji GPW: 74 dopasowane wejścia, mediana różnicy 0,01 pp względem symulatora. Zagranica zgodna z ręcznym liczeniem do 0,005 pp.
 - Oceniać po ok. 50 zamkniętych transakcjach na portfel, zawsze względem „średniej spółki” (pole por).
 
+## 🎆 Przełom roku – małe vs duże spółki i przegrani roku (hipoteza 9) – badanie 27.12.2026
+Skrypty: `badania/skrypty/2026-12-27_przelom*.py`. Dane: yfinance dzienne (auto_adjust=True, pełna historia) 139 spółek z TICKERY, 2001–2026 (Yahoo nie ma WIG20/WIG – brak czystego indeksu). Okno: kupno na otwarciu pierwszej sesji ≥ 27.12, sprzedaż na zamknięciu ostatniej ≤ 15.01, koszt 0,4%. Płynne = mediana obrotu 20 sesji ≥ 200 tys. zł (wariant 50 tys.), cena ≥ 1 zł. „Nadwyżka” = wynik grupy minus równowagowa średnia płynnych spółek w tym samym oknie. Małe/duże = dolna/górna 1/3 obrotu 60 sesji; przegrani/zwycięzcy = dolne/górne 20% zwrotu od 1.01. Okresy: 2013–25 (gdzie efekt zauważono 14.11) i 2001–12 (nowe, „test wsteczny”; tylko 10–32 płynne spółki rocznie). Placebo: okna 27. → 15. kolejnego miesiąca w miesiącach I–XI (kontrola efektu przełomu miesiąca) i losowe okna 19 dni.
+| Grupa (nadwyżka, pkt) | 2001–12 (11 lat) | 2013–25 (13 lat) | placebo koniec miesiąca 01–12 / 13–25 |
+|---|---|---|---|
+| cały rynek (wynik bezwzględny) | +0,9% (7/11) | +3,5% (10/13) | −0,2% / +0,2% |
+| małe | +1,1 (8/11) | +2,3 (10/13, t=3,0) | −0,1 / +0,3 |
+| duże | −1,8 (4/11) | −2,0 (1/13) | +0,5 / −0,3 |
+| **małe − duże** | **+2,9 (9/11, t=1,9)** | **+4,2 (12/13, t=3,3)** | −0,6 / +0,7 |
+| przegrani roku | +0,1 (7/11) | +0,6 (6/13) | −0,5 / −0,5 |
+| małe i przegrane | +2,0 (7/11) | +1,5 (8/13) | 0,0 / −0,4 |
+| najbardziej zmienne 20% | +2,6 (8/11) | +2,0 (9/13) | −0,6 / +0,2 |
+- **Próg 50 tys. zł** (więcej spółek w starych latach): małe − duże +3,0 (10/12) / +4,25 (13/13); rynek +2,9% / +4,2%; przegrani +1,1 (5/12) / +2,1 (11/13); małe i przegrane +3,1 / +3,3 → efekt przegranych pojawia się dopiero w najmniej płynnych.
+- **Daty:** start 20.12: małe − duże +5,0 / +3,8; start 31.12: +2,9 / +2,1; start 2.01: +2,3 / +1,8 → część efektu jest przed Nowym Rokiem. Wyjście 8.01: +0,7 / +3,3; 31.01: +3,5 / +4,5.
+- Grudniowe okno małych spółek bije średnio 65% okien z innych miesięcy tego samego roku (16/24 lat ≥ połowy).
+- **Ocena: działa – klasyczny „efekt stycznia” małych spółek, obecny w obu okresach** (małe − duże dodatnie w 21/24 lat, placebo ≈ 0). Odpowiedź na hipotezę: ponad rynek liczy się **wielkość, nie bycie przegranym roku** (przegrani bez własnego efektu przy progu 200 tys.). Wzrost całego rynku w oknie w latach 2001–12 był słaby (+0,9%, 7/11) – „+3,5% dla wszystkich” to głównie ostatnie 13 lat. Pewność umiarkowana: 24 niezależne obserwacje, w starych latach mało spółek, lista dzisiejsza (placebo ma ten sam błąd, więc nadwyżka jest uczciwsza niż wynik bezwzględny), wielkość mierzona obrotem, a spread małych spółek (0,5–0,8%) zjada ok. 0,5 pkt.
+- Koszyk obserwacyjny na 2026/27 (dane do 23.12): `badania/dane/przelom_2026_koszyk.csv` (41 małych, 41 dużych; próg małych: obrót ≤ 630 tys. zł).
+
 ## Kolejka hipotez do zbadania (agent badawczy bierze pierwszą niezbadaną)
 4. Reakcja na raporty kwartalne: luka po raporcie i dryf w kolejnych 5–10 sesjach. **29.11.2026: brak danych** – historii dat raportów nie da się pobrać z tego środowiska (Yahoo earnings_dates, bankier.pl, gpw.pl zablokowane przez proxy; t.calendar daje tylko najbliższą datę). Potrzebne źródło dat (np. plik CSV z kalendarzem raportów od Adama albo zbieranie dat na żywo przez skaner od teraz).
-9. Przełom roku: czy efekt 27.12→15.01 jest silniejszy dla małych spółek / przegranych roku po odjęciu rynku; jak wyglądał w latach 2005–2012.
 10. 🔥 Panika na 14 latach wypada dużo słabiej niż w pierwotnym teście 2-letnim (84–85% zyskownych, śr. +0,3% / +0,9%, 36/55 kwartałów na plus vs „~95%, +2,5%”) – sprawdzić na danych godzinowych i szukać filtra (głębsze RSI2 rynku < 5, spółka −15%, RSI2 spółki, odległość od szczytu 52 tyg.), zanim uznamy ją za najsilniejszą regułę.
 11. 🌙 Dogrywka – filtry nocy: czy wynik zależy od sesji w USA po 17:00 (S&P od 17:00 do zamknięcia), od siły całego rynku tego dnia i od ESPI/raportu w dniu skoku; oraz czy łączenie z 🚀 wystrzałem (sprzedaż rano, potem limit 38,2/61,8%) poprawia łączny wynik.
 12. Po odcięciu dużej dywidendy (≥ 3%): czy sygnały 📉 RSI2 / 📉 mocne cofnięcie / 5 spadków w ciągu 10 sesji od odcięcia są słabsze niż zwykle (badanie 29.11: sama spółka po odcięciu traci do rynku ~1 pkt w 10 sesji) – jeśli tak, ostrzeżenie w skanerze.
 15. 🩸 Luka paniki – wykonanie przed otwarciem: czy da się przewidzieć dzień luki paniki przed 9:00 (S&P/kontrakty < −2%, VIX, DAX rano, kurs ostatniej świecy) i czy zlecenia z limitem −4…−7% poniżej zamknięcia, złożone przed otwarciem na zmienne płynne spółki (wysoka beta do rynku), łapią efekt z badania 20.12 bez kupowania w zwykłe dni (wtedy luka ≤ −4% po otwarciu dalej traci).
+16. 🎆 Przełom roku na żywo i w regułach: (a) po 15.01.2027 policzyć koszyk z `badania/dane/przelom_2026_koszyk.csv` (małe vs duże, otwarcie 28.12 → zamknięcie 15.01); (b) na danych 2013–26 sprawdzić, czy sygnały odbicia (📉 cofnięcie, RSI2, 🔥 panika) w małych spółkach w oknie 20.12–15.01 dają więcej niż te same sygnały w dużych i w innych miesiącach – czy dawać punkty za małą spółkę w tym oknie.
 
 ## Dziennik prac (najnowsze na górze)
+- 2026-12-27: badanie tygodniowe – hipoteza 9 (🎆 przełom roku, 2001–2025): małe spółki biją duże w oknie 27.12→15.01 o +2,9 pkt (2001–12, 9/11 lat) i +4,2 pkt (2013–25, 12/13), placebo ≈ 0; przegrani roku bez własnego efektu (+0,1 / +0,6 pkt); wzrost całego rynku w oknie przed 2013 słaby (+0,9%) → „działa”, pewność umiarkowana; propozycja punktów dla małych spółek w oknie w raporcie; nowa hipoteza 16. Hipoteza 4 dalej bez danych. Na żywo (stan 23.12): 133 zamknięte, 77%, śr. +1,19%; tydzień 21–23.12: 10 zamkniętych, 50%, −0,67%; plan 52 szt. 88%, +1,8% vs poza planem 54 szt. 81%, +0,7%.
 - 2026-12-26: bot – jedyna sprawdzona droga do GPW przez API to Interactive Brokers (od ok. 20 tys. zł); FTMO bez GPW i bez naszej przewagi; plan na 7 innych giełdach dużo słabszy.
 - 2026-12-26: koszty XTB (prowizja 0%, spread mierzony i pokazywany na kartach) i test szybkiego zamykania: TP +3% +2,2% vs +0,9% po 1–2 h.
 - 2026-12-26: przycisk „👍 biorę” i strona docs/wybory.html (wybory Adama vs wszystkie sygnały; dane tylko w jego przeglądarce – agent ich nie widzi).
