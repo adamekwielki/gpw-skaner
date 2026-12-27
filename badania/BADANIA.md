@@ -228,6 +228,16 @@ Skrypty: `badania/skrypty/2026-12-26_bot_*.py`.
 - **Portfel łączony 50% wybicia świat, 40% plan GPW (ostrożny), 10% krypto:** 30% / 20%, obs. −19%, Sharpe 1,86; korelacje tygodniowe 0,03–0,19. Po części w próbie (wybór ridge uczony do 2020).
 - **Odrzucone:** surowce/obligacje/waluty pod trendem (0–5%), rewers walut, kupno po otwarciu po dobrej sesji w USA (wszystko w luce), dni tygodnia, przełom miesiąca (słabnie po 2014), rotacja krajów; noc po mocnym zamknięciu działa tylko tam, gdzie są limity wahań (Turcja, Tajwan, Katar, Arabia S.) – nie do kupienia.
 
+## 2026-12-27 (noc) – kraje i regiony osobno (Europa, Ameryka Łac., Turcja, RPA, Zatoka, Azja PW)
+- 16 taktyk × 27 regionów/krajów, 5–10 miejsc, koszt 0,5%, USD, tylko dojrzałe spółki; trening 15–20, test 21–26. Zapis: trening | test, w nawiasie rynek.
+- **Momentum (najsilniejsze spółki 6 lub 12 mies., wymiana co miesiąc)** jako jedyne działa szeroko: 12m bije rynek w 20/27 w obu okresach z osobna (14 w obu naraz), mediana +4,8 / +2,5 pp; 6m 18 i 23 (15 naraz). Obsunięcia −40…−60%.
+- Ameryka Płd. (BR+CL): momentum 12m 16% | 14% (9% | 8%), obs. −61/−50%. Skandynawia: momentum 12m 20% | 17% (15% | 9%). Europa Zach.: momentum 6m 27% | 14% (13% | 7%). W. Brytania: momentum 6m 17% | 14% (7% | 8%). Norwegia: momentum 12m 17% | 19% (8% | 14%).
+- Wybicia 3× obrót (60 sesji/SMA100/SMA50): Turcja 30% | 37% (5% | 10%), Azja Płd.-Wsch. SMA50 42% | 19% (10% | 1%), Zatoka SMA100 8% | 19% (5% | 6%), Niemcy SMA100 18% | 10% (15% | 7%).
+- **Odbicia (cofnięcie, RSI2, panika z limitem) nie biją rynku nigdzie w 21–26** – mało czasu w rynku, w zwrocie rocznym poza GPW słabo.
+- **Wybieranie najlepszej taktyki osobno dla kraju to pułapka:** zwycięzca z treningu pobił rynek w teście tylko w 5 z 17 krajów Europy i Ameryki Łac.
+- Portfel po równo z 17 krajów Europy i Ameryki Łac.: rynek 10% | 9% (obs. −42/−32), momentum 13% | 12% (−44/−33), wybicia 7% | 7% (−13/−18), pół na pół 10% | 9% (−30/−25).
+- Latynoskie spółki notowane w USA (66, dostępne typowo w XTB): momentum 16% | 11% vs rynek 8% | 18% – brak przewagi. Argentyna, Rumunia, Czechy, Węgry, Bałtyki osobno: za mało płynnych spółek z historią. Kolumbia i Peru: tylko przez spółki w USA.
+
 ## Kolejka hipotez do zbadania (agent badawczy bierze pierwszą niezbadaną)
 4. Reakcja na raporty kwartalne: luka po raporcie i dryf w kolejnych 5–10 sesjach. **29.11.2026: brak danych** – historii dat raportów nie da się pobrać z tego środowiska (Yahoo earnings_dates, bankier.pl, gpw.pl zablokowane przez proxy; t.calendar daje tylko najbliższą datę). Potrzebne źródło dat (np. plik CSV z kalendarzem raportów od Adama albo zbieranie dat na żywo przez skaner od teraz).
 9. Przełom roku: czy efekt 27.12→15.01 jest silniejszy dla małych spółek / przegranych roku po odjęciu rynku; jak wyglądał w latach 2005–2012.

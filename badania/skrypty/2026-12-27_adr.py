@@ -1,0 +1,9 @@
+import yfinance as yf,warnings,logging; warnings.filterwarnings('ignore'); logging.disable(50)
+L='''VALE PBR PBR-A ITUB BBD BBDO ABEV GGB SID SUZ BSBR UGP VIV TIMB CIG ELP EBR SBS BRFS ERJ EMBJ AXIA NU XP STNE PAGS VTEX CZZ CSAN ZENV AFYA ARCE MELI GGAL YPF BMA BBAR SUPV PAM TEO TGS CEPU EDN LOMA IRS CRESY CRESW DESP GLOB SQM BCH BSAC ENIC LTM CCU ITCL EC CIB AVAL TGLS BAP BVN SCCO IFS CPAC AMX FMX KOF CX TV ASR PAC OMAB VLRS BSMX CPA DLO DOLE AGRO ARCO CAAP TX INTR PRMW'''.split()
+d=yf.download(L,start='2012-06-01',auto_adjust=True,progress=False); n=d['Close'].notna().sum(); d=d.loc[:,d.columns.get_level_values(1).isin(n[n>300].index)]; d.astype('float32').to_pickle('sw/lat.pkl'); print('ADR',len(set(d.columns.get_level_values(1))),list(n[n<=300].index))
+A='''GGAL YPFD BMA BBAR SUPV PAMP TECO2 TGSU2 TGNO4 CEPU EDN LOMA IRSA CRES ALUA TXAR COME BYMA VALO MIRG TRAN METR DGCU2 HARG CVH BHIP BPAT AGRO MOLI LEDE CAPX CARC CECO2 CADO DYCA FERR GAMI GARO GCLA INVJ LONG MOLA MORI OEST PATA RICH ROSE SAMI SEMI AUSO BOLT GBAN CGPA2 CTIO DOME FIPL HAVA INTR POLL RIGO'''.split()
+d=yf.download([x+'.BA' for x in A],start='2012-06-01',auto_adjust=True,progress=False); n=d['Close'].notna().sum(); d=d.loc[:,d.columns.get_level_values(1).isin(n[n>300].index)]; d.astype('float32').to_pickle('sw/ar.pkl'); print('AR',len(set(d.columns.get_level_values(1))))
+# kurs CCL: YPFD.BA*1/YPF (1 ADR = 1 akcja) i GGAL (10 akcji)
+import pandas as pd
+a=d['Close']; u=pd.read_pickle('sw/lat.pkl')['Close']; ccl=pd.concat([a['GGAL.BA']*10/u['GGAL'],a['YPFD.BA']/u['YPF'],a['PAMP.BA']*25/u['PAM']],axis=1).median(axis=1).dropna(); print(ccl.resample('YE').last().round(1).tolist())
+f=pd.read_pickle('sw/fx.pkl'); f=f.drop(columns=[c for c in ('ARSCCL',) if c in f]); f['ARSCCL']=ccl.reindex(f.index).ffill(); f.to_pickle('sw/fx.pkl')
