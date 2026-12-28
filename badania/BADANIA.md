@@ -262,6 +262,12 @@ Skrypty: `badania/skrypty/2026-12-27_przelom*.py`. Dane: yfinance dzienne (auto_
 - **Ocena: działa – klasyczny „efekt stycznia” małych spółek, obecny w obu okresach** (małe − duże dodatnie w 21/24 lat, placebo ≈ 0). Odpowiedź na hipotezę: ponad rynek liczy się **wielkość, nie bycie przegranym roku** (przegrani bez własnego efektu przy progu 200 tys.). Wzrost całego rynku w oknie w latach 2001–12 był słaby (+0,9%, 7/11) – „+3,5% dla wszystkich” to głównie ostatnie 13 lat. Pewność umiarkowana: 24 niezależne obserwacje, w starych latach mało spółek, lista dzisiejsza (placebo ma ten sam błąd, więc nadwyżka jest uczciwsza niż wynik bezwzględny), wielkość mierzona obrotem, a spread małych spółek (0,5–0,8%) zjada ok. 0,5 pkt.
 - Koszyk obserwacyjny na 2026/27 (dane do 23.12): `badania/dane/przelom_2026_koszyk.csv` (41 małych, 41 dużych; próg małych: obrót ≤ 630 tys. zł).
 
+## 2026-12-28 – typy przed startem OKI (28.12 → 15.01)
+- Akcji ze zwykłego rachunku NIE da się przenieść na OKI (XTB, Bankier) → zakup teraz to gra pod popyt innych, nie ulga podatkowa.
+- Małe spółki (niższa połowa obrotu, płynne ≥200 tys. zł) 27.12→15.01, 2012–2025, koszt 0,6%: +5,7% vs wszystkie +3,9%. Najlepiej: słaby ostatni miesiąc (+2,7 pkt), daleko od szczytu (+3,1), duża zmienność (+3,8). Przy szczycie: +0,1.
+- Koszyk 6 z rankingu (zmienność − 1 mies. − odległość od szczytu): śr. +7,2%, 12/14 lat na plus, najgorszy −4,4%, pojedyncza spółka 74% / najgorsza −20%. Reguła dobrana na tych samych latach – na żywo licz na mniej.
+- Lista do rozliczenia po 15.01: badania/dane/oki_2026_typy.csv. Skrypty: 2026-12-28_oki*.py.
+
 ## Kolejka hipotez do zbadania (agent badawczy bierze pierwszą niezbadaną)
 4. Reakcja na raporty kwartalne: luka po raporcie i dryf w kolejnych 5–10 sesjach. **29.11.2026: brak danych** – historii dat raportów nie da się pobrać z tego środowiska (Yahoo earnings_dates, bankier.pl, gpw.pl zablokowane przez proxy; t.calendar daje tylko najbliższą datę). Potrzebne źródło dat (np. plik CSV z kalendarzem raportów od Adama albo zbieranie dat na żywo przez skaner od teraz).
 10. 🔥 Panika na 14 latach wypada dużo słabiej niż w pierwotnym teście 2-letnim (84–85% zyskownych, śr. +0,3% / +0,9%, 36/55 kwartałów na plus vs „~95%, +2,5%”) – sprawdzić na danych godzinowych i szukać filtra (głębsze RSI2 rynku < 5, spółka −15%, RSI2 spółki, odległość od szczytu 52 tyg.), zanim uznamy ją za najsilniejszą regułę.
