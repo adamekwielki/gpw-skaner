@@ -174,76 +174,6 @@
    }
   ]
  },
- "ENA": {
-  "data": "2026-12-10",
-  "regula": "🔥 Panika",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Brak ESPI/EBI Enei z 19.11–10.12 tłumaczącego spadek; tanieje cały sektor (7.12: Enea −3,2%, Tauron −2,6%, PGE −1,9%) po nieoficjalnych doniesieniach (8.12), że URE chce zamrozić taryfę G na 2027 na 495,16 zł/MWh przy wnioskach ok. 600 zł/MWh – możliwe rezerwy. Decyzja URE zapowiadana do 17.12 (w oknie trzymania), w połowie grudnia także WACC dystrybucji; w grudniu 2025 Enea po taryfie zawiązała rezerwę ok. 178 mln zł. III kw. 2026: przychody 6,07 mld zł (−5,7% r/r), EBITDA 1,14 mld (−10,4%), zysk netto 542 mln (−27,4%); 9M EPS 3,85 zł. Brak raportu okresowego i dywidendy w oknie; Skarb Państwa 52,29%.",
-  "byk": [
-   "Spadek o 12,6% w 5 sesji nastąpił bez komunikatu ESPI/EBI ani raportu w oknie, a w teście 14-letnim reguła paniki dawała 84–85% transakcji zyskownych (na żywo 87%).",
-   "Przecena dotyczy całego sektora i wynika z nieoficjalnych doniesień o taryfie, nie ze spółki; wcześniejsze sygnały na Enei dały średnio +1,8% z 12 transakcji.",
-   "Kurs 19,29 zł to ok. 5× zysk netto z 9 miesięcy (EPS 3,85 zł), a Skarb Państwa ma 52,29% – to nie profil słabych spółek odpowiadających za straty paniki."
-  ],
-  "niedzwiedz": [
-   "Decyzja URE o taryfie G (495,16 vs ok. 600 zł/MWh wnioskowane) zapowiadana do 17.12 – w oknie trzymania; grozi rezerwami, jak 178 mln zł w grudniu 2025.",
-   "Spadek nie jest paniką bez przyczyny: sektor tanieje na doniesieniach o taryfie, a w połowie grudnia dojdzie decyzja o WACC dystrybucji (oczekiwany spadek ~10% → 9%).",
-   "Reguła bez stopu przy pełnej pozycji: w teście 14-letnim śr. tylko +0,3–0,9%, 7% traci >10%, a zysk Enei spada (III kw. −27,4% r/r)."
-  ],
-  "ryzyko": "Największe ryzyko to decyzje URE o taryfie G 2027 (do 17.12) i o WACC dystrybucji – obie w oknie trzymania, możliwy ESPI o rezerwie jak w 2025. Sygnał unieważnia ESPI o rezerwie po decyzji URE albo zamknięcie poniżej 17,36 zł (−10%). Wejście tylko na otwarciu do 19,68 zł, rozważyć ½ pozycji, bez dokupowania.",
-  "zrodla": [
-   {
-    "t": "Grupa Enea szacuje, że w III kw. miała 1139 mln zł EBITDA – Strefa Inwestorów",
-    "u": "https://strefainwestorow.pl/wiadomosci/20261103/grupa-enea-szacuje-ze-iii-kw-miala-1139-mln-zl-ebitda-zysk-netto-jd-wyniosl-542"
-   },
-   {
-    "t": "ENEA SA – raport kwartalny 3/2026 – BiznesRadar",
-    "u": "https://www.biznesradar.pl/a/170631,enea-sa-raport-okresowy-kwartalny-skonsolidowany-3-2026-qsr"
-   },
-   {
-    "t": "Ceny prądu w 2027 roku bez podwyżek? URE chce utrzymać obecne taryfy – Globenergia",
-    "u": "https://globenergia.pl/ceny-pradu-w-2027-roku-taryfy-ure/"
-   },
-   {
-    "t": "Mocne spadki Cognoru, banki i energia pod presją – dzień na GPW 7.12.2026",
-    "u": "https://xyz.pl/mocne-spadki-cognoru-banki-i-energia-pod-presja-dzien-na-gpw-7-grudnia-2026-r/"
-   }
-  ]
- },
- "PGE": {
-  "data": "2026-12-10",
-  "regula": "📉 Mocne cofnięcie",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Brak fundamentalnych ESPI PGE w ostatnich 3 tygodniach (1–9.12 tylko raporty MAR o transakcjach osób blisko związanych, kierunku nie ustalono). Spadek jest sektorowy (10.12 PGE ok. −3,8%) po doniesieniach z 8.12, że URE chce utrzymać taryfę G na 2027 na 495,16 zł/MWh przy wnioskach ok. 600 zł – analitycy szacują rezerwy na 1,5–2 mld zł łącznie dla PGE, Taurona i Enei; wcześniej PGE wzrosło o ponad 70% od końca sierpnia. W oknie: taryfy URE do 17.12 i WACC dystrybucji, NWZ Kogeneracji 16.12; w grudniu 2025 PGE po taryfie ogłosiło rezerwę w Obrocie. III kw. 2026: przychody 15,85 mld zł (+15% r/r), EBITDA powtarzalna 2,89 mld (+2%), C/Z 3,71, C/WK 0,72; brak raportu okresowego w oknie.",
-  "byk": [
-   "Reguła mocnego cofnięcia przez 14 lat dawała 85%/82% zyskownych transakcji i 13 z 14 lat na plus, a historia na PGE to średnio +3,3% z 11 sygnałów.",
-   "Spadek o 8,9% nie wynika z ESPI spółki, tylko z nieoficjalnych doniesień o taryfie, a kurs wciąż jest nad SMA200 po wzroście o 70% od końca sierpnia.",
-   "W oknie do 24.12 nie ma raportu okresowego ani aktywnych ostrzeżeń skanera, a C/Z 3,71 i C/WK 0,72 przy przychodach +15% r/r ograniczają ryzyko fundamentalne."
-  ],
-  "niedzwiedz": [
-   "Spadek ma przyczynę: URE ma utrzymać taryfę G na 495 zł/MWh zamiast wnioskowanych ~600 zł, co grozi rezerwami 1,5–2 mld zł dla trzech spółek.",
-   "W oknie 11–24.12 są decyzja taryfowa URE (do 17.12) i niższy WACC dystrybucji, a w grudniu 2025 po taryfie PGE ogłosiło rezerwę w segmencie Obrót.",
-   "Po wzroście o 70% od sierpnia spadek o 8,9% może być początkiem realizacji zysków w sektorze, a reguła bez stopu w 5% transakcji traci ponad 10%."
-  ],
-  "ryzyko": "Największe ryzyko to decyzja URE o taryfie G do 17.12 – rok temu po niej PGE ogłosiło ESPI o rezerwie, a spadek ma już jasną przyczynę. Sygnał unieważnia ESPI o rezerwie w Obrocie albo zamknięcie poniżej 15,20 zł przed 17.12. Reguła działa bez stopu, więc rozważyć mniejszą pozycję zamiast pełnej i nie dokładać.",
-  "zrodla": [
-   {
-    "t": "Ceny prądu w 2027 roku bez podwyżek? URE chce utrzymać obecne taryfy – Globenergia",
-    "u": "https://globenergia.pl/ceny-pradu-w-2027-roku-taryfy-ure/"
-   },
-   {
-    "t": "Ile będzie kosztował prąd w przyszłym roku. Energetyka znów na celowniku – Parkiet",
-    "u": "https://www.parkiet.com/energetyka/art45365811-ile-bedzie-kosztowal-prad-w-przyszlym-roku-energetyka-znow-na-celowniku"
-   },
-   {
-    "t": "PGE podała wyniki za III kw. 2026 r.",
-    "u": "https://xyz.pl/?p=280194"
-   },
-   {
-    "t": "PGE – notowania, wskaźniki, komunikaty – BiznesRadar",
-    "u": "https://www.biznesradar.pl/notowania/PGE"
-   }
-  ]
- },
  "MBK": {
   "data": "2026-12-14",
   "regula": "mocne cofnięcie",
@@ -521,6 +451,111 @@
    {
     "t": "Projekt multiQure coraz bliżej giełdy (Strefa Inwestorów)",
     "u": "https://strefainwestorow.pl/wiadomosci/20260611/projekt-multiqure-coraz-blizej-gieldy-akcjonariusze-pure-biologics-zgodzili-sie"
+   }
+  ]
+ },
+ "MRB": {
+  "data": "2026-12-28",
+  "regula": "wybicie",
+  "werdykt": "z zastrzeżeniami",
+  "analityk": "Wybicie napędziła seria ESPI 21–23.12: obwodnica Kalisza (ok. 683,5 mln zł), S11 Szczecinek–Piła (452,85 mln zł) i warunkowa umowa na fabrykę EMP w Jaworznie (ok. 1,6 mld zł; etap I od 22.01.2027 tylko po osobnym zleceniu). Rekomendacje: Trigon kupuj, cel 15,50 zł (11.12), DM BOŚ kupuj, cel 18,30 zł (29.11). Wyniki 9M 2026: przychody +29% r/r, zysk netto +116%, C/Z ok. 9,7; nowe obligacje do 100 mln zł. Raportu okresowego, dywidendy ani WZA w oknie nie znaleziono; treść zawiadomienia z art. 69 nieznana.",
+  "byk": [
+   "Kurs 15,18 zł wybił roczny szczyt 15,05 zł przy wolumenie 1,8× mediany (próg 1,5×), a poprzednie wybicie MRB zamknięte 16.12 dało +2,1%.",
+   "Test 14 lat: +1,6%/+1,2% w 10 sesji, +2,3% w 20, 14/14 lat na plus, ~52% zyskownych, choć 27 wybić na żywo wypada słabiej (śr. +0,98%).",
+   "Ruch ma podstawy: ESPI 21–23.12 o dużych umowach (683,5 mln, 452,85 mln, warunkowa ok. 1,6 mld zł), zysk netto 9M +116% r/r, C/Z 9,7."
+  ],
+  "niedzwiedz": [
+   "Na żywo 27 zamkniętych wybić: 44% zyskownych, śr. +0,98%, mediana ok. −0,5% – poniżej oczekiwań; w teście 12% transakcji traci ponad 10%.",
+   "RSI2 rynku 100 po dziewiątej z rzędu sesji odbicia, a MRB jest świeżo po +6,4% (23.12) – wejście 29.12 grozi kupnem na lokalnym szczycie.",
+   "Od 15,18 zł do stopu 14,24 zł jest ok. 6% (przy wejściu 15,48 zł ok. 8%), a historia sygnałów spółki to tylko +0,7% śr. z 3."
+  ],
+  "ryzyko": "Największe ryzyko to wejście na lokalnym szczycie: RSI2 rynku 100, dziewiąta sesja odbicia, MRB po +6,4% 23.12, nieznana treść zawiadomienia z art. 69. Sygnał unieważnia zamknięcie poniżej stopu 14,24 zł (powrót pod 15,05 zł osłabia wybicie). Nie kupować powyżej 15,48 zł; przedłużenie do 20 sesji tylko przed 22.01.2027.",
+  "zrodla": [
+   {
+    "t": "Mirbud zbuduje fabrykę aut elektrycznych w Jaworznie (Stockwatch)",
+    "u": "https://www.stockwatch.pl/wiadomosci/mirbud-electromobility-poland-umowa-budowa-fabryki-jaworzno,akcje,388455"
+   },
+   {
+    "t": "MIRBUD QSr 3/2026 (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/a/173121,mirbud-sa-raport-okresowy-kwartalny-skonsolidowany-3-2026-qsr"
+   },
+   {
+    "t": "Rekomendacje MIRBUD (money.pl)",
+    "u": "https://www.money.pl/gielda/rekomendacje/?isin=plmrbud00015"
+   },
+   {
+    "t": "MIRBUD 64/2026 Emisja obligacji serii B (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/a/171645,mirbud-sa-64-2026-emisja-obligacji-serii-b"
+   }
+  ]
+ },
+ "GPP": {
+  "data": "2026-12-28",
+  "regula": "wybicie",
+  "werdykt": "poważne zastrzeżenia",
+  "analityk": "Konkretnego katalizatora wybicia z ostatnich 3 tygodni nie znaleziono (14.12 wtyczka Pracuj.pl w ChatGPT, 17.12 listy Top Picks 2027 – obecność GPP niepotwierdzona). 22.12 ESPI 17/2026 o transakcji osoby zarządzającej – kierunek, wolumen i cena nieustalone. III kw. 2026: przychody +8,5% r/r, zysk netto +7%, skoryg. EBITDA 106,5 mln zł powyżej konsensusu; C/Z ok. 17,4. W oknie brak raportu okresowego (roczny ok. 1.04.2027), dywidendy i WZA; ryzyka: narracja o zagrożeniu ze strony AI, Ukraina (płatne ogłoszenia −10%).",
+  "byk": [
+   "Wybicie nad roczny szczyt (63,40 wobec 62,80 zł) przy wolumenie 2,0× mediany i ocenie wykresu 9/10 spełnia regułę, a skaner wskazuje mocny trend.",
+   "Reguła w 14-letnim teście dała +2,3% w 20 sesji i 14/14 lat na plus, choć zyskownych było tylko ok. 52%, a 12% transakcji traciło ponad 10%.",
+   "Fundamenty solidne: w III kw. przychody +8,5% r/r, zysk netto +7%, skorygowana EBITDA 106,5 mln zł wobec konsensusu 100,8 mln, C/Z ok. 17,4."
+  ],
+  "niedzwiedz": [
+   "Na żywo 27 zamkniętych wybić: 44% zyskownych, śr. +0,98%, mediana ok. −0,5% – poniżej oczekiwań; w teście 12% transakcji traciło ponad 10%.",
+   "Skaner sam ostrzega przed strefą realizacji zysku (dzienny Stoch RSI = 100, świeżo po mocnym ruchu), a RSI2 rynku wynosi 100 po dziewiątej sesji odbicia.",
+   "Brak znalezionego katalizatora, a kierunek, wolumen i cena transakcji osoby zarządzającej z 22.12 pozostają nieustalone, przy niskiej płynności świątecznej."
+  ],
+  "ryzyko": "Aktywne ostrzeżenie skanera (Stoch RSI = 100, RSI2 rynku 100) przy nieznanym kierunku transakcji insidera z ESPI 17/2026 (22.12). Sygnał unieważnia zamknięcie poniżej stopu 59,79 zł; powrót pod szczyt 62,80 zł oznacza nieudane wybicie. Tylko zlecenie z limitem do 64,67 zł, bez gonienia, mniejsza pozycja, stop kroczący.",
+  "zrodla": [
+   {
+    "t": "Grupa Pracuj – wiadomości (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/wiadomosci/GPP"
+   },
+   {
+    "t": "Mocne wyniki Grupy Pracuj… (Comparic)",
+    "u": "https://comparic.pl/mocne-wyniki-grupy-pracuj-kurs-na-razie-bez-reakcji-akcje-gpp-szykuja-sie-do-wybicia/"
+   },
+   {
+    "t": "Akcjonariat GPP (Strefa Inwestorów)",
+    "u": "https://strefainwestorow.pl/notowania/spolki/PLGRPRC00015/akcjonariat"
+   },
+   {
+    "t": "Grupa Pracuj (WSE:GPP) – StockAnalysis",
+    "u": "https://stockanalysis.com/quote/wse/GPP/"
+   }
+  ]
+ },
+ "1AT": {
+  "data": "2026-12-28",
+  "regula": "wybicie",
+  "werdykt": "poważne zastrzeżenia",
+  "analityk": "1AT to deweloper mieszkaniowy Atal (skaner błędnie przypisuje IT). Konkretnego zdarzenia za wybiciem nie znaleziono; ESPI z 11 i 14.12 dotyczą NWZ zwołanego na 07.01.2027 (połączenie ze spółkami zależnymi) – w oknie trzymania, podobnie jak prawdopodobne dane o sprzedaży za IV kw. (rok temu 08.01). Wyniki 1–3Q26: przychody +96% r/r, zysk netto ok. +137%, C/Z 2026P ok. 6,4; ostatnia rekomendacja Trigon kupuj, cel 80 zł (09.2026). Free float ok. 14%, media sygnalizują ochłodzenie rynku mieszkaniowego, oferta spółki −6,7% r/r.",
+  "byk": [
+   "Kurs 65,60 zł przebił roczny szczyt 65,30 zł przy wolumenie 2,7× mediany, z oceną wykresu 10/10, po ciasnej 40-sesyjnej bazie.",
+   "Reguła w 14-letnim teście dała +2,3% w 20 sesji, 14/14 lat na plus, choć zyskownych było ok. 52%, a na żywo wynik jest słabszy.",
+   "Za kursem stoją mocne wyniki 1–3Q26: przychody +96% r/r, zysk netto ok. +137%, dług netto/kapitał 0,23 i C/Z 2026P ok. 6,4."
+  ],
+  "niedzwiedz": [
+   "Skaner ostrzega o strefie realizacji zysku (dzienny Stoch RSI 98), a rynek ma RSI2 równe 100 po dziewięciu z rzędu sesjach odbicia.",
+   "Historia sygnałów 1AT to średnio −0,7% z 13, wybicie z 01.12 dało −1,2%, a wybicia na żywo są zyskowne tylko w 44%.",
+   "Kurs nie przekroczył progu wybicia z bazy (zamknięcie powyżej 66,20 zł), katalizatora nie znaleziono, a free float wynosi tylko ok. 14%."
+  ],
+  "ryzyko": "Aktywne ostrzeżenie skanera (Stoch RSI 98, RSI2 rynku 100) i wybicie bez znanego katalizatora; w oknie NWZ 07.01 i prawdopodobne dane za IV kw. (rok temu 08.01), free float ok. 14%. Sygnał unieważnia zamknięcie poniżej 65,30 zł, stop kroczący 62,94 zł. Nie kupować powyżej 66,91 zł, mniejsza pozycja, sztywny stop.",
+  "zrodla": [
+   {
+    "t": "ATAL 26/2026 Zwołanie NWZ (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/a/177441,atal-sa-26-2026-zwolanie-nadzwyczajnego-walnego-zgromadzenia-atal-s-a"
+   },
+   {
+    "t": "Atal – wyniki 3Q26 (Strefa Inwestorów)",
+    "u": "https://strefainwestorow.pl/nieruchomosci/atal-wyniki-3q26"
+   },
+   {
+    "t": "Trigon podwyższył cenę docelową Atalu do 80 zł (Strefa Inwestorów)",
+    "u": "https://strefainwestorow.pl/wiadomosci/20260922/trigon-dm-podwyzszyl-cene-docelowa-atalu-do-80-zl"
+   },
+   {
+    "t": "Akcjonariat Atal (Bankier)",
+    "u": "https://www.bankier.pl/gielda/notowania/akcje/ATAL/akcjonariat"
    }
   ]
  }
