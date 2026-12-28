@@ -84,7 +84,8 @@ SEKTORY = {
 }
 SEKTOR_SPOLKI = {t: s for s, l in SEKTORY.items() for t in l.split()}
 # nazwy do wyszukiwarki (ticker -> nazwy, po których można szukać)
-NAZWY = {"11B": "11 bit studios|11bit", "ACP": "Asseco Poland", "ALE": "Allegro", "ALR": "Alior Bank", "ASB": "Asbis",
+NAZWY = {"BCX": "Bioceltix", "OML": "One More Level", "MQR": "MultiQure", "S2B": "Syn2bio", "ANR": "Answear", "AST": "Astarta", "ICE": "Medinice",
+         "11B": "11 bit studios|11bit", "ACP": "Asseco Poland", "ALE": "Allegro", "ALR": "Alior Bank", "ASB": "Asbis",
          "ATT": "Grupa Azoty", "BDX": "Budimex", "BHW": "Bank Handlowy", "BNP": "BNP Paribas", "CAR": "Inter Cars",
          "CDR": "CD Projekt", "CIG": "CI Games", "CPS": "Cyfrowy Polsat", "DNP": "Dino", "DOM": "Dom Development",
          "EAT": "AmRest", "ENA": "Enea", "EUR": "Eurocash", "GPW": "GPW|Giełda Papierów", "ING": "ING Bank Śląski|ING",
@@ -900,7 +901,7 @@ def kropki(p):
 
 def karta_top(i, r):
     p, m = r["_p"], r["_m"]
-    tv = f"https://www.tradingview.com/chart/?symbol=GPW:{r['spolka']}"
+    tv = f"wykresy.html#{r['spolka']}"
     bd = [f'<span class="bd g">{STATY[m["typ"]].replace("test: ", "w testach: ")}</span>']
     if r.get("insider"):
         bd.append('<span class="bd b">👔 zarząd kupił akcje</span>')
@@ -913,7 +914,7 @@ def karta_top(i, r):
     bd.insert(0, '<span class="bd y">poza planem gry</span>' if m["typ"] == "wybicie" else '<span class="bd g">✅ w planie gry</span>')
     ostrz = "".join(f'<div class="ost">{html.escape(x)}</div>' for x in r["ostrz"])
     return (f'<div class="top{" r1" if i == 0 else ""}"><div class="nr">{i + 1}</div><div class="tb">'
-            f'<div class="th"><a href="{tv}" target="_blank">{r["spolka"]}</a><a class="wyk" href="wykresy.html#{r["spolka"]}" title="wykres z naszymi wskaźnikami">📈</a><span class="sila" title="siła sygnału">{kropki(p)}</span>'
+            f'<div class="th"><a href="{tv}">{r["spolka"]}</a><a class="wyk" href="wykresy.html#{r["spolka"]}" title="wykres z naszymi wskaźnikami">📈</a><span class="sila" title="siła sygnału">{kropki(p)}</span>'
             f'<span class="kurs">{zl(r["kurs"])}</span></div>'
             f'<div class="tt">{m["tytul"].split(" ", 1)[0]} {NAZWA[m["typ"]]} · {html.escape(r["sektor"])}</div>{linia_wykresu(r["spolka"])}'
             f'<div class="tg"><div class="kp"><span>KUP</span>{m["kup"]}</div>'
@@ -949,7 +950,7 @@ def werdykt(r):
 
 
 def karta(r, z_werdyktem=False):
-    tv = f"https://www.tradingview.com/chart/?symbol=GPW:{r['spolka']}"
+    tv = f"wykresy.html#{r['spolka']}"
     typy = (" ".join(m["typ"] for m in r["mod"]) + (" ostrz" if r["ostrz"] else "") + (" exit" if r["wyjscie"] else "")
             + (" insider" if r.get("insider") else "") + (" star" if r.get("gwiazda") else ""))
     star = '<span class="tag">⭐ dobrze reaguje</span>' if r.get("gwiazda") else ""
@@ -972,7 +973,7 @@ def karta(r, z_werdyktem=False):
     naz = naz_all.split("|")[0]
     if z_werdyktem:
         ex = werdykt(r)
-    return (f'<div class="k" data-typy="{typy}" data-t="{r["spolka"]}" data-n="{html.escape(naz_all.replace("|", " "))}"><div class="kh"><a href="{tv}" target="_blank">{r["spolka"]}</a><a class="wyk" href="wykresy.html#{r["spolka"]}" title="wykres z naszymi wskaźnikami">📈</a>'
+    return (f'<div class="k" data-typy="{typy}" data-t="{r["spolka"]}" data-n="{html.escape(naz_all.replace("|", " "))}"><div class="kh"><a href="{tv}">{r["spolka"]}</a><a class="wyk" href="wykresy.html#{r["spolka"]}" title="wykres z naszymi wskaźnikami">📈</a>'
             f'{f"<span class=nazwa>{html.escape(naz)}</span>" if z_werdyktem and naz else ""}'
             f'{star}<span class="tag">{html.escape(sek)}</span><span class="kurs">{zl(r["kurs"])}</span></div>'
             f'{linia_wykresu(r["spolka"])}{ex if z_werdyktem else ""}{mods}{przycisk(r["spolka"], r["kurs"], r["mod"][0]["typ"] if r["mod"] else "wlasny")}{ost}{"" if z_werdyktem else ex}{debata_html(r["spolka"])}<div class="info">{"<b>½ pozycji</b> · " if r["atr"] > 5 and r["mod"] else ""}Zmienność {r["atr"]:.1f}% · RSI2 {r["r2"]:.0f} · Stoch RSI 1D {r["k1"]:.0f}'
