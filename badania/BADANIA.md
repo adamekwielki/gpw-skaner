@@ -344,3 +344,10 @@ Skrypty: `badania/skrypty/2026-12-27_przelom*.py`. Dane: yfinance dzienne (auto_
 - Słabszy okres: VIX <13 (+0,3%, 52%). Trzy wiedźmy: tydzień wygaśnięcia +0,34% vs zwykły +0,29% (nic).
 - Model prawdopodobieństwa spadku ≥5% (regresja, krocząco 2018–26, 6 zestawów cech): AUC 0,42–0,49, czyli gorzej niż rzut monetą. Nie pokazywać „szansy krachu”.
 - Kod: rynek.py, rynek_statystyki.json, wydarzenia.json (terminy na 2027; w grudniu 2027 trzeba dopisać 2028). Skrypty: badania/skrypty/2026-12-26_termometr*.py
+
+## 2026-12-29 – „jak Sevenet sprzed wybicia” i przegląd YouTube przed styczniem
+- 354 spółki GPW+NC, wynik po 20 sesjach bez kosztów (2014–20 | 2021–26). Każda mała: −0,9% | +1,3%. Rok >+100% i wąska baza: +2,4 | +2,0. Baza + budzący się obrót: +1,6 | +1,9. **Szczyt 52 tyg. z obrotem 3×: +3,5 | +4,0 (najlepsze).** Pogoń po >+25% w 5 sesji: mediana −1,7 | −3,2, wygr. 42–44%. Dzisiejsza lista spółek zawyża wyniki.
+- Podlacki 28.12 (film 3hr35EPnciU): kupił SEV po 15,75, cel „dwójka z przodu”, martwi się poniżej 14; w typach na 2027 „z dużą dozą prawdopodobieństwa” PAS. Własne typy jeszcze nieopublikowane. Pozostałe wzmianki z tego filmu: ATD, CMP, WAS, ACP.
+- Film KQQ0Xv7WqDE to typy Alberta Rokickiego (CDR, CIG, ASB, GPW, kosmos), nie Podlackiego.
+- 8 filmów z typami/OKI, spółki w ≥3: XTB, CDR, GPP, PKO, KGH, MDV, ALR, BFT (liczone z automatycznych napisów, wzmianka to nie zawsze typ). Małe spółki prawie się nie powtarzają. ALL i VRC są w typach „Okiem Maklera”.
+- Do rozliczenia po 15.01 i 28.01: badania/dane/jak_sevenet_2026-12-29.csv.
