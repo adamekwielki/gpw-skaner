@@ -353,3 +353,5 @@ Skrypty: `badania/skrypty/2026-12-27_przelom*.py`. Dane: yfinance dzienne (auto_
 - Do rozliczenia po 15.01 i 28.01: badania/dane/jak_sevenet_2026-12-29.csv.
 - Teza Adama „pokrewne do lidera idą za nim” (małe spółki IT; lider ≥+25% w 5 sesji, kupno reszty <+5%, 20 sesji): 2014–20 +2,5% vs rynek +3,8% (16 epizodów), 2021–26 +3,4% vs +1,3% (32 epizody, 81% lepiej od rynku); skok ≥25% tylko 3–4%. Lista IT z dziś zawyża. Słaby ślad.
 - 20 sesji po krachu ≥20% w jeden dzień (jak NTT 30.11), trzymanie 20 sesji: +4,3% | −4,5%, wygr. 46% | 34% (174 i 101 przypadków). Brak przewagi.
+- Teza Adama „pompowanie przed OKI, zrzut po starcie, odkup koniec I/początek II”. Starty podobnych kont, +20 / +40 sesji: Japonia 2014 −10,3 / −9,6 (po +15% w 60 s. wcześniej), Japonia 2024 +7,6 / +19,9, Szwecja 2012 +4,9 / +11,6, Włochy 2017 +0,5 / −3,3 (po +12,5% w 20 s.). Czyli po dużym wzroście przed startem było słabo (2 z 2), ale to tylko 4 przypadki.
+- GPW, średnia płynnej spółki 2013–26: po mocnym końcu grudnia do 15.01 +3,6%, 16–31.01 +0,1%, 1–15.02 +1,5%, 16–28.02 −1,2%; po słabym +2,9 / +2,5 / +1,8 / −0,8. Ostatnie 8 sesji 2026: +5,0% (najwięcej w próbie).
