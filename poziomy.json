@@ -1,0 +1,14 @@
+{
+ "poziomy": [
+  {"t": "ALL", "nazwa": "Ailleron", "nad": 21.15, "do": "2027-01-31", "opis": "szczyt 52 tyg."},
+  {"t": "AGO", "nazwa": "Agora", "nad": 13.25, "do": "2027-01-31", "opis": "szczyt 52 tyg."},
+  {"t": "PAS", "nazwa": "Passus", "nad": 185.0, "do": "2027-01-31", "opis": "szczyt 52 tyg."},
+  {"t": "CMP", "nazwa": "Comp", "nad": 129.4, "do": "2027-01-31", "opis": "szczyt 52 tyg."},
+  {"t": "BOW", "nazwa": "Bowim", "nad": 9.32, "do": "2027-01-31", "opis": "szczyt 52 tyg."},
+  {"t": "SEV", "nazwa": "Sevenet", "nad": 18.8, "do": "2027-01-31", "opis": "szczyt 52 tyg."},
+  {"t": "SEV", "nazwa": "Sevenet", "nad": 20.0, "do": "2027-01-31", "opis": "okrągły poziom, możliwa podaż"},
+  {"t": "SEV", "nazwa": "Sevenet", "pod": 15.8, "do": "2027-01-31", "opis": "zamknięcie z 28.12, skok skasowany"},
+  {"t": "NTT", "nazwa": "NTT System", "nad": 22.4, "do": "2027-01-31", "opis": "szczyt odbicia z 18.12"},
+  {"t": "NTT", "nazwa": "NTT System", "pod": 19.5, "do": "2027-01-31", "opis": "dołek z 28.12, odbicie słabnie"}
+ ]
+}

@@ -58,7 +58,7 @@ DIA DIG DNP DOM DVL EAT EBP ELT ENA ENG ENT EUR FRO GNS GPP GPW GRN GRX HUG ICE 
 KGH KGN KPL KRU KTY LBW LMU LPP LWB MBK MBR MDG MDI MDV MIL MOC MQR MRB MRC MUR NEU
 NWG ODL OML OPL OPN PAS PBX PCO PCR PEO PEP PGE PKN PKO PKP PLW PXM PZU QRS RBW ROB RVU
 S2B SCP SCW SEL SGN SLV SNT STX TEN TOA TOR TPE TRK TRN TXT UNT VGO VOT VOX VRC WAS WLT
-WPL XTB XTP ZAB ZRE NTT SEV APE
+WPL XTB XTP ZAB ZRE NTT SEV APE ALL ATD BOW
 """.split()
 
 SEKTORY = {
@@ -69,7 +69,7 @@ SEKTORY = {
     "Surowce i górnictwo": "KGH JSW LWB",
     "Paliwa i chemia": "PKN ATT PCR",
     "IT sprzęt (AI, pamięci)": "ASB ABE ACT NTT",
-    "IT i software": "ACP TXT CBF SEV ASE DAT ICE SGN WAS CMP 1AT",
+    "IT i software": "ACP TXT CBF SEV ASE DAT ICE SGN WAS CMP 1AT ALL ATD",
     "Gry": "CDR TEN 11B PLW HUG CIG BLO CRJ",
     "Biotech": "SLV RVU SCP MOC CLN GNS",
     "Zdrowie i medtech": "NEU MRC SNT VOX MDG DIA",
@@ -84,7 +84,7 @@ SEKTORY = {
 }
 SEKTOR_SPOLKI = {t: s for s, l in SEKTORY.items() for t in l.split()}
 # nazwy do wyszukiwarki (ticker -> nazwy, po których można szukać)
-NAZWY = {"BCX": "Bioceltix", "OML": "One More Level", "MQR": "MultiQure", "S2B": "Syn2bio", "ANR": "Answear", "AST": "Astarta", "ICE": "Medinice",
+NAZWY = {"ALL": "Ailleron", "ATD": "Atende", "BOW": "Bowim", "SEV": "Sevenet", "PAS": "Passus", "BCX": "Bioceltix", "OML": "One More Level", "MQR": "MultiQure", "S2B": "Syn2bio", "ANR": "Answear", "AST": "Astarta", "ICE": "Medinice",
          "11B": "11 bit studios|11bit", "ACP": "Asseco Poland", "ALE": "Allegro", "ALR": "Alior Bank", "ASB": "Asbis",
          "ATT": "Grupa Azoty", "BDX": "Budimex", "BHW": "Bank Handlowy", "BNP": "BNP Paribas", "CAR": "Inter Cars",
          "CDR": "CD Projekt", "CIG": "CI Games", "CPS": "Cyfrowy Polsat", "DNP": "Dino", "DOM": "Dom Development",
@@ -1540,6 +1540,12 @@ def main():
     except Exception as ex:
         print("kursy: błąd", ex)
     alerty(wyniki, panika, str(Path(args.out).parent / "alerty.json"), pozycje)
+    if SESJA.get("trwa") and not SESJA.get("stale"):
+        try:
+            import poziomy
+            poziomy.sprawdz()
+        except Exception as ex:
+            print("poziomy: błąd", ex)
     print("\nRaport:", os.path.abspath(args.out))
 
     try:

@@ -12,6 +12,14 @@ def teraz():
     return dt.datetime.now(PL)
 
 
+def pilnuj_poziomow(cel):
+    """Do czasu kolejnego skanu co 5 minut sprawdza poziomy.json (alerty na telefon)."""
+    while (zostalo := (cel - teraz()).total_seconds()) > 0:
+        if zostalo > 120 and dt.time(9, 5) <= teraz().time() <= dt.time(17, 10):
+            subprocess.run("timeout 90 python poziomy.py && bash zapisz_poziomy.sh", shell=True)
+        time.sleep(max(0, min(300, (cel - teraz()).total_seconds())))
+
+
 def main():
     t = teraz()
     if not czy_sesja(t.date()):
@@ -23,7 +31,7 @@ def main():
         czekaj = (cel - teraz()).total_seconds()
         if czekaj < -600:      # ta godzina już minęła
             continue
-        time.sleep(max(0, czekaj))
+        pilnuj_poziomow(cel)
         print("==", teraz().strftime("%H:%M"), "skan", flush=True)
         for cmd in ("git fetch -q origin main && git reset -q --hard origin/main",
                     "timeout 900 python skaner.py --out docs/index.html --no-open", "bash publikuj.sh"):
