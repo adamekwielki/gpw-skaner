@@ -1,74 +1,4 @@
 {
- "TXT": {
-  "data": "2026-12-14",
-  "regula": "wystrzał",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Od 07.12 bez nowych ESPI/EBI, skupu, rekomendacji (ostatnia: BM PKO BP „trzymaj”, cel 46 zł, 27.11) i transakcji insiderów; ruchów kursu 08–14.12 nic nie tłumaczy (14.12 +1,46% do 41,66 zł). Strefa Inwestorów podaje dla zaliczki 1,21 zł (ok. 2,9%) ostatni dzień z prawem 22.12.2026 i wypłatę 04.01.2027 – odcięcie wypada w oknie trzymania, choć komunikatu o zgodzie RN nie znaleziono (ostatnie ESPI to wnioski zarządu z 25 i 27.11). II kw. 2026/27: przychody 85,8 mln zł (+3,5%), zysk netto 34,0 mln (+18,7%), EBITDA +19,1%; MRR spadł q/q do 7,29 mln USD, C/Z ok. 8,8. Raport za III kw. 26.02.2027 – poza oknem.",
-  "byk": [
-   "Pozycja z 40,58 zł zamknęła 14.12 na 41,66 zł, już powyżej limitu sprzedaży 41,39 zł; przy zmienności 3,5% dziennie cel +2% jest praktycznie w zasięgu.",
-   "W 14 latach limit 38,2% wypełniał się w 74% przypadków, a 84–85% takich transakcji kończyło się zyskiem; rynek jest nad SMA200 i odbił 14.12.",
-   "Wystrzał na 8× wolumenie wspierają fundamenty: zysk netto +18,7%, C/Z ok. 8,8 i cel BM PKO BP 46 zł, ok. 10% nad kursem."
-  ],
-  "niedzwiedz": [
-   "Odcięcie zaliczki 23.12 w 10-sesyjnym oknie obniży kurs o ok. 1,21 zł (2,9%), podnosząc wymagany ruch z +2% do ok. +5%; zgody RN wciąż brak.",
-   "Sam TXT dał średnio −2,3% w 7 sygnałach (mała próba) wobec +1,5% reguły, a połowa listopada–połowa grudnia średnio traci 1,2% (na plus 4/12 lat).",
-   "Asymetria: cel +2% kontra stop 36,09 zł (−11% od 40,58), rzadkie straty do −30%, a spadek MRR i brak katalizatorów nie wspierają odbicia."
-  ],
-  "ryzyko": "Największe ryzyko to odcięcie zaliczki 1,21 zł (2,9%) po 22.12, w oknie trzymania, mimo braku potwierdzonej zgody RN. Sygnał unieważnia zejście do stopu 36,09 zł. TP 41,39 zł jest już pod kursem, więc zlecenie sprzedaży wystawić od otwarcia 15.12; przed 22.12 sprawdzić ESPI o zgodzie RN.",
-  "zrodla": [
-   {
-    "t": "Text SA – dywidendy (Strefa Inwestorów)",
-    "u": "https://strefainwestorow.pl/notowania/spolki/PLLVTSF00010/dywidendy"
-   },
-   {
-    "t": "Text SA – akcjonariat (Strefa Inwestorów)",
-    "u": "https://strefainwestorow.pl/notowania/spolki/PLLVTSF00010/akcjonariat"
-   },
-   {
-    "t": "Notowania TEXT (TXT) – BiznesRadar",
-    "u": "https://www.biznesradar.pl/notowania/TXT"
-   },
-   {
-    "t": "TEXT: komunikaty spółki (money.pl)",
-    "u": "https://www.money.pl/gielda/komunikaty/7315560477017153.html"
-   }
-  ]
- },
- "TOR": {
-  "data": "2026-12-15",
-  "regula": "🚀 Wejście na korekcie po wystrzale",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Od 08.12 nie znaleziono nowych ESPI, umów, przetargów, rekomendacji ani transakcji insiderów (ostatnie raporty 25.11 i 27.11; część serwisów niedostępna). Skok 30.11 po konferencji: backlog ma dać ok. 2 mld zł sprzedaży w 2027 (portfel 5,98 mld zł, +34% r/r). 9M 2026: przychody 1,46 mld zł (+7,6%), zysk netto 50,1 mln zł – ok. 16% pod konsensusem; gotówka spadła z 655,8 do 421,8 mln zł, C/Z ok. 17, rezygnacja p.o. prezesa. W oknie do 08.01 brak raportu okresowego, dywidendy i WZA.",
-  "byk": [
-   "Wystrzał 30.11 był mocny (+10,6%, 2,6× wolumen), a kurs po 11 sesjach wciąż stoi wyżej niż w dniu skoku.",
-   "Historia sygnałów spółki to +1,6% średnio z 19 prób, zgodnie ze średnią reguły.",
-   "Portfel 5,98 mld zł (+34% r/r) ma dać ok. 2 mld zł sprzedaży w 2027, a w oknie nie ma raportu, dywidendy ani WZA."
-  ],
-  "niedzwiedz": [
-   "Skaner ma aktywne ostrzeżenie o nowym dołku 52 tyg.; w testach takie spółki przegrywały z rynkiem o 1–2,7 pkt w 2–4 tygodnie.",
-   "Zlecenia wygasają ok. 21.12, a kurs jest 4,1% nad pierwszym limitem, więc przy zmienności 3,8% wypełnienie jest niepewne.",
-   "Zysk 9M ok. 16% pod konsensusem, gotówka spadła z 655,8 do 421,8 mln zł, a p.o. prezesa zrezygnował."
-  ],
-  "ryzyko": "Największe ryzyko to aktywne ostrzeżenie dołka 52 tyg.; skok wyjaśniony konferencją 30.11, więc werdykt jak 08.12. Limity mogą nie wejść do ok. 21.12. Sygnał unieważnia zamknięcie poniżej 52,87 zł. Mała pozycja, ewentualnie tylko głębszy limit 56,18 zł, stop awaryjny 52,87 zł.",
-  "zrodla": [
-   {
-    "t": "Torpol – wiadomości (BiznesRadar)",
-    "u": "https://www.biznesradar.pl/wiadomosci/TORPOL"
-   },
-   {
-    "t": "Komunikaty ESPI Torpol (money.pl)",
-    "u": "https://www.money.pl/gielda/komunikaty/?isin=pltorpl00016"
-   },
-   {
-    "t": "Torpol kontynuuje wyprzedaż – co pokazały wyniki (Comparic)",
-    "u": "https://comparic.pl/torpol-kontynuuje-wyprzedaz-co-pokazaly-wyniki/"
-   },
-   {
-    "t": "Torpol – rachunek zysków i strat (BiznesRadar)",
-    "u": "https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/TORPOL"
-   }
-  ]
- },
  "CBF": {
   "data": "2026-12-18",
   "regula": "📈 Wybicie na nowy szczyt",
@@ -174,108 +104,38 @@
    }
   ]
  },
- "MBK": {
-  "data": "2026-12-14",
-  "regula": "mocne cofnięcie",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Spadek −9,2% w 5 sesji ma znaną przyczynę: 14.12 Citi obniżył mBank z „neutralnie” do „sprzedaj” (cel 1266 zł) i kurs stracił 5,2%, a 11.12 WIG-Banki spadł o 2,4% do minimum od 4 miesięcy (MBK −3,8%); w tle CIT 30% dla dużych banków od listopada, stopa NBP 3,75% i zysk sektora 8M −11,9% r/r. UniCredit kontroluje Commerzbank (49,65% głosów, 69,1% mBanku), ale Orcel 9.11 zapowiedział brak wezwania na mBank; doniesień o ABB ani nowych ESPI ws. CHF nie znaleziono. Wyniki mocne: III kw. zysk 1085 mln zł (+30% r/r), 9M 3098 mln (+24%), ROE 17,6%, C/Z ok. 15,8. Dane za IV kw. 3.02.2027, raport roczny 26.02.2027 – poza oknem; dywidenda 30% zysku za 2026 bez terminu.",
-  "byk": [
-   "Reguła przez 14 lat: 85%/82% zyskownych (trening/test), 13/14 lat na plus, wobec 64% i −0,4% przy losowym wejściu z tym samym wyjściem.",
-   "RSI2 = 3 i −9,2% w 5 sesji nad SMA200 to skrajne wyprzedanie po obniżce Citi, a nie po wynikach: zysk III kw. +30% r/r, ROE 17,6%.",
-   "Na żywo system ma 110 zamkniętych transakcji (78%, śr. +1,24%), cofnięcia z TP dały +2,6%; wyjście 28.12 wypada już w zwykle mocnym okresie."
-  ],
-  "niedzwiedz": [
-   "Citi 14.12 obniżył MBK do „sprzedaj” z celem 1266 zł (ok. 13% pod kursem), więc spadek ma fundamentalny katalizator, a kolejne obniżki są realnym ryzykiem.",
-   "Historia MBK to tylko +0,5% średnio z 13 sygnałów, a przy zmienności 3,8% dziennie i braku stopu ogon strat >10% (5% transakcji) jest realny.",
-   "Sektor słabnie: WIG-Banki na 4-miesięcznym minimum, CIT 30%, zysk sektora 8M −11,9% r/r, MBK najsłabszym bankiem – grozi dalsza rotacja z banków."
-  ],
-  "ryzyko": "Spadek ma przyczynę fundamentalną (Citi „sprzedaj”, cel 1266 zł), więc bez stopu może trwać dalej, a historia MBK to tylko +0,5%. Sygnał unieważnia kolejna obniżka rekomendacji przed 28.12 albo zamknięcie poniżej 1400 zł. Mała pozycja, bez kupna powyżej 1470,56 zł i bez dokładania przy spadkach.",
-  "zrodla": [
-   {
-    "t": "Giełda mocno odbija, ale nie wszyscy świętują. Banki pod presją (Strefa Biznesu)",
-    "u": "https://strefabiznesu.pl/gielda-mocno-odbija-ale-nie-wszyscy-swietuja-banki-pod-presja/ar/c3p2-29612395"
-   },
-   {
-    "t": "Dzień na GPW: WIG20 kolejny raz z wyraźną przeceną (Strefa Inwestorów)",
-    "u": "https://strefainwestorow.pl/wiadomosci/20261211/dzien-na-gpw-wig20-kolejny-raz-z-wyrazna-przecena-spada-o-2-najnizej-od-kilku"
-   },
-   {
-    "t": "Rekordowe wyniki Grupy mBanku w III kwartale 2026 (bank.pl)",
-    "u": "https://bank.pl/rekordowe-wyniki-operacyjne-i-finansowe-grupy-mbanku-w-iii-kwartale-2026-roku/"
-   },
-   {
-    "t": "mBank (MBK) – Giełda360",
-    "u": "https://gielda360.pl/spolka/MBK"
-   }
-  ]
- },
  "OPL": {
-  "data": "2026-12-22",
+  "data": "2026-12-29",
   "regula": "🚀 Wejście na korekcie po wystrzale",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Przyczyny wystrzału 14.12 (+8,1%) nadal nie potwierdzono – tego dnia rósł cały mWIG40 (+2,6%), a prezeska Grupy Orange mówiła PAP Biznes o konsolidacji rynku; od RB 19/2026 (01.12) brak nowych ESPI, 21.12 umowa z Eleven Sports, a umowa z Canal+ na 8 kanałów wygasa z końcem roku. Wyniki za 2026 według kalendarza IR 17.02.2027 – poza oknem; dywidendy i WZA w oknie brak. III kw.: przychody 3,59 mld zł (+7,9%), EBITDAaL 1,04 mld zł (+15,6%), zysk netto 328 mln zł (+44%), prognozy bez zmian; C/Z 24,8 po wzroście kursu o ok. 94% w rok. Transakcji insiderów ani nowych rekomendacji nie znaleziono (cel DM BOŚ 15,70 zł z 29.11 niezweryfikowany).",
+  "werdykt": "poważne zastrzeżenia",
+  "analityk": "Od 22.12 nie pojawił się ESPI wyjaśniający dalszy wzrost do 19,05 zł (szczyt 52 tyg., +94,9% od początku roku); w tle współdzielenie sieci z Play (3.12) i wypowiedź prezeski Grupy Orange o konsolidacji (14.12), nowych rekomendacji brak (ostatnia znaleziona: DM BOŚ „trzymaj” 10,30 zł z XI 2025). Umowy z Canal+ nie przedłużono – pakiet Multi+ znika od 1.01.2027, a klienci mogą odejść bez kary. Wyniki wstępne 17.02.2027 i raport roczny 5.03.2027 – poza oknem; dywidendy ani WZA w oknie brak. III kw.: przychody 3,59 mld zł (+7,9%), EBITDAaL +15,6%, zysk netto 328 mln zł (+44%); C/Z 25,4, oscylatory wykupione, brak transakcji insiderów.",
   "byk": [
-   "Według 14 lat danych limit 61,8% (17,61 zł) wypełnia się w 59% przypadków, a potem 86–87% transakcji kończy się zyskiem, średnio +1,4%.",
-   "Zlecenie jest ważne do ok. 04.01, a 10 sesji po zakupie przypada na sezon 27.12–15.01, gdy płynne spółki rosły średnio +3,5% (10 z 13 lat).",
-   "W oknie nie ma zdarzeń: wyniki dopiero 17.02.2027, brak dywidendy, WZA i ESPI, a III kw. był mocny (zysk netto +44%, prognozy bez zmian)."
+   "Reguła daje ~90% zyskownych transakcji (śr. +1,5%), a płytszy limit 17,94 z tego samego wystrzału już zadziałał: kurs przebił cel 18,30.",
+   "Wystrzał +8,1% przy 2,8× wolumenie ma pokrycie w wynikach: w III kw. EBITDAaL wzrosła o 15,6%, a zysk netto o 44%, więc zjazd do 17,61 dałby tańsze wejście.",
+   "Tło sprzyja: rynek nad SMA200, styczeń średnio +3,7% (11/13), raporty poza oknem, spread poniżej 0,1%, a limit 17,61 nie przepłaca za wykupienie."
   ],
   "niedzwiedz": [
-   "Głębszy limit 17,61 zł wymaga spadku o 6,2% (ok. 2× zmienność dzienna 3,1%) tuż przed sezonowo mocnym okresem, więc może się nie wypełnić przed 04.01.",
-   "Asymetria jest niekorzystna: cel 17,97 zł to tylko +2,0% od 17,61 zł, a stop 16,80 zł to −4,6%; historia OPL daje zaledwie +0,9% średnio z 13 sygnałów.",
-   "Spółka jest mocno rozgrzana (+93,7% w 12M, C/Z 24,8, RSI2 rynku 97), przyczyny wystrzału nie potwierdzono, a cel DM BOŚ 15,70 zł leży poniżej stopu."
+   "Głębszy limit 17,61 zł leży 8,1% pod kursem, a do ok. 06.01 zostało kilka sesji przy zmienności 2,8% – wypełnienie oznaczałoby raczej załamanie niż zdrową korektę.",
+   "Przy pełnej pozycji zysk to ok. +2% (17,97 zł), a stop 16,82 zł to −4,5%, i reguła notuje rzadkie straty do −30%.",
+   "Od 1.01.2027 – w oknie zlecenia – znika pakiet Multi+ z prawem odejścia klientów bez kary, przy kursie po +94,9% YTD, C/Z 25,4 i wykupionych oscylatorach."
   ],
-  "ryzyko": "Limit 17,61 zł wypełni się raczej przy złej wiadomości – np. wygaśnięciu umowy z Canal+ 31.12 lub zgaśnięciu spekulacji o konsolidacji – czyli wejście w spadek o nieznanej przyczynie. Sygnał unieważnia zamknięcie poniżej 16,80 zł albo komunikat o nieprzedłużeniu umowy z Canal+ przed wypełnieniem limitu. Tylko z limitu, bez gonienia kursu, sztywny stop.",
+  "ryzyko": "Aktywne ostrzeżenie skanera (wybicie przy wolumenie 1,1×) i nadal niewyjaśniony wystrzał z 14.12, a 1.01.2027 znika Multi+ z prawem odejścia klientów bez kary. Sygnał unieważnia zamknięcie poniżej 16,82 zł albo ESPI dementujące konsolidację. Ograniczenie: połowa zamiast pełnej pozycji, bez uśredniania, stop 16,82 zł bezwzględnie.",
   "zrodla": [
    {
-    "t": "Orange Polska – wiadomości (BiznesRadar)",
-    "u": "https://www.biznesradar.pl/wiadomosci/ORANGE"
+    "t": "ORANGE POLSKA SA (19/2026) Zmiana terminu raportów rocznych za 2026 rok (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/a/174450,orange-polska-sa-19-2026-zmiana-terminu-raportow-rocznych-za-2026-rok"
    },
    {
-    "t": "Orange for investors – kalendarz IR",
-    "u": "https://www.orange-ir.pl/"
+    "t": "Orange usuwa pakiet TV. Można odejść bez kary (Telepolis)",
+    "u": "https://www.telepolis.pl/rozrywka/telewizja-i-vod/orange-telewizja-multi-plus-koniec-brak-kary-styczen-2027"
    },
    {
-    "t": "Orange Polska zarobił o ponad 40 proc. więcej, prognozy nie zmienia (Parkiet)",
-    "u": "https://www.parkiet.com/technologie/art45401331-orange-polska-zarobil-o-ponad-40-proc-wiecej-prognozy-nie-zmienia"
+    "t": "Rekomendacje i dywidendy Orange Polska (Stockwatch)",
+    "u": "https://www.stockwatch.pl/gpw/orangepl,rekomendacje,dywidendy.aspx"
    },
    {
-    "t": "Orange Polska – notowania (BiznesRadar)",
+    "t": "Notowania ORANGE POLSKA (BiznesRadar)",
     "u": "https://www.biznesradar.pl/notowania/ORANGE"
-   }
-  ]
- },
- "PXM": {
-  "data": "2026-12-15",
-  "regula": "🚀 Wejście na korekcie po wystrzale",
-  "werdykt": "z zastrzeżeniami",
-  "analityk": "Wystrzału 14.12 (+9,7%) nie tłumaczy jednoznacznie żaden news – tego dnia wyszedł tylko ESPI 68/2026 (aneks do umowy o gwarancjach ubezpieczeniowych, treści nie widziano). Wcześniej: 04.12 umowy z EthosEnergy do 81,6 mln zł (OCGT Gryfino, Rybnik), 09.12 aneks do istotnej umowy, transakcje insiderów 16–30.11 (szczegóły nieznane). III kw.: przychody 1 022 mln zł (r/r 1 097), EBIT 35,8 mln (44,7), zysk netto 37,9 mln (35,4); portfel ok. 8 mld zł, C/Z 16,2; spółki Skarbu Państwa 61,5%. W oknie brak raportu okresowego, dywidendy, WZA i emisji.",
-  "byk": [
-   "Wystrzał 14.12 (+9,7%, 2,5× wolumen) spełnia kryteria, brak ostrzeżeń skanera, a zlecenie ważne do ok. 04.01 obejmuje zwykle mocny okres od 27.12.",
-   "W tle są świeże umowy z EthosEnergy do 81,6 mln zł (04.12) i portfel zamówień ok. 8 mld zł.",
-   "W oknie nie ma raportu okresowego, dywidendy, WZA ani emisji, więc mniej zdarzeń może zakłócić techniczny powrót do limitu."
-  ],
-  "niedzwiedz": [
-   "Historia sygnałów na PXM to tylko +0,1% średnio z 12 prób, mimo że reguła średnio daje +1,5%.",
-   "Kurs jest 6,3% nad pierwszym limitem, a skok nie ma widocznego katalizatora (ESPI 68/2026 to aneks gwarancyjny o nieznanej treści).",
-   "W III kw. przychody spadły z 1 097 do 1 022 mln zł, a EBIT z 44,7 do 35,8 mln zł – marża słabnie."
-  ],
-  "ryzyko": "Skok 14.12 bez widocznego katalizatora (aneksy z 09.12 i 14.12 o nieznanej treści), słaba historia spółki (+0,1% z 12) i słabnące marże. Sygnał unieważnia zamknięcie poniżej 6,58 zł albo negatywna treść aneksów. Mała pozycja, stop awaryjny 6,58 zł, wyjście limitem +2% lub po 10 sesjach.",
-  "zrodla": [
-   {
-    "t": "Wiadomości Polimex Mostostal (BiznesRadar)",
-    "u": "https://www.biznesradar.pl/wiadomosci/POLIMEX"
-   },
-   {
-    "t": "Polimex Mostostal – wiadomości i wycena (Stockwatch)",
-    "u": "https://www.stockwatch.pl/gpw/polimexms,wiadomosci,wycena.aspx"
-   },
-   {
-    "t": "Raporty bieżące Polimex Mostostal",
-    "u": "https://www.polimex-mostostal.pl/reports/raporty-biezace"
-   },
-   {
-    "t": "PXM – notowania (Strefa Inwestorów)",
-    "u": "https://strefainwestorow.pl/notowania/spolki/PLMSTSD00019/wykres"
    }
   ]
  },
@@ -556,6 +416,76 @@
    {
     "t": "Akcjonariat Atal (Bankier)",
     "u": "https://www.bankier.pl/gielda/notowania/akcje/ATAL/akcjonariat"
+   }
+  ]
+ },
+ "ATD": {
+  "data": "2026-12-29",
+  "regula": "🚀 Wejście na korekcie po wystrzale",
+  "werdykt": "poważne zastrzeżenia",
+  "analityk": "Wystrzału 28.12 (+10,3%, 3,7× wolumen) nie poprzedził żaden ESPI ani news; w grudniu były umowy z klientem publicznym na 154,9 mln zł netto (04.12), debiut zależnej Phoenix Systems na NC (07.12), rekomendacja BM Pekao „kupuj” z ceną 5,11 zł (14.12) i przejęcie 100% Cryptomage z planem wydzielenia cyberbezpieczeństwa (21.12). 29.12 kurs wahał się od 7,50 do 6,42 i zamknął na 6,62 zł. W oknie 30.12–18.01 nie znaleziono raportu, dywidendy ani WZA (szacunki roczne zwykle w marcu). III kw.: przychody 91,7 mln zł (+44%), strata netto 1,1 mln zł; C/Z ok. 103, kapitalizacja ok. 241 mln zł, spór z PGE o kontrakt CRM/billing, brak transakcji insiderów.",
+  "byk": [
+   "Reguła daje ~90% zyskownych zagrań (śr. +1,5%), a cel to tylko +2% od limitu, osiągalne nawet w jednej sesji przy dziennej zmienności 6,9%.",
+   "Wystrzał na 3,7× wolumenie ma realne tło: umowa 154,9 mln zł netto (~64% kapitalizacji), debiut Phoenix Systems i plan wydzielenia cyberbezpieczeństwa.",
+   "Rynek sprzyja: indeks nad SMA200, styczeń od 2014 śr. +3,7% (11/13 lat), a wykupienie RSI2 historycznie nie szkodziło (+1,7% po 4 tygodniach)."
+  ],
+  "niedzwiedz": [
+   "Na samym ATD reguła dała średnio tylko +0,1% z 15 sygnałów, a w całym badaniu +1,5%, więc po spreadzie 0,6% przewaga praktycznie znika.",
+   "Stop 5,79 zł jest 9,5% poniżej 6,40 i 7,5% poniżej 6,26, a cel to tylko +2%; przy zmienności 6,9% i stratach reguły do −30% układ jest niekorzystny.",
+   "Wystrzał z 28.12 nie miał ESPI ani newsa, kurs jest ~30% nad ceną docelową Pekao przy C/Z ~103 i stracie w III kw., a 29.12 zjechał z 7,50 do 6,62."
+  ],
+  "ryzyko": "Wystrzał bez ESPI, świeżo po mocnym ruchu, a 29.12 kurs spadł z 7,50 do 6,62; na ATD reguła dała tylko +0,1% z 15 sygnałów, więc spread 0,6% zjada przewagę. Sygnał unieważnia zamknięcie poniżej 6,16 zł (luka z 23.12) albo negatywny ESPI w sporze z PGE. Ograniczenie: ½ pozycji, tylko zlecenia z limitem, stop 5,79 zł bezwzględnie.",
+  "zrodla": [
+   {
+    "t": "mWIG40 najwyżej w historii. Asseco Poland i Atende na ATH (Stockwatch)",
+    "u": "https://www.stockwatch.pl/wiadomosci/ostatnia-sesja-przed-swietami-w-grze-asseco-poland-atende-i-xtb,akcje,388442"
+   },
+   {
+    "t": "Pekao Equity Research – Atende, 14.12.2026",
+    "u": "https://www.strefainwestorow.pl/sites/default/files/attachments/55729380_14115576_55729380_ATD_PL_RA.pdf"
+   },
+   {
+    "t": "Atende – profil i wiadomości (Strefa Inwestorów)",
+    "u": "https://strefainwestorow.pl/notowania/spolki/PLATMSI00016"
+   },
+   {
+    "t": "Notowania ATENDE (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/notowania/ATENDE"
+   }
+  ]
+ },
+ "ALL": {
+  "data": "2026-12-29",
+  "regula": "🚀 Wejście na korekcie po wystrzale",
+  "werdykt": "poważne zastrzeżenia",
+  "analityk": "Wystrzału 28.12 (+9,6%, 2,5× wolumen) nie wyjaśnia żaden ESPI/EBI – ostatni RB 31/2026 z 21.12 dotyczył odkupu udziałów spółek Software Mind w Rumunii i Mołdawii; tło to rekomendacja Trigon DM „kupuj” z ceną 23,20 zł (3.12 i 14.12) przypomniana przez Comparic 26.12. Harmonogramu raportów na 2027 nie znaleziono (w 2026 wyniki IV kw. 26.02), zaliczka dywidendy 0,65 zł już wypłacona, skupu ani wezwania brak. III kw.: przychody 162,8 mln zł (+20,8%), EBIT 21,7 mln zł (+82%), zysk jednostki dominującej 8,0 mln zł (rok wcześniej 8,9); C/Z ok. 15. Ryzyka: tylko 49,8% Software Mind, rozmowy z Tailwind wstrzymane od 7.04, 72% przychodów z eksportu, niska płynność.",
+  "byk": [
+   "Reguła ma przewagę: ok. 90% zagrań zyskownych przy średnio +1,5%, a cele +2% na limitach 20,25 i 19,82 zł są skromne przy dziennej zmienności 2,8%.",
+   "Wystrzał z 28.12 ma potwierdzenie wolumenem (+9,6% przy 2,5×), a oddanie 8% skoku to płytka korekta, więc popyt wciąż przeważa.",
+   "Za kontynuacją przemawia tło: Trigon „kupuj” z ceną 23,20 zł, EBIT za III kw. +82%, rynek nad SMA200 i sezonowość stycznia (+3,7%, 11/13 lat)."
+  ],
+  "niedzwiedz": [
+   "Spread ok. 1,3% zjada większość celu +2%, a stop 18,83 zł to −7,0% od 20,25 i −5,0% od 19,82, czyli ryzyko ok. 3:1 wobec zysku.",
+   "Trzy wcześniejsze sygnały na ALL dały średnio −1,0%, wykres ma tylko 5/10, a wystrzału nie poparł żaden ESPI, tylko artykuł przypominający starą rekomendację.",
+   "Przy niskiej płynności i rzadkich stratach reguły do −30% grozi poślizg poniżej stopu 18,83; zysk dominującej w III kw. spadł r/r (8,0 vs 8,9 mln zł)."
+  ],
+  "ryzyko": "Aktywne ostrzeżenie skanera (spread 1,3% przy celu +2%) i niewyjaśniony wystrzał – bez ESPI, tylko przypomniana rekomendacja Trigonu; przy niskiej płynności grozi poślizg pod stopem. Sygnał unieważnia zamknięcie poniżej 19,82 zł albo ogłoszenie raportu przed ok. 14.01.2027. Ograniczenie: połowa pozycji, wyłącznie zlecenia z limitem, sztywny stop 18,83 zł.",
+  "zrodla": [
+   {
+    "t": "Ailleron z rekomendacją „kupuj”. Trigon wycenia akcje na 23,20 zł (ManagerPlus)",
+    "u": "https://managerplus.pl/ailleron-rekomendacja-kupuj-trigon-cena-docelowa-grudzien-2026"
+   },
+   {
+    "t": "Wiadomości AILLERON (BiznesRadar)",
+    "u": "https://www.biznesradar.pl/wiadomosci/ALL"
+   },
+   {
+    "t": "Ailleron: wyniki III kwartału 2026 (CEO.com.pl)",
+    "u": "https://ceo.com.pl/ailleron-wyniki-3-kwartal-2026-software-mind-52603"
+   },
+   {
+    "t": "Sprawozdanie z działalności GK Ailleron 3Q2026",
+    "u": "https://ailleron.com/api/media/2026/11/Ailleron_SA_SZD_3Q2026.pdf"
    }
   ]
  }
