@@ -351,3 +351,5 @@ Skrypty: `badania/skrypty/2026-12-27_przelom*.py`. Dane: yfinance dzienne (auto_
 - Film KQQ0Xv7WqDE to typy Alberta Rokickiego (CDR, CIG, ASB, GPW, kosmos), nie Podlackiego.
 - 8 filmów z typami/OKI, spółki w ≥3: XTB, CDR, GPP, PKO, KGH, MDV, ALR, BFT (liczone z automatycznych napisów, wzmianka to nie zawsze typ). Małe spółki prawie się nie powtarzają. ALL i VRC są w typach „Okiem Maklera”.
 - Do rozliczenia po 15.01 i 28.01: badania/dane/jak_sevenet_2026-12-29.csv.
+- Teza Adama „pokrewne do lidera idą za nim” (małe spółki IT; lider ≥+25% w 5 sesji, kupno reszty <+5%, 20 sesji): 2014–20 +2,5% vs rynek +3,8% (16 epizodów), 2021–26 +3,4% vs +1,3% (32 epizody, 81% lepiej od rynku); skok ≥25% tylko 3–4%. Lista IT z dziś zawyża. Słaby ślad.
+- 20 sesji po krachu ≥20% w jeden dzień (jak NTT 30.11), trzymanie 20 sesji: +4,3% | −4,5%, wygr. 46% | 34% (174 i 101 przypadków). Brak przewagi.
