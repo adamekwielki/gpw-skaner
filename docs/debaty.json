@@ -35,37 +35,37 @@
   ]
  },
  "CMP": {
-  "data": "2026-12-23",
+  "data": "2026-12-30",
   "regula": "🚀 Wejście na korekcie po wystrzale",
   "werdykt": "z zastrzeżeniami",
-  "analityk": "Wystrzał 15.12 (+10,7% na fixingu, 19,5× wolumen) zbiegł się z wejściem Compu do mWIG40 po sesji 15.12 (korekta nadzwyczajna z 11.12, w miejsce Benefit) – to głównie popyt indeksowy. Skup zakończony 18.12: 291 667 akcji po 120 zł, zgłoszono 15,23 mln akcji (redukcja 98,1%); 21.12 (ESPI 42) zamawiający skorzystał z opcji w dwóch umowach spółki zależnej za ok. 415 mln zł, a zarząd podniósł cel EBITDA 2027 ze 165 do 200 mln zł. Wiceprezes sprzedał 263 akcje w skupie, 23.12 nieustalony akcjonariusz zawiadomił o zmniejszeniu udziału; ostatnia rekomendacja DM BOŚ „trzymaj”, cel 98 zł (09.2026). 9M 2026: przychody +21,8%, EBIT +32%, zysk +17,5%, C/Z ok. 25; raportu okresowego, dywidendy ani WZA do połowy stycznia nie znaleziono.",
+  "analityk": "Od 23.12 Comp nie opublikował nowych ESPI/EBI; wzrostu z ~120 do 130 zł nic nie wyjaśnia, nowych rekomendacji, skupu ani umów nie znaleziono. 22.12 wyszło 5 zawiadomień MAR (osoba zarządzająca i 4 osoby blisko związane) o nieustalonej treści, 23.12 akcjonariusz zmniejszył udział, a lock-up JT Inwestycje (związany z prezesem, sprzedaż 315 tys. akcji w lipcu) wygasa ok. 03–07.01.2027. Raportu okresowego przed ~25.01 nie należy oczekiwać (raportu za IV kw. w 2026 nie było, harmonogram 2027 nieznany); dywidendy ani WZA nie znaleziono. 9M 2026: przychody 664,4 mln zł (+21,8%), EBIT +32,2%, zysk netto 60,9 mln zł (+17,6%); kurs powyżej ceny skupu 120 zł i celu DM BOŚ 98 zł.",
   "byk": [
-   "Po wystrzale doszły fundamenty: 21.12 opcje w umowach za ok. 415 mln zł i cel EBITDA 2027 podniesiony ze 165 do 200 mln zł.",
-   "Limit 61,8% wypełniał się w 59% przypadków, a te wejścia były zyskowne w 86–87% (śr. +1,4%); CMP na sygnałach średnio +3,3% z 15.",
-   "Sezon 27.12–15.01 dawał płynnym +3,5% (10/13 lat), rynek jest nad SMA200, a ½ pozycji ze stopem 104,73 zł ogranicza rzadkie głębokie straty."
+   "Przez 14 lat limit 61,8% wypełniał się w 59% przypadków, dając 86–87% zyskownych transakcji (śr. +1,4%), a warunki reguły są spełnione: rynek nad SMA200, spółka blisko szczytu.",
+   "Wejście 112,43 zł byłoby ok. 6% poniżej ceny, po której spółka skupowała akcje 18.12 (120 zł), a stop 104,89 zł ogranicza ryzyko do ok. 6,7%.",
+   "Fundamenty wspierają popyt na korektach: po 9M przychody +21,8%, EBIT +32,2%, cel EBITDA 2027 podniesiony do 200 mln zł, a styczeń historycznie średnio +3,7% (11/13 lat)."
   ],
   "niedzwiedz": [
-   "Wystrzał 15.12 to mechaniczny popyt indeksowy na fixingu przy wejściu do mWIG40, a nie organiczny impuls, więc statystyka reguły może słabo pasować.",
-   "Wypełnienie 112,43 zł wymaga spadku o 8,9% z 123,40, po skupie, w którym 15,2 mln akcji chciało sprzedać po 120 zł; stop to −6,8% wobec +2%.",
-   "Wycena jest napięta: C/Z ok. 25, ostatni cel DM BOŚ 98 zł (−21% od kursu), 23.12 akcjonariusz zmniejszył udział, a RSI2 rynku 99."
+   "Wypełnienie limitu 112,43 zł wymaga spadku o ok. 13,5% w trzy sesje do 07.01, raczej tylko przy wyprzedaży, a wtedy TP +2% przy stopie −6,7% wypada słabo.",
+   "Lock-up JT Inwestycje wygasa ok. 03–07.01, akcjonariusz zmniejszył udział 23.12, a treść pięciu zawiadomień MAR jest nieznana, więc podaż może trafić dokładnie w okno zlecenia.",
+   "Wystrzał wynikał z popytu indeksowego przy wejściu do mWIG40, a 130 zł to więcej niż cena skupu 120 zł i cel DM BOŚ 98 zł; wzrostu 120→130 nikt nie wyjaśnił."
   ],
-  "ryzyko": "Wystrzał napędził jednorazowy popyt indeksowy, a po skupie po 120 zł i zmniejszeniu udziału przez akcjonariusza (23.12) zostaje podaż – zejście do 112,43 zł może być początkiem przeceny. Sygnał unieważnia zamknięcie poniżej 104,73 zł albo brak wypełnienia do 05.01. Ograniczenie: ½ pozycji, sztywny stop, bez dokładania.",
+  "ryzyko": "Lock-up JT Inwestycje wygasa 03–07.01, dokładnie w oknie zlecenia, a zawiadomienia MAR z 22.12 są nieznane – limit 112,43 zł wypełni się raczej przy wyprzedaży insiderów. Sygnał unieważnia zamknięcie poniżej 104,89 zł albo ESPI o sprzedaży przez insidera. Limit złożyć ponownie 04.01 (ważny do 07.01), sztywny stop.",
   "zrodla": [
    {
-    "t": "Zmiany w indeksach GPW (Strefa Inwestorów, 11.12)",
-    "u": "https://strefainwestorow.pl/wiadomosci/20261211/zmiany-w-indeksach-gpw-zabka-znika-z-wig20-i-wig-awans-benefit-systems-i-asbis"
+    "t": "Komunikaty Comp (money.pl)",
+    "u": "https://www.money.pl/gielda/komunikaty/?isin=plcmp0000017"
    },
    {
     "t": "COMP SA (41/2026) Nabycie akcji własnych",
     "u": "https://www.biznesradar.pl/a/179613,comp-sa-41-2026-nabycie-akcji-wlasnych"
    },
    {
-    "t": "Raport 45/2026 – transakcja osoby zarządzającej",
-    "u": "https://www.comp.com.pl/raporty_biezace/zawiadomienie-o-zawarciu-transakcji-przez-osobe-pelniaca-obowiazki-zarzadcze-raport-45-2026/"
+    "t": "COMP SA raport kwartalny skonsolidowany 3/2026",
+    "u": "https://www.biznesradar.pl/a/171306,comp-sa-raport-okresowy-kwartalny-skonsolidowany-3-2026-qsr"
    },
    {
-    "t": "Rekomendacje Comp (Stockwatch)",
-    "u": "https://www.stockwatch.pl/gpw/comp,rekomendacje,kapitalizacja.aspx"
+    "t": "Zawiadomienie o transakcji osoby blisko związanej – JT Inwestycje (Parkiet)",
+    "u": "https://www.parkiet.com/komunikaty-espi/art44788661-comp-sa-zawiadomienie-o-zawarciu-transakcji-przez-osobe-blisko-zwiazana-z-osoba-pelniaca-obowiazki-zarzadcze"
    }
   ]
  },
@@ -136,41 +136,6 @@
    {
     "t": "Notowania ORANGE POLSKA (BiznesRadar)",
     "u": "https://www.biznesradar.pl/notowania/ORANGE"
-   }
-  ]
- },
- "VOX": {
-  "data": "2026-12-16",
-  "regula": "📉 5 spadków z rzędu w trendzie",
-  "werdykt": "bez zastrzeżeń",
-  "analityk": "Pięciu spadkowych sesji nie wyjaśnia żaden komunikat – w grudniu brak ESPI/EBI, a 14.12 DM BOŚ wpisał Voxel na listę „Top Picks 2027” (wcześniej „kupuj”, cel 184,1 zł z 29.11; Trigon 180 zł). 26.11 kurs +8,3% po wynikach III kw. powyżej konsensusu: przychody 155,5 mln zł (+8,7% r/r), zysk netto 36,1 mln zł (+30,9%; 9M +37,9%), C/Z ok. 12. W oknie 17–25.12 brak raportu okresowego, WZA i dywidendy (2,50 zł wypłacone 04.12). Ryzyka: niska płynność (16.12 ok. 6,5 tys. akcji) i cięcia NFZ – od 04.2026 nadwykonania TK/MR płatne w 50%, a refundacja to ok. 80% sprzedaży.",
-  "byk": [
-   "Reguła „5 spadków nad SMA100” przez 14 lat dawała średnio +1,1% na transakcję przy 65% zyskownych i 13 z 14 lat na plus.",
-   "VOX spełnia warunki czysto: kurs 4,4% nad SMA100, brak ostrzeżeń skanera, rynek nad SMA200, a sygnały na spółce dawały średnio +3,2% z 7.",
-   "Spadki nie wynikają ze złych wiadomości: brak ESPI w grudniu, zysk III kw. +30,9% r/r i powyżej konsensusu, 14.12 „Top Picks 2027” DM BOŚ."
-  ],
-  "niedzwiedz": [
-   "Okno 17–25.12 wypada w historycznie słabym sezonie (śr. −1,2%, na plus w 4 z 12 lat), a 16.12 rynek tracił (ETF WIG20TR −1,3%).",
-   "Odległość od szczytu 52 tyg. nieznana; po skoku +8,3% 26.11 kurs może być blisko szczytu, gdzie reguła daje tylko +0,7%/+1,0%.",
-   "Stop 140 zł to −6% (dwie dzienne zmienności) przy średnim zysku ok. 1% (TOP 5 na żywo +0,60%), a obrót 6,5 tys. akcji grozi poślizgiem."
-  ],
-  "ryzyko": "Największe ryzyko to niska płynność (16.12 ok. 6,5 tys. akcji) grożąca poślizgiem, plus słaby sezon grudniowy. Sygnał słabnie po zamknięciu poniżej SMA100 (ok. 142,7 zł), unieważnia go zejście do stopu 140 zł. Wejście z limitem do 150,49 zł, mała pozycja; wyjście najpóźniej 23.12, bo 24–25.12 GPW nie handluje.",
-  "zrodla": [
-   {
-    "t": "Wyniki Voxel w III kw. 2026 roku vs. konsensus PAP (Strefa Inwestorów)",
-    "u": "https://strefainwestorow.pl/wiadomosci/20261125/wyniki-voxel-w-iii-kw-2026-roku-vs-konsensus-pap-tabela"
-   },
-   {
-    "t": "Voxel – raport kwartalny skonsolidowany 3/2026 (BiznesRadar)",
-    "u": "https://www.biznesradar.pl/a/172725,voxel-sa-raport-okresowy-kwartalny-skonsolidowany-3-2026-qsr"
-   },
-   {
-    "t": "Rekomendacje Voxel (money.pl)",
-    "u": "https://www.money.pl/gielda/rekomendacje/?isin=plvoxel00014"
-   },
-   {
-    "t": "Cięcia NFZ boleśnie uderzą w wyniki spółek, najmocniej odczuje to Voxel (Parkiet)",
-    "u": "https://www.parkiet.com/medycyna-i-zdrowie/art44426831-ciecia-nfz-bolesnie-uderza-w-wyniki-spolek-najmocniej-odczuje-to-voxel"
    }
   ]
  },
@@ -486,6 +451,41 @@
    {
     "t": "Sprawozdanie z działalności GK Ailleron 3Q2026",
     "u": "https://ailleron.com/api/media/2026/11/Ailleron_SA_SZD_3Q2026.pdf"
+   }
+  ]
+ },
+ "BDF": {
+  "data": "2026-12-30",
+  "regula": "🚀 Wejście na korekcie po wystrzale",
+  "werdykt": "poważne zastrzeżenia",
+  "analityk": "Bumech Defense Partners (dawniej Capital Partners, 3 pracowników) wystrzelił 29.12 o 31,7% bez komunikatu spółki, po ok. +27% w dwóch tygodniach; 22.12 przydzielono 9,3 mln akcji serii E po 1,50 zł (13,95 mln zł z planowanych 27 mln), a 30.12 wyszły dwa komunikaty o transakcjach na akcjach E o nieustalonej treści. W obrocie jest tylko 9 mln akcji (A–C); akcje D (9 mln, z zastawem) i E czekają na dopuszczenie, terminów nie znaleziono. Fundamenty słabe: strata 12M −1,56 mln zł, przychody ok. −100% r/r, C/WK ok. 273, Altman „D”; spółka przechodzi na profil obronny (przejęcie Bumech Defense za 12,56 mln zł). Bumech S.A. ma 50% i trudną płynność; harmonogramu raportów, dywidendy ani WZA nie znaleziono.",
+  "byk": [
+   "Reguła Wystrzał działa w 14 latach w ~90% przypadków (śr. +1,5%), a rynek jest nad SMA200; limit 38,2% wypełniał się w 74%, z 84–85% transakcji zyskownych.",
+   "Wystrzał 29.12 (+31,7% przy wolumenie 2,7× średniej) spełnia próg reguły, a BDF na wcześniejszych sygnałach dawał średnio +20,5% z 19 przypadków.",
+   "Sezonowość wspiera: styczeń od 2014 średnio +3,7% (11/13 lat), a wykupienie rynku (RSI2 96–97) historycznie dawało po 4 tygodniach śr. +1,7%, wzrost w 67%."
+  ],
+  "niedzwiedz": [
+   "Nawis podaży: 9,3 mln akcji E po 1,50 zł plus 9 mln akcji D wobec tylko 9 mln notowanych; 30.12 nieustalone komunikaty o transakcjach na akcjach E.",
+   "Asymetria: zysk tylko +2% na limit, a stop 3,84 zł to −21,6% od 4,90 i −16,5% od 4,60, przy zmienności dziennej 9,3% i ocenie wykresu 1/10.",
+   "Skok +31,7% bez komunikatu spółki, a fundamenty słabe: przychody ok. −100% r/r, ROE −133%, C/WK ok. 273, Altman „D”; reguła po filtrach daje tylko +0,3%."
+  ],
+  "ryzyko": "Największe ryzyko to podaż: 9,3 mln akcji E po 1,50 zł i 9 mln akcji D wobec 9 mln w obrocie, przy niewyjaśnionym skoku i nieznanych transakcjach z 30.12. Sygnał unieważnia zejście do 3,84 zł albo dopuszczenie akcji E do obrotu. Ograniczenie: ½ pozycji, sztywny stop 3,84 zł, limity złożyć ponownie 04.01.",
+  "zrodla": [
+   {
+    "t": "Indeksy blisko rekordów. Szalony wzrost akcji Bumech Defense Partners (XYZ, 29.12)",
+    "u": "https://xyz.pl/indeksy-blisko-rekordow-szalony-wzrost-akcji-bumech-defense-partners-notowania-gpw-29-grudnia-2026-r/"
+   },
+   {
+    "t": "Podsumowanie subskrypcji akcji serii E (ESPI 39/2026, Stockwatch)",
+    "u": "https://www.stockwatch.pl/komunikaty-spolek/bumechdef,podsumowanie-subskrypcji-akcji-serii-e-2026-12-22,espi,20261222_231052_0000365602"
+   },
+   {
+    "t": "Notowania i wskaźniki BDF (Stockwatch)",
+    "u": "https://www.stockwatch.pl/gpw/bumechdef,notowania,wskazniki.aspx"
+   },
+   {
+    "t": "Dzień na GPW 29.12.2026 (Strefa Inwestorów)",
+    "u": "https://strefainwestorow.pl/wiadomosci/20261229/dzien-na-gpw-glowne-indeksy-kontynuuja-zwyzki-orlen-jednym-z-motorow-wzrostow"
    }
   ]
  }
